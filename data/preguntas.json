@@ -1,0 +1,603 @@
+{
+    "version": "0.1.0-prototype",
+    "fecha_actualizacion": "2025-12-19",
+    "total_preguntas": 30,
+    "estadisticas": {
+        "por_origen": {
+            "curso": 20,
+            "ia": 10
+        },
+        "por_dificultad": {
+            "Baja": 12,
+            "Media": 15,
+            "Alta": 3
+        },
+        "por_modulo": {
+            "MF0219_2": 30
+        }
+    },
+    "preguntas": [
+        {
+            "id_pregunta": "MF0219_UD1_001",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Unidades de medida",
+            "enunciado": "Convierte 2048 bytes a kilobytes (KB)",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "2 KB",
+                "2048 KB",
+                "0.002 KB",
+                "20.48 KB"
+            ],
+            "respuesta_correcta": "2 KB",
+            "explicacion_valiosa": "Para convertir de bytes a kilobytes se divide entre 1024 (base binaria). 2048 / 1024 = 2 KB. Recuerda que en informática se usa el sistema binario: 1 KB = 1024 bytes, no 1000.",
+            "explicacion_error_comun": "No confundas con el sistema decimal (base 10). En informática, 1 KB = 1024 bytes, no 1000 bytes.",
+            "dificultad": "Baja",
+            "tags": [
+                "unidades",
+                "conversiones",
+                "bytes",
+                "kilobytes"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_002",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Unidades de medida",
+            "enunciado": "Convierte 5 megabytes (MB) a bytes",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "5.000.000 bytes",
+                "5.242.880 bytes",
+                "500.000 bytes",
+                "5.120 bytes"
+            ],
+            "respuesta_correcta": "5.242.880 bytes",
+            "explicacion_valiosa": "Para convertir MB a bytes multiplicamos dos veces por 1024: 5 MB × 1024 = 5120 KB; 5120 KB × 1024 = 5.242.880 bytes. La potencia es: 5 × 1024².",
+            "explicacion_error_comun": "5.000.000 sería correcto si usáramos base decimal (sistema SI), pero en informática usamos base binaria (1 MB = 1024 KB = 1.048.576 bytes).",
+            "dificultad": "Baja",
+            "tags": [
+                "unidades",
+                "conversiones",
+                "megabytes",
+                "bytes"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_003",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Unidades de medida",
+            "enunciado": "Expresa 3 gigabytes (GB) en megabytes (MB)",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "3000 MB",
+                "3072 MB",
+                "30720 MB",
+                "300 MB"
+            ],
+            "respuesta_correcta": "3072 MB",
+            "explicacion_valiosa": "1 GB = 1024 MB. Por tanto, 3 GB = 3 × 1024 = 3072 MB. Esta es una conversión fundamental para entender capacidades de almacenamiento.",
+            "explicacion_error_comun": "3000 MB sería incorrecto porque estaría usando base 10 (decimal) en lugar de base 2 (binaria).",
+            "dificultad": "Baja",
+            "tags": [
+                "unidades",
+                "conversiones",
+                "gigabytes",
+                "megabytes"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_004",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Unidades de medida",
+            "enunciado": "¿Cuántos gigabytes (GB) hay en 1 terabyte (TB)?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "1000 GB",
+                "1024 GB",
+                "100 GB",
+                "10240 GB"
+            ],
+            "respuesta_correcta": "1024 GB",
+            "explicacion_valiosa": "1 TB = 1024 GB. Los discos duros actuales suelen venir en capacidades de 1 TB, 2 TB, etc. Conocer esta equivalencia es esencial para gestionar almacenamiento.",
+            "explicacion_error_comun": "Aunque algunos fabricantes de discos usan 1000 GB = 1 TB (sistema decimal), en informática el estándar binario es 1024 GB.",
+            "dificultad": "Baja",
+            "tags": [
+                "unidades",
+                "conversiones",
+                "terabytes",
+                "gigabytes",
+                "almacenamiento"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_005",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Unidades de medida",
+            "enunciado": "Convierte 5000 bits a bytes",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "625 bytes",
+                "5000 bytes",
+                "40000 bytes",
+                "500 bytes"
+            ],
+            "respuesta_correcta": "625 bytes",
+            "explicacion_valiosa": "1 byte = 8 bits. Para convertir bits a bytes se divide entre 8: 5000 ÷ 8 = 625 bytes. Esta conversión es clave para entender velocidades de conexión (Mbps vs MB/s).",
+            "explicacion_error_comun": "No confundas bit con byte. El bit (b) es la unidad más pequeña; el byte (B) agrupa 8 bits. Las velocidades de internet se miden en bits/segundo.",
+            "dificultad": "Media",
+            "tags": [
+                "unidades",
+                "conversiones",
+                "bits",
+                "bytes"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_006",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "CPU",
+            "enunciado": "¿Cuál es la función principal de la CPU en un sistema informático?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Almacenar datos de forma permanente",
+                "Procesar instrucciones y realizar cálculos",
+                "Conectar periféricos al ordenador",
+                "Mostrar información en pantalla"
+            ],
+            "respuesta_correcta": "Procesar instrucciones y realizar cálculos",
+            "explicacion_valiosa": "La CPU (Unidad Central de Procesamiento) es el 'cerebro' del ordenador. Ejecuta instrucciones de programas, realiza operaciones aritméticas y lógicas, y coordina el funcionamiento de los demás componentes.",
+            "explicacion_error_comun": "El almacenamiento permanente lo hacen los discos duros/SSD, no la CPU. La CPU procesa, no almacena de forma permanente.",
+            "dificultad": "Baja",
+            "tags": [
+                "hardware",
+                "cpu",
+                "procesador",
+                "arquitectura"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_007",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "CPU",
+            "enunciado": "¿Qué componente de la CPU realiza operaciones aritméticas y lógicas?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Unidad de Control (UC)",
+                "Unidad Aritmético-Lógica (ALU)",
+                "Registros",
+                "Caché L1"
+            ],
+            "respuesta_correcta": "Unidad Aritmético-Lógica (ALU)",
+            "explicacion_valiosa": "La ALU (Arithmetic Logic Unit) es el componente de la CPU encargado de realizar todas las operaciones matemáticas (suma, resta, multiplicación, división) y lógicas (AND, OR, NOT, comparaciones). Trabaja en conjunto con la Unidad de Control.",
+            "explicacion_error_comun": "La Unidad de Control (UC) coordina y dirige las operaciones, pero no las ejecuta. Los registros solo almacenan datos temporalmente durante el procesamiento.",
+            "dificultad": "Media",
+            "tags": [
+                "hardware",
+                "cpu",
+                "alu",
+                "arquitectura"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_008",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "CPU",
+            "enunciado": "¿En qué unidad se mide principalmente la frecuencia del procesador?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Hertz (Hz) y sus múltiplos (GHz)",
+                "Watts (W)",
+                "Bytes (B)",
+                "Bits por segundo (bps)"
+            ],
+            "respuesta_correcta": "Hertz (Hz) y sus múltiplos (GHz)",
+            "explicacion_valiosa": "La frecuencia del procesador se mide en Hertz (Hz), normalmente en GigaHertz (GHz). Por ejemplo, un procesador de 3.5 GHz realiza 3.500 millones de ciclos por segundo. A mayor frecuencia, generalmente mayor velocidad de procesamiento.",
+            "explicacion_error_comun": "Los Watts (W) miden el consumo energético, no la velocidad. Los bytes miden capacidad de almacenamiento, y los bps miden velocidad de transmisión de datos.",
+            "dificultad": "Baja",
+            "tags": [
+                "hardware",
+                "cpu",
+                "frecuencia",
+                "rendimiento"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_009",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "CPU",
+            "enunciado": "¿Cuál es la diferencia principal entre núcleos e hilos (threads) en un procesador?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Los núcleos son físicos, los hilos son lógicos mediante tecnología como Hyper-Threading",
+                "Los hilos son más rápidos que los núcleos",
+                "No hay diferencia, son el mismo concepto",
+                "Los núcleos procesan gráficos, los hilos procesan texto"
+            ],
+            "respuesta_correcta": "Los núcleos son físicos, los hilos son lógicos mediante tecnología como Hyper-Threading",
+            "explicacion_valiosa": "Un núcleo físico es una unidad de procesamiento real dentro de la CPU. Los hilos (threads) son procesadores lógicos: tecnologías como Hyper-Threading de Intel permiten que cada núcleo físico maneje 2 hilos simultáneamente, mejorando el rendimiento multitarea.",
+            "explicacion_error_comun": "Tener más hilos que núcleos no significa tener más núcleos físicos. Un procesador de 4 núcleos y 8 hilos tiene físicamente 4 núcleos que pueden manejar 8 tareas.",
+            "dificultad": "Media",
+            "tags": [
+                "hardware",
+                "cpu",
+                "nucleos",
+                "threads",
+                "multitarea"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_010",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "RAM",
+            "enunciado": "¿Qué le ocurre a los datos almacenados en la RAM cuando se apaga el ordenador?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Se guardan automáticamente en el disco duro",
+                "Se borran completamente (memoria volátil)",
+                "Permanecen almacenados indefinidamente",
+                "Se comprimen para ocupar menos espacio"
+            ],
+            "respuesta_correcta": "Se borran completamente (memoria volátil)",
+            "explicacion_valiosa": "La RAM es memoria volátil: necesita alimentación eléctrica constante para mantener los datos. Al apagar el PC, todo el contenido de la RAM se pierde. Por eso es crucial guardar tu trabajo antes de apagar el equipo.",
+            "explicacion_error_comun": "No confundas RAM con almacenamiento permanente (HDD/SSD). La RAM es temporal y rápida; el disco duro es permanente pero más lento.",
+            "dificultad": "Baja",
+            "tags": [
+                "hardware",
+                "ram",
+                "memoria",
+                "volatil"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_011",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Arquitectura Von Neumann",
+            "enunciado": "¿Cuáles son los tres elementos fundamentales de la arquitectura de Von Neumann?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "CPU, Memoria y Sistema de Entrada/Salida",
+                "Procesador, Disco Duro y Monitor",
+                "RAM, ROM y Cache",
+                "Hardware, Software y Usuario"
+            ],
+            "respuesta_correcta": "CPU, Memoria y Sistema de Entrada/Salida",
+            "explicacion_valiosa": "La arquitectura de Von Neumann, base de la mayoría de ordenadores modernos, se compone de: CPU (procesa datos), Memoria (almacena programas y datos) y Sistema E/S (comunica con periféricos). Todos conectados mediante buses.",
+            "explicacion_error_comun": "El disco duro y el monitor son componentes específicos, no elementos arquitectónicos fundamentales. La arquitectura habla de categorías generales.",
+            "dificultad": "Media",
+            "tags": [
+                "arquitectura",
+                "von-neumann",
+                "cpu",
+                "memoria",
+                "io"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_012",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Buses",
+            "enunciado": "¿Cuál es la función del bus de datos en un sistema informático?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Indicar la ubicación de memoria donde se encuentran los datos",
+                "Transportar datos entre componentes del sistema",
+                "Gestionar órdenes y control del sistema",
+                "Conectar periféricos externos"
+            ],
+            "respuesta_correcta": "Transportar datos entre componentes del sistema",
+            "explicacion_valiosa": "El bus de datos es el camino por donde viajan los datos entre la CPU, memoria RAM y otros componentes. Su anchura (8, 16, 32, 64 bits) determina cuántos datos pueden transferirse simultáneamente.",
+            "explicacion_error_comun": "El bus de direcciones indica ubicaciones de memoria, y el bus de control gestiona señales de control. El bus de datos solo transporta información.",
+            "dificultad": "Media",
+            "tags": [
+                "hardware",
+                "buses",
+                "datos",
+                "arquitectura"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_013",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Sistemas Operativos",
+            "enunciado": "Según el temario, ¿a qué familia de sistemas operativos pertenece Windows?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Sistemas operativos libres",
+                "Sistemas operativos propietarios",
+                "Sistemas operativos de tiempo real",
+                "Sistemas operativos distribuidos"
+            ],
+            "respuesta_correcta": "Sistemas operativos propietarios",
+            "explicacion_valiosa": "Windows es un sistema operativo propietario de Microsoft: su código fuente es cerrado y requiere licencia de pago. A diferencia de sistemas libres como Linux, no puedes modificar ni redistribuir Windows libremente.",
+            "explicacion_error_comun": "Linux es el ejemplo típico de sistema libre/open source. Windows, macOS e iOS son sistemas propietarios (código cerrado, licencia comercial).",
+            "dificultad": "Baja",
+            "tags": [
+                "sistemas-operativos",
+                "windows",
+                "propietario",
+                "licencias"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_014",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Sistemas Operativos",
+            "enunciado": "¿Qué característica distingue un sistema operativo multitarea de uno monotarea?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Puede ejecutar varias aplicaciones simultáneamente",
+                "Solo puede ejecutar un programa a la vez",
+                "Puede conectarse a internet",
+                "Tiene interfaz gráfica"
+            ],
+            "respuesta_correcta": "Puede ejecutar varias aplicaciones simultáneamente",
+            "explicacion_valiosa": "Un SO multitarea (como Windows, Linux, macOS) puede ejecutar múltiples programas al mismo tiempo: navegador, editor de texto, música, etc. El SO reparte el tiempo de CPU entre todas las tareas activas.",
+            "explicacion_error_comun": "Un sistema monotarea (como MS-DOS antiguo) solo podía ejecutar un programa a la vez. Hoy en día, prácticamente todos los SO modernos son multitarea.",
+            "dificultad": "Baja",
+            "tags": [
+                "sistemas-operativos",
+                "multitarea",
+                "procesos"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_015",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Sistema de archivos",
+            "enunciado": "¿Qué función cumple el sistema de archivos en un sistema operativo?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Organizar y gestionar cómo se almacenan los datos en el disco",
+                "Aumentar la velocidad del procesador",
+                "Conectar dispositivos USB",
+                "Mostrar ventanas en pantalla"
+            ],
+            "respuesta_correcta": "Organizar y gestionar cómo se almacenan los datos en el disco",
+            "explicacion_valiosa": "El sistema de archivos (NTFS, FAT32, ext4, etc.) define cómo se organizan, nombran y almacenan los archivos en el disco. Gestiona directorios, permisos, fragmentación y recuperación de datos.",
+            "explicacion_error_comun": "El sistema de archivos no afecta a la velocidad del procesador ni gestiona hardware directamente. Su función es exclusivamente organizativa del almacenamiento.",
+            "dificultad": "Baja",
+            "tags": [
+                "sistemas-operativos",
+                "sistema-archivos",
+                "almacenamiento"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_016",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Placa Base",
+            "enunciado": "¿Cuál es el papel principal de la placa base en un ordenador?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Interconectar todos los componentes del sistema",
+                "Generar electricidad para el PC",
+                "Almacenar el sistema operativo",
+                "Procesar gráficos 3D"
+            ],
+            "respuesta_correcta": "Interconectar todos los componentes del sistema",
+            "explicacion_valiosa": "La placa base (motherboard) es el circuito impreso principal que conecta todos los componentes: CPU, RAM, tarjetas de expansión, discos, periféricos. Contiene buses, chipset y conectores que permiten la comunicación entre componentes.",
+            "explicacion_error_comun": "La fuente de alimentación genera la electricidad, no la placa base. El sistema operativo se almacena en el disco duro/SSD, no en la placa.",
+            "dificultad": "Baja",
+            "tags": [
+                "hardware",
+                "placa-base",
+                "motherboard",
+                "interconexión"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_017",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Placa Base",
+            "enunciado": "¿Qué componente se conecta en las ranuras DIMM de la placa base?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "Tarjetas gráficas",
+                "Módulos de memoria RAM",
+                "Discos duros",
+                "Procesadores"
+            ],
+            "respuesta_correcta": "Módulos de memoria RAM",
+            "explicacion_valiosa": "Las ranuras DIMM (Dual In-line Memory Module) son los slots donde se insertan los módulos de memoria RAM. Una placa moderna típica tiene 2 o 4 ranuras DIMM para expandir la memoria del sistema.",
+            "explicacion_error_comun": "Las tarjetas gráficas van en ranuras PCIe, los procesadores en el socket de CPU, y los discos duros en conectores SATA o M.2.",
+            "dificultad": "Baja",
+            "tags": [
+                "hardware",
+                "placa-base",
+                "ram",
+                "dimm"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_018",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Placa Base",
+            "enunciado": "¿Qué es el chipset de una placa base?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "El conjunto de chips que controla la comunicación entre componentes",
+                "El procesador principal del ordenador",
+                "La memoria caché de la CPU",
+                "El ventilador de refrigeración"
+            ],
+            "respuesta_correcta": "El conjunto de chips que controla la comunicación entre componentes",
+            "explicacion_valiosa": "El chipset es un conjunto de circuitos integrados en la placa base que gestiona la comunicación entre el procesador, memoria, dispositivos de almacenamiento y periféricos. Típicamente se divide en Northbridge (alta velocidad) y Southbridge (periféricos).",
+            "explicacion_error_comun": "El chipset no es el procesador (CPU). Es un componente auxiliar que facilita la comunicación, como un 'director de tráfico' de datos entre componentes.",
+            "dificultad": "Media",
+            "tags": [
+                "hardware",
+                "placa-base",
+                "chipset",
+                "controladores"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_019",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "BIOS/UEFI",
+            "enunciado": "Complete: La ________ o _________ es el firmware que se encarga de iniciar el hardware y arrancar el sistema operativo.",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "BIOS o UEFI",
+                "RAM o ROM",
+                "CPU o GPU",
+                "HDD o SSD"
+            ],
+            "respuesta_correcta": "BIOS o UEFI",
+            "explicacion_valiosa": "BIOS (Basic Input/Output System) y UEFI (Unified Extensible Firmware Interface) son firmware almacenados en un chip de la placa base. Su función es inicializar el hardware al encender el PC y cargar el sistema operativo desde el disco.",
+            "explicacion_error_comun": "La ROM es un tipo de memoria, no el firmware de arranque. UEFI es la versión moderna que está reemplazando a la BIOS tradicional, ofreciendo más funcionalidades.",
+            "dificultad": "Media",
+            "tags": [
+                "hardware",
+                "bios",
+                "uefi",
+                "firmware",
+                "arranque"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        },
+        {
+            "id_pregunta": "MF0219_UD1_020",
+            "origen": "curso",
+            "modulo": "MF0219_2",
+            "modulo_nombre": "Instalación y configuración de SO",
+            "unidad_didactica": "UD1",
+            "unidad_nombre": "Arquitecturas microinformáticas",
+            "tema": "Placa Base - Factores de forma",
+            "enunciado": "¿Qué factor de forma de placa base tiene unas dimensiones aproximadas de 305 × 244 mm?",
+            "tipo_pregunta": "opcion_multiple",
+            "opciones": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX",
+                "E-ATX"
+            ],
+            "respuesta_correcta": "ATX",
+            "explicacion_valiosa": "ATX (Advanced Technology eXtended) es el estándar de placa base más común con 305 × 244 mm. Ofrece buen equilibrio entre espacio para expansión (múltiples ranuras PCIe, RAM) y tamaño de caja. Micro-ATX es más pequeña (244×244mm) y Mini-ITX aún más (170×170mm).",
+            "explicacion_error_comun": "No confundas los tamaños: ATX es el estándar grande, Micro-ATX es compacta, Mini-ITX es muy pequeña para PCs compactos.",
+            "dificultad": "Media",
+            "tags": [
+                "hardware",
+                "placa-base",
+                "atx",
+                "factores-forma"
+            ],
+            "version": "1.0",
+            "fecha_creacion": "2025-12-19"
+        }
+    ]
+}

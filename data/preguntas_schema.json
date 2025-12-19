@@ -1,0 +1,150 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Esquema de Preguntas - Curso IFCT0209",
+    "type": "object",
+    "properties": {
+        "version": {
+            "type": "string",
+            "description": "Versión del esquema"
+        },
+        "fecha_actualizacion": {
+            "type": "string",
+            "format": "date",
+            "description": "Fecha de última actualización"
+        },
+        "total_preguntas": {
+            "type": "integer",
+            "description": "Total de preguntas en la base de datos"
+        },
+        "preguntas": {
+            "type": "array",
+            "items": {
+                "$ref": "#/definitions/pregunta"
+            }
+        }
+    },
+    "required": [
+        "version",
+        "preguntas"
+    ],
+    "definitions": {
+        "pregunta": {
+            "type": "object",
+            "properties": {
+                "id_pregunta": {
+                    "type": "string",
+                    "pattern": "^MF[0-9]{4}_UD[0-9]+_[0-9]+$",
+                    "description": "ID único: MF{código}_{UD}_{número}"
+                },
+                "origen": {
+                    "type": "string",
+                    "enum": [
+                        "curso",
+                        "ia"
+                    ],
+                    "description": "Origen de la pregunta"
+                },
+                "modulo": {
+                    "type": "string",
+                    "pattern": "^MF[0-9]{4}_[0-9]$",
+                    "description": "Código del módulo formativo"
+                },
+                "modulo_nombre": {
+                    "type": "string",
+                    "description": "Nombre descriptivo del módulo"
+                },
+                "unidad_didactica": {
+                    "type": "string",
+                    "pattern": "^UD[0-9]+$",
+                    "description": "Código de la unidad didáctica"
+                },
+                "unidad_nombre": {
+                    "type": "string",
+                    "description": "Nombre de la unidad didáctica"
+                },
+                "tema": {
+                    "type": "string",
+                    "description": "Tema específico"
+                },
+                "enunciado": {
+                    "type": "string",
+                    "minLength": 10,
+                    "description": "Texto de la pregunta"
+                },
+                "tipo_pregunta": {
+                    "type": "string",
+                    "enum": [
+                        "opcion_multiple",
+                        "verdadero_falso",
+                        "completar"
+                    ],
+                    "description": "Tipo de pregunta"
+                },
+                "opciones": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 4,
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "Opciones de respuesta"
+                },
+                "respuesta_correcta": {
+                    "type": "string",
+                    "description": "Respuesta correcta (debe estar en opciones)"
+                },
+                "explicacion_valiosa": {
+                    "type": "string",
+                    "minLength": 50,
+                    "description": "Explicación didáctica de la respuesta correcta"
+                },
+                "explicacion_error_comun": {
+                    "type": "string",
+                    "minLength": 30,
+                    "description": "Aclaración de errores comunes"
+                },
+                "dificultad": {
+                    "type": "string",
+                    "enum": [
+                        "Baja",
+                        "Media",
+                        "Alta"
+                    ],
+                    "description": "Nivel de dificultad"
+                },
+                "tags": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "Etiquetas para búsqueda"
+                },
+                "version": {
+                    "type": "string",
+                    "description": "Versión de la pregunta"
+                },
+                "fecha_creacion": {
+                    "type": "string",
+                    "format": "date",
+                    "description": "Fecha de creación"
+                }
+            },
+            "required": [
+                "id_pregunta",
+                "origen",
+                "modulo",
+                "modulo_nombre",
+                "unidad_didactica",
+                "unidad_nombre",
+                "tema",
+                "enunciado",
+                "tipo_pregunta",
+                "opciones",
+                "respuesta_correcta",
+                "explicacion_valiosa",
+                "explicacion_error_comun",
+                "dificultad"
+            ]
+        }
+    }
+}

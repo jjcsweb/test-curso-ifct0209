@@ -1,21 +1,4 @@
-# Plan de Implementación: App de Tests IFCT0209 (RECONSTRUCCIÓN COMPLETA)
-
-## 📋 Resumen Ejecutivo
-Desarrollo de una aplicación web interactiva en **Streamlit** para evaluar conocimientos del **Curso Oficial IFCT0209 - Operador de Sistemas Informáticos**.
-
-**Estado Actual**: v0.2 con 150 preguntas validadas (110 curso, 40 IA).
-
----
-
-## 🎓 Estructura del Curso
-| Código | Módulo | Estado Actual |
-|--------|--------|---------------|
-| **MF0219_2** | Instalación y configuración de SO | ✅ 150 preguntas / 15 ejercicios |
-| **MF0220_2** | Implantación de redes locales | ⏳ Por desarrollar |
-| **MF0221_2** | Instalación de aplicaciones | ⏳ Por desarrollar |
-| **MF0222_2** | Aplicaciones microinformáticas | ⏳ Por desarrollar |
-
----
+# Plan de Implementación: App de Tests IFCT0209 (ACTUALIZADO)
 
 ## 🏗️ Hoja de Ruta Detallada
 
@@ -24,49 +7,55 @@ Desarrollo de una aplicación web interactiva en **Streamlit** para evaluar cono
 - [x] Validación de integridad con scripts automáticos.
 - [x] Sincronización con repositorio central en GitHub.
 
-### Fase 2: Página de Ejercicios Interactivos (ACTUAL)
+### Fase 2: Página de Ejercicios Interactivos (COMPLETADO)
+- [x] Transformación de 15 actividades a Markdown.
+- [x] Implementación de página con soluciones desplegables.
+
+### Fase 3: Rediseño, Organización y Ayuda (ACTUAL)
 
 > [!NOTE]
-> Basado en el nuevo prompt `Proyecto_ejercicios.md`.
+> Basado en el prompt `Proyecto_flashcard.md`.
 
-Transformación de las 15 actividades prácticas de la UD1 y UD2 en una sección dedicada dentro de la app.
+**1. Identidad Visual y Navegación:**
+- **Renombrado**: Cambiar la página principal de `Inicio` a `Portada`.
+- **Branding**: Insertar logo (`logo_sidebar.png`) en la cabecera del sidebar mediante inyección CSS.
+- **Refactorización**: Organizar `data/ejercicios` en subcarpetas por módulo (`/modulo_1`).
 
-**Propuesta Técnica:**
-1.  **Conversión**: Pasar los 15 archivos `.docx` a Markdown enriquecido.
-2.  **Interfaz multipágina**: Nueva entrada en `pages/02_📖_Ejercicios.py`.
-3.  **Navegación**: Menú en sidebar con estructura de árbol (4 Módulos -> Temas -> Ejercicios).
-4.  **Interactividad**: Uso de `st.expander` para ocultar las soluciones didácticas.
+**2. Página de Ayuda (`03_ℹ️_Ayuda.py`):**
+Implementación de una interfaz con pestañas (Tabs):
+- **Tab 1: Ficha**: Visualización/descarga de `IFCT0209_ficha.pdf`.
+- **Tab 2: Módulos**:
+    - Breve explicación introductoria.
+    - 4 Desplegables (`st.expander`) cargando dinámicamente el contenido de:
+        - `MF0219_2: Instalación y configuración de sistemas operativos.md`
+        - `MF0220_2: Implantación de los elementos de la red local.md`
+        - `MF0221_2: Instalación y configuración de aplicaciones informáticas .md`
+        - `MF0222_2: Aplicaciones microinformáticas.md`
+- **Tab 3: Repositorio**: Área de descargas para material didáctico (`.pptx`, `.docx`).
+- **Tab 4: Multimedia**: Galería de grabaciones de uso de la app.
 
-**Módulos a Estructurar:**
-1.  **MF0219_2**: Instalación y configuración de SO.
-2.  **MF0220_2**: Implantación de redes locales.
-3.  **MF0221_2**: Instalación de aplicaciones.
-4.  **MF0222_2**: Aplicaciones microinformáticas.
 
-### Fase 3: Persistencia y Usuarios (PRÓXIMAMENTE)
-- **Tecnología**: Supabase (PostgreSQL).
-- **Funcionalidades**:
-  - Registro e inicio de sesión de alumnos.
-  - Tracking de progreso individual.
-  - Almacenamiento de resultados históricos de tests.
+### Fase 4: Proyecto Flashcards (Próximamente)
+Sistema de estudio visual basado en "Tarjetas de Memoria".
+- **Concepto**: Prioridad calidad vs cantidad.
+- **Formato**: Imagen + Pregunta Interactiva.
+- **Fuente**: Basado en documentos del curso y ejercicios clave.
 
-### Fase 4: Panel de Administración
-- **Editor de contenidos**: Interfaz web para subir preguntas y ejercicios sin tocar el código.
-- **Estadísticas globales**: Visualización del rendimiento de todos los alumnos.
+### Fase 5: Persistencia y Administración (Futuro)
+- Supabase (Usuarios/Tracking) y Panel Admin.
 
----
-
-## 🗄️ Estrategia de Contenido: Dual-Source
-- **Origen Curso**: Extracción fiel de los ejercicios oficiales.
-- **Origen IA**: Casos prácticos, troubleshooting y enriquecimiento didáctico.
-
-## 📦 Esquema de Datos
-- **Preguntas**: `data/preguntas.json` (Validado contra `preguntas_schema.json`).
-- **Ejercicios**: `data/ejercicios/` (Directorio de archivos `.md`).
-
----
-
-## 🎨 Diseño de Interfaz
-- **Clean & Modern**: Uso de componentes nativos de Streamlit con un diseño limpio.
-- **Feedback inmediato**: Explicaciones detalladas en tests y soluciones claras en ejercicios.
-- **Navegación Intuitiva**: Sidebar organizado por jerarquía del curso.
+## 📦 Cambios en Estructura de Archivos
+```
+test_curso/
+├── app.py                      # Renombrar en UI a "Portada"
+├── pages/
+│   ├── 01_📝_Realizar_Test.py
+│   ├── 02_📖_Ejercicios.py     # Actualizar rutas a modulo_1
+│   └── 03_ℹ️_Ayuda.py          # [NUEVO]
+├── data/
+│   └── ejercicios/
+│       └── modulo_1/           # [MOVER] Archivos .md aquí
+└── assets/
+    ├── logo_sidebar.png        # [NUEVO] Copiar desde Base de conocimientos
+    └── docs/                   # [NUEVO] Para descargas PDF/PPTX
+```

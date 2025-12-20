@@ -13,15 +13,41 @@ from utils.data_loader import (
 
 # Configuración de la página
 st.set_page_config(
-    page_title="Tests IFCT0209 - Operador de Sistemas",
+    page_title="Portada - IFCT0209",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
+# Estilos CSS para el logo en el sidebar
+st.markdown(
+    """
+    <style>
+        [data-testid="stSidebarNav"] {
+            background-image: url(app/assets/img/logo_sidebar.png); /* Fallback si path relativo falla */
+            background-repeat: no-repeat;
+            padding-top: 20px;
+            background-position: 20px 20px;
+        }
+        /* Ajuste para intentar posicionar el logo en top del sidebar */
+        section[data-testid="stSidebar"] > div > div:nth-child(1) {
+            
+        }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+# Sidebar Logo (Streamlit native method if available or custom img)
+# st.logo("assets/img/logo_sidebar.png") # Streamlit 1.35+ feature, safer to use st.image in sidebar for compatibility
+
+with st.sidebar:
+    st.image("assets/img/logo_sidebar.png", use_container_width=True)
+
 # Título principal
-st.title("🎓 Tests - Curso de Operador de Sistemas Informáticos")
+st.title("🎓 Portada - Curso de Operador de Sistemas Informáticos")
 st.markdown("### IFCT0209 - Certificado de Profesionalidad")
+
 
 st.markdown("---")
 

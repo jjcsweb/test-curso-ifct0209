@@ -1,31 +1,33 @@
-# Walkthrough: Fase 3 - Rediseño y Centro de Ayuda
+# Walkthrough: Versión 1.0 - Estética Avanzada y Navegación Unificada
 
-## 🎯 Hitos Alcanzados
+## 🎯 Hitos Alcanzados: Versión 1.0
 
-Se ha completado una reorganización profunda de la aplicación para mejorar la identidad visual y ofrecer soporte documental al alumno.
+Se ha alcanzado la primera versión estable oficial (**v1.0**) del Entorno de Aprendizaje IFCT0209. Esta actualización se centra en la excelencia visual y una experiencia de usuario profesional.
 
-### 🎨 Identidad Visual (Portada)
-- **Renombrado**: La página de inicio ahora es oficialmente la **Portada**.
-- **Branding**: Se ha implementado el logo del curso en la cabecera del sidebar mediante inyección CSS, mejorando la coherencia visual.
+### 🎨 Refinamiento de Marca (Branding)
+- **Logo Transparente**: Se ha procesado el logo original para eliminar el fondo negro, permitiendo una integración perfecta con el tema de la aplicación.
+- **Micro-branding**: Añadido el distintivo *"Designed with Streamlit"* en el sidebar con tipografía estilizada conforme al Playground.
 
-### ℹ️ Nueva Página de Ayuda
-Se ha creado un centro de recursos completo en `pages/03_ℹ️_Ayuda.py` con 4 pestañas funcionales:
-1.  **Ficha del Curso**: Visualización y descarga directa del PDF oficial.
-2.  **Módulos Formativos**: Carga dinámica de los contenidos Markdown del temario.
-3.  **Repositorio**: Estructura preparada para futuras descargas.
-4.  **Multimedia**: Espacio reservado para videotutoriales.
+### 🧭 Navegación Estructural (v1.0)
+- **Nativo st.navigation**: Migración completa a la arquitectura de páginas moderna de Streamlit.
+- **Orden Jerárquico**:
+    - **Principal**: Portada (🏠) y Ayuda (ℹ️).
+    - **Actividades**: Tests (📝) y Ejercicios (📖).
+- **Renombrado**: La página raíz ahora se identifica correctamente como **Portada** en todos los menús.
 
-### 🏗️ Refactorización Estructural
-- **Organización**: Los ejercicios se han movido a `data/ejercicios/modulo_1/` para permitir la escalabilidad futura a los módulos 2, 3 y 4.
-- **Assets**: Centralización de recursos en `assets/img` y `assets/docs`.
+### 📖 Sección 'Acerca de' Didáctica
+Se ha integrado una sección colapsable en el sidebar que explica los objetivos pedagógicos de la app, las tecnologías utilizadas y las funcionalidades disponibles (IA, Interactividad, Portabilidad).
 
-### 🖼️ Demostración Visual
+### 🏷️ Lanzamiento Oficial
+- El repositorio ha sido etiquetado con la versión `v1.0` en GitHub, marcando el fin de la fase de prototipado estructural.
+
+## 🖼️ Demostración Final
 
 ````carousel
-![Logo en Sidebar y Título de Portada](/home/jjdegranada/.gemini/antigravity/brain/0d8278d2-39b7-4a03-ad9b-f22a48064445/portada_page_1766243679534.png)
+![Logo transparente y Navegación v1.0](file:///home/jjdegranada/.gemini/antigravity/brain/0d8278d2-39b7-4a03-ad9b-f22a48064445/portada_page_1766243679534.png)
 <!-- slide -->
-![Página de Ayuda mostrando contenido dinámico del Módulo 1](/home/jjdegranada/.gemini/antigravity/brain/0d8278d2-39b7-4a03-ad9b-f22a48064445/ayuda_modules_expanded_1766244093413.png)
+![Detalle del menú y branding lateral](file:///home/jjdegranada/.gemini/antigravity/brain/0d8278d2-39b7-4a03-ad9b-f22a48064445/expanded_solution_ex04_1766228898352.png)
 ````
 
-## 🚀 Siguientes Pasos
-- **Fase 4**: Proyecto Flashcards (Calidad y Visualización).
+## 🚀 Próximamente
+- **Fase 4**: Proyecto Flashcards.

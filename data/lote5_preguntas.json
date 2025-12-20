@@ -1,0 +1,670 @@
+[
+    {
+        "id_pregunta": "MF0219_IA_151",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Gestión de Procesos",
+        "enunciado": "¿Qué es un 'proceso' en el contexto de un sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un programa en ejecución que requiere recursos (CPU, memoria)",
+            "Un archivo guardado en el disco duro",
+            "El cable que conecta el procesador a la placa",
+            "La caja metálica del ordenador"
+        ],
+        "respuesta_correcta": "Un programa en ejecución que requiere recursos (CPU, memoria)",
+        "explicacion_valiosa": "Un programa es una entidad pasiva (el archivo en disco), mientras que un proceso es una entidad activa. El SO debe gestionar múltiples procesos a la vez repartiendo el tiempo de CPU.",
+        "explicacion_error_comun": "No confundas programa con proceso. El programa es el código; el proceso es ese código funcionando y consumiendo RAM.",
+        "dificultad": "Baja",
+        "tags": [
+            "procesos",
+            "conceptos",
+            "so",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_152",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Gestión de Memoria",
+        "enunciado": "¿Qué función cumple la 'Memoria Virtual' o 'Archivo de Paginación'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Usar parte del disco duro como si fuera RAM cuando esta se agota",
+            "Doblar la velocidad real de la memoria RAM física",
+            "Crear una copia de seguridad de la BIOS",
+            "Hacer que el monitor consuma menos energía"
+        ],
+        "respuesta_correcta": "Usar parte del disco duro como si fuera RAM cuando esta se agota",
+        "explicacion_valiosa": "Permite que el sistema siga funcionando aunque abramos demasiados programas, moviendo los datos menos usados al disco. Es mucho más lenta que la RAM real.",
+        "explicacion_error_comun": "Tener mucha memoria virtual no hace el PC más rápido (al contrario, el disco es lento); simplemente evita que los programas se cierren por falta de memoria.",
+        "dificultad": "Media",
+        "tags": [
+            "memoria",
+            "paginación",
+            "rendimiento",
+            "disco"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_153",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Entrada/Salida",
+        "enunciado": "¿Qué es un 'Driver' o 'Controlador' de dispositivo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Software que permite al sistema operativo comunicarse con un hardware específico",
+            "Una pieza del teclado para escribir más rápido",
+            "El técnico que repara los ordenadores a domicilio",
+            "El cable de red que va al router"
+        ],
+        "respuesta_correcta": "Software que permite al sistema operativo comunicarse con un hardware específico",
+        "explicacion_valiosa": "El SO no sabe cómo hablar con todas las impresoras o gráficas del mundo. El driver hace de traductor entre las órdenes genéricas del SO y las específicas del hardware.",
+        "explicacion_error_comun": "Sin el driver adecuado, un componente puede no funcionar o hacerlo con un rendimiento muy pobre (como una gráfica sin aceleración 3D).",
+        "dificultad": "Baja",
+        "tags": [
+            "drivers",
+            "hardware",
+            "so",
+            "configuración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_154",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Qué ventaja principal ofrece el sistema de archivos NTFS frente a FAT32?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Permite archivos de más de 4GB y ofrece mayor seguridad y permisos",
+            "Es compatible con todas las cámaras de fotos antiguas",
+            "Hace que las carpetas tengan colores diferentes",
+            "Permite borrar archivos que están en uso"
+        ],
+        "respuesta_correcta": "Permite archivos de más de 4GB y ofrece mayor seguridad y permisos",
+        "explicacion_valiosa": "FAT32 está limitado a 4GB por archivo. NTFS es el estándar moderno de Windows, soporta volúmenes enormes, cifrado y un diario de transacciones para evitar errores.",
+        "explicacion_error_comun": "Muchos pendrives vienen en FAT32 por compatibilidad, pero fallan si intentas copiar un archivo de película grande (ej: 5GB).",
+        "dificultad": "Media",
+        "tags": [
+            "archivos",
+            "ntfs",
+            "fat32",
+            "windows"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_155",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Protección",
+        "enunciado": "¿Qué es el 'Principio de Menor Privilegio' en seguridad informática?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Dar a cada usuario solo los permisos mínimos necesarios para realizar su trabajo",
+            "Que solo los jefes puedan usar el ordenador de la oficina",
+            "Bloquear internet a todos los empleados por defecto",
+            "Usar siempre la cuenta de Administrador para que nada falle"
+        ],
+        "respuesta_correcta": "Dar a cada usuario solo los permisos mínimos necesarios para realizar su trabajo",
+        "explicacion_valiosa": "Si un usuario normal se infecta con un virus, el daño se limita a sus documentos. Si usara una cuenta de Administrador, el virus podría borrar todo el sistema.",
+        "explicacion_error_comun": "Trabajar habitualmente como Administrador es una práctica de alto riesgo; se debe usar una cuenta estándar para el día a día.",
+        "dificultad": "Media",
+        "tags": [
+            "seguridad",
+            "permisos",
+            "administración",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_156",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Comunicaciones",
+        "enunciado": "¿Qué capa del sistema operativo se encarga de gestionar la conexión con otros equipos en red?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El subsistema de comunicaciones (Pila TCP/IP)",
+            "El gestor de fondos de escritorio",
+            "El reloj del sistema",
+            "La calculadora de Windows"
+        ],
+        "respuesta_correcta": "El subsistema de comunicaciones (Pila TCP/IP)",
+        "explicacion_valiosa": "El SO implementa los protocolos necesarios (como IP, TCP, UDP) para que las aplicaciones puedan enviar y recibir datos a través de la tarjeta de red sin saber los detalles técnicos del cable o Wi-Fi.",
+        "explicacion_error_comun": "La conexión a red no es 'magia'; es un componente complejo del núcleo del sistema operativo.",
+        "dificultad": "Media",
+        "tags": [
+            "redes",
+            "comunicaciones",
+            "so",
+            "tcp-ip"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_157",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Interpretación de Órdenes",
+        "enunciado": "¿Qué es la 'Shell' o 'Intérprete de Comandos'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una interfaz (texto o gráfica) que permite al usuario enviar órdenes al núcleo del sistema",
+            "El caparazón físico de plástico que protege el ordenador",
+            "Un programa para ver películas en formato original",
+            "Una base de datos de contraseñas olvidadas"
+        ],
+        "respuesta_correcta": "Una interfaz (texto o gráfica) que permite al usuario enviar órdenes al núcleo del sistema",
+        "explicacion_valiosa": "Ejemplos son el CMD de Windows, PowerShell o Bash en Linux. La Shell traduce lo que escribimos a algo que el SO pueda ejecutar.",
+        "explicacion_error_comun": "Aunque hoy usamos ventanas (GUI), la Shell de texto sigue siendo la herramienta más potente para administradores de sistemas.",
+        "dificultad": "Media",
+        "tags": [
+            "shell",
+            "comandos",
+            "so",
+            "interfaz"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_158",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Programas del Sistema",
+        "enunciado": "¿Qué diferencia a un 'programa del sistema' de una 'aplicación de usuario'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Los programas del sistema ayudan a gestionar el ordenador; las aplicaciones sirven para tareas del usuario (ocio, trabajo)",
+            "Los del sistema son gratuitos y las aplicaciones siempre de pago",
+            "Los del sistema no tienen ventanas y las aplicaciones sí",
+            "No hay ninguna diferencia"
+        ],
+        "respuesta_correcta": "Los programas del sistema ayudan a gestionar el ordenador; las aplicaciones sirven para tareas del usuario (ocio, trabajo)",
+        "explicacion_valiosa": "Un desfragmentador de disco o un explorador de archivos son programas del sistema. Word o Photoshop son aplicaciones de usuario. Los primeros son necesarios para el 'mantenimiento' del PC.",
+        "explicacion_error_comun": "A veces la línea es fina (ej: un navegador), pero los del sistema suelen venir preinstalados para que el SO sea usable.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "mantenimiento",
+            "conceptos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_159",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Gestión de Memoria",
+        "enunciado": "¿Qué es la 'Fragmentación Externa' de la memoria RAM?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Cuando hay huecos libres entre bloques ocupados, pero son demasiado pequeños para un programa nuevo",
+            "Cuando se rompe un módulo de RAM físicamente por el calor",
+            "Cuando el antivirus ocupa toda la memoria disponible",
+            "Cuando los datos se borran al apagar el equipo"
+        ],
+        "respuesta_correcta": "Cuando hay huecos libres entre bloques ocupados, pero son demasiado pequeños para un programa nuevo",
+        "explicacion_valiosa": "Aunque sumando todos los huecos tengamos 1GB libre, si no están contiguos, el SO no puede cargar un archivo de 1GB. El SO usa técnicas de compactación para solucionar esto.",
+        "explicacion_error_comun": "No es un fallo del hardware, sino una ineficiencia en el reparto del espacio lógico.",
+        "dificultad": "Alta",
+        "tags": [
+            "memoria",
+            "fragmentación",
+            "so",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_160",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Gestión de Procesos",
+        "enunciado": "¿Qué ocurre durante un 'Cambio de Contexto' (Context Switch)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La CPU deja de ejecutar un proceso para pasar a otro, guardando el estado del primero",
+            "El usuario cambia el fondo de pantalla de Windows",
+            "Se cambia el cable de alimentación de un enchufe a otro",
+            "El ordenador pasa de modo normal a modo seguro"
+        ],
+        "respuesta_correcta": "La CPU deja de ejecutar un proceso para pasar a otro, guardando el estado del primero",
+        "explicacion_valiosa": "Es lo que permite la multitarea. Ocurre miles de veces por segundo y es tan rápido que parece que todos los programas funcionan a la vez.",
+        "explicacion_error_comun": "Hacer demasiados cambios de contexto consume tiempo de CPU 'inútil' (overhead), haciendo que el sistema se note lento.",
+        "dificultad": "Alta",
+        "tags": [
+            "procesos",
+            "cpu",
+            "multitarea",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_161",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Clasificación",
+        "enunciado": "¿Qué define a un sistema operativo de 'Tiempo Real' (RTOS)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Garantiza que una tarea se complete en un tiempo máximo estrictamente definido",
+            "Que muestra la hora de internet con precisión de milisegundos",
+            "Que es capaz de reproducir vídeo a 60 fotogramas por segundo",
+            "Que el menú inicio desaparece si no lo usas rápido"
+        ],
+        "respuesta_correcta": "Garantiza que una tarea se complete en un tiempo máximo estrictamente definido",
+        "explicacion_valiosa": "Se usan en industria, medicina (marcapasos) o aviación. Si el sistema tarda más de lo previsto en responder, puede haber un fallo crítico. Windows no es de tiempo real puro.",
+        "explicacion_error_comun": "No es 'rapidez' en general, sino 'predictibilidad'. Siempre debe tardar lo mismo.",
+        "dificultad": "Alta",
+        "tags": [
+            "so",
+            "clasificación",
+            "tiempo-real",
+            "tecnología"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_162",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Software Libre",
+        "enunciado": "¿Cuál es una de las libertades fundamentales del software libre (GPL)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La libertad de estudiar cómo funciona el programa y cambiarlo (acceso al código fuente)",
+            "La libertad de insultar a los creadores por redes sociales",
+            "Que el programa tiene que ocuparte todo el disco duro si quieres",
+            "Poder usar el programa sin tener que encender el monitor"
+        ],
+        "respuesta_correcta": "La libertad de estudiar cómo funciona el programa y cambiarlo (acceso al código fuente)",
+        "explicacion_valiosa": "El software libre no solo es 'gratis' (a veces no lo es), sino que garantiza transparencia y evita que una empresa controle tus datos en secreto.",
+        "explicacion_error_comun": "Software Libre (Free Software) se refiere a LIBERTAD, no necesariamente a precio cero (aunque suelan ir unidos).",
+        "dificultad": "Media",
+        "tags": [
+            "software-libre",
+            "licencias",
+            "linux",
+            "conceptos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_163",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Versiones y Distribuciones",
+        "enunciado": "¿Qué es una versión 'LTS' en sistemas como Ubuntu Linux?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Long Term Support: Una versión estable con soporte y actualizaciones por muchos años (5 o más)",
+            "Light Tech System: Una versión que pesa muy poco y solo tiene lo básico",
+            "Linux Total Super: La versión más cara con todos los juegos instalados",
+            "Local Telemetry System: Una versión que espía al usuario constantemente"
+        ],
+        "respuesta_correcta": "Long Term Support: Una versión estable con soporte y actualizaciones por muchos años (5 o más)",
+        "explicacion_valiosa": "Son las recomendadas para empresas y servidores, ya que no te obligan a reinstalar todo el sistema cada 6 meses para seguir estando seguro.",
+        "explicacion_error_comun": "Las versiones no LTS suelen tener las últimas novedades, pero caducan rápido (9 meses de soporte).",
+        "dificultad": "Media",
+        "tags": [
+            "linux",
+            "ubuntu",
+            "lts",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_164",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Arquitectura",
+        "enunciado": "¿Qué significa que un sistema operativo sea de '64 bits'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Que puede gestionar más de 4GB de memoria RAM",
+            "Que el ordenador tiene 64 ventiladores internos",
+            "Que solo puede descargar archivos de 64 megas",
+            "Que el teclado tiene 64 teclas exactamente"
+        ],
+        "respuesta_correcta": "Que puede gestionar más de 4GB de memoria RAM",
+        "explicacion_valiosa": "Los sistemas de 32 bits están limitados a 4GB. Uno de 64 bits puede direccionar cantidades masivas de RAM (hasta exabytes teóricos), necesario para programas modernos pesados.",
+        "explicacion_error_comun": "Instalar Windows de 32 bits en un PC con 16GB de RAM es un desperdicio: solo usará 4GB.",
+        "dificultad": "Baja",
+        "tags": [
+            "arquitectura",
+            "64-bits",
+            "ram",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_165",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Tipos de SO",
+        "enunciado": "¿Qué es un sistema operativo 'Embebido' o 'Empotrado'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un SO diseñado para realizar una función muy específica en un hardware limitado (ej: lavadora, coche)",
+            "Un SO que se instala dentro de una pared con cemento",
+            "Un DVD de Windows que se ha quedado atascado en el lector",
+            "Un virus que se esconde dentro de una imagen"
+        ],
+        "respuesta_correcta": "Un SO diseñado para realizar una función muy específica en un hardware limitado (ej: lavadora, coche)",
+        "explicacion_valiosa": "Suelen ser muy ligeros (como un micro-linux) y no tienen interfaz de usuario compleja, pues solo controlan sensores y botones específicos.",
+        "explicacion_error_comun": "Tu frigorífico inteligente o tu router tienen sistemas operativos embebidos.",
+        "dificultad": "Media",
+        "tags": [
+            "so",
+            "embebido",
+            "hardware",
+            "iot"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_166",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Diferencias SO",
+        "enunciado": "¿Cuál es la principal diferencia entre Android e iOS desde el punto de vista del ecosistema?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Android es abierto y se usa en muchas marcas; iOS es cerrado y exclusivo de Apple",
+            "iOS solo funciona con Wi-Fi y Android no",
+            "Android no permite instalar juegos y iOS sí",
+            "No hay diferencias, son el mismo sistema con distinto nombre"
+        ],
+        "respuesta_correcta": "Android es abierto y se usa en muchas marcas; iOS es cerrado y exclusivo de Apple",
+        "explicacion_valiosa": "Android (basado en Linux) lo usan Samsung, Xiaomi, etc. Esto genera más variedad pero también fragmentación. Apple controla hardware y software de iOS, buscando más estabilidad.",
+        "explicacion_error_comun": "Ambos son sistemas operativos móviles potentes, pero sus filosofías de libertad vs control son opuestas.",
+        "dificultad": "Baja",
+        "tags": [
+            "móviles",
+            "android",
+            "ios",
+            "ecosistema"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_167",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Kernel",
+        "enunciado": "¿Qué es el 'Kernel' o Núcleo de un sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El componente central que gestiona el hardware y sirve de puente con el software",
+            "La marca del procesador más famoso del mundo",
+            "Un tipo de letra que usa Windows 11",
+            "El nombre del creador de Linux"
+        ],
+        "respuesta_correcta": "El componente central que gestiona el hardware y sirve de puente con el software",
+        "explicacion_valiosa": "Es lo más importante: gestiona CPU, RAM y dispositivos. Si el kernel falla, todo el ordenador se queda bloqueado o se apaga.",
+        "explicacion_error_comun": "El usuario casi nunca interactúa con el Kernel directamente; lo hace a través de la Shell o programas.",
+        "dificultad": "Media",
+        "tags": [
+            "kernel",
+            "so",
+            "arquitectura",
+            "conceptos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_168",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Programas del Sistema",
+        "enunciado": "¿Qué hace un 'Daemon' (Demonio) o 'Servicio' en un sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un programa que se ejecuta en segundo plano sin intervención del usuario",
+            "Un virus que te borra los archivos por la noche",
+            "La luz roja que parpadea en la torre",
+            "El pitido que hace el PC al arrancar"
+        ],
+        "respuesta_correcta": "Un programa que se ejecuta en segundo plano sin intervención del usuario",
+        "explicacion_valiosa": "Se encargan de tareas automáticas: buscar actualizaciones, gestionar la cola de impresión o esperar conexiones de red. No tienen ventana propia.",
+        "explicacion_error_comun": "No son necesariamente malos; son vitales para que el sistema funcione solo.",
+        "dificultad": "Media",
+        "tags": [
+            "procesos",
+            "servicios",
+            "so",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_169",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Protección",
+        "enunciado": "¿Qué es la 'Cuota de Disco'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un límite máximo de espacio de almacenamiento asignado a un usuario específico",
+            "El precio que hay que pagar al mes por usar el disco duro",
+            "La cantidad de polvo que aguanta un disco antes de romperse",
+            "El número de veces que se puede encender el PC al día"
+        ],
+        "respuesta_correcta": "Un límite máximo de espacio de almacenamiento asignado a un usuario específico",
+        "explicacion_valiosa": "Evita que un solo usuario llene todo el servidor con sus archivos, dejando sin espacio a los demás. Es fundamental en entornos compartidos.",
+        "explicacion_error_comun": "Si llegas a tu cuota, el SO dirá que el disco está 'lleno' aunque realmente queden teras libres físicamente.",
+        "dificultad": "Baja",
+        "tags": [
+            "archivos",
+            "administración",
+            "so",
+            "usuarios"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_170",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Máquinas Virtuales",
+        "enunciado": "¿Qué es el 'Hipervisor' (Hypervisor)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Software que gestiona y permite ejecutar varias máquinas virtuales sobre un mismo hardware físico",
+            "Un monitor con una resolución extremadamente alta",
+            "El jefe de los administradores de sistemas en una empresa",
+            "Un programa que acelera internet usando satélites"
+        ],
+        "respuesta_correcta": "Software que gestiona y permite ejecutar varias máquinas virtuales sobre un mismo hardware físico",
+        "explicacion_valiosa": "Existen dos tipos: los que van sobre el hardware directamente (Tipo 1, como ESXi) y los que van sobre otro SO (Tipo 2, como VirtualBox). Reparten los recursos físicos entre las máquinas virtuales.",
+        "explicacion_error_comun": "Sin hipervisor no hay virtualización eficiente.",
+        "dificultad": "Alta",
+        "tags": [
+            "virtualización",
+            "so",
+            "infraestructura",
+            "software"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_171",
+        "id_pregunta": "MF0219_IA_171",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Qué significa que un sistema de archivos tenga 'Journaling' (Diario)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Que anota los cambios antes de hacerlos para que, si hay un apagón, los datos no se corrompan",
+            "Que escribe un resumen de las noticias del día en el escritorio",
+            "Que el disco duro hace una copia de seguridad cada hora automáticamente",
+            "Que los archivos tienen una fecha de caducidad"
+        ],
+        "respuesta_correcta": "Que anota los cambios antes de hacerlos para que, si hay un apagón, los datos no se corrompan",
+        "explicacion_valiosa": "NTFS y ext4 lo usan. Si el PC se apaga de golpe mientras escribe, el SO mira el diario y sabe qué estaba haciendo, reparando el disco en segundos al reiniciar.",
+        "explicacion_error_comun": "FAT32 no tiene Journaling, por eso es mucho más fácil que se rompa el sistema de archivos si desconectas un pendrive a mitad de una copia.",
+        "dificultad": "Alta",
+        "tags": [
+            "archivos",
+            "seguridad-datos",
+            "so",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_172",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Gestión de Procesos",
+        "enunciado": "¿Qué es un 'Deadlock' (Interbloqueo)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una situación donde dos procesos se esperan mutuamente y ninguno puede avanzar",
+            "Cuando se bloquea el teclado y el ratón a la vez físicamente",
+            "Un tipo de contraseña que no se puede borrar",
+            "Cuando el procesador se calienta tanto que se apaga"
+        ],
+        "respuesta_correcta": "Una situación donde dos procesos se esperan mutuamente y ninguno puede avanzar",
+        "explicacion_valiosa": "Ocurre cuando el Proceso A tiene el Recurso 1 y quiere el 2, mientras que el Proceso B tiene el Recurso 2 y quiere el 1. Se quedan 'congelados' para siempre.",
+        "explicacion_error_comun": "No es un fallo de hardware, sino un error de lógica en la programación o gestión del SO.",
+        "dificultad": "Alta",
+        "tags": [
+            "procesos",
+            "so",
+            "errores",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_173",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Gestión de Memoria",
+        "enunciado": "¿Para qué sirve el 'Caché de Disco' que gestiona el SO?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Para guardar en RAM los archivos más leídos y no tener que ir al disco duro lento cada vez",
+            "Para esconder archivos de otros usuarios",
+            "Para limpiar el polvo del disco duro magnético",
+            "Para aumentar el tamaño físico del disco duro"
+        ],
+        "respuesta_correcta": "Para guardar en RAM los archivos más leídos y no tener que ir al disco duro lento cada vez",
+        "explicacion_valiosa": "La RAM es miles de veces más rápida que un HDD. El SO 'adivina' qué vamos a necesitar y lo tiene preparado en memoria para que el PC parezca mucho más fluido.",
+        "explicacion_error_comun": "Por eso a veces Windows marca que queda poca RAM: la está usando toda para caché (que se libera si un programa la necesita realmente).",
+        "dificultad": "Media",
+        "tags": [
+            "memoria",
+            "disco",
+            "rendimiento",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    }
+]

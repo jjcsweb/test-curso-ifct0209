@@ -1,0 +1,205 @@
+[
+    {
+        "id_pregunta": "MF0219_IA_174",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Versiones Windows",
+        "enunciado": "¿Qué versión de Windows introdujo por primera vez el Menú Inicio?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Windows 95",
+            "Windows 3.1",
+            "Windows XP",
+            "Windows 10"
+        ],
+        "respuesta_correcta": "Windows 95",
+        "explicacion_valiosa": "Windows 95 fue una revolución al introducir la barra de tareas y el botón de inicio, sentando las bases de la interfaz que usamos hoy. Antes se usaba el 'Administrador de Programas'.",
+        "explicacion_error_comun": "Muchos piensan que Windows 3.1 ya lo tenía, pero ese sistema usaba ventanas flotantes para todo sin una barra de tareas central.",
+        "dificultad": "Media",
+        "tags": [
+            "windows",
+            "historia",
+            "interfaz",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_175",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Distribuciones Linux",
+        "enunciado": "¿Cuál de estas distribuciones de Linux es famosa por su enfoque extremo en la seguridad y las pruebas de penetración?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Kali Linux",
+            "Linux Mint",
+            "Ubuntu",
+            "SteamOS"
+        ],
+        "respuesta_correcta": "Kali Linux",
+        "explicacion_valiosa": "Kali viene preinstalado con cientos de herramientas para auditoría de seguridad. No se recomienda como sistema operativo de uso diario para oficina, sino para profesionales de ciberseguridad.",
+        "explicacion_error_comun": "Instalar Kali pensando que es 'mejor' que Ubuntu para navegar por internet es un error; es un sistema especializado y menos cómodo para el día a día.",
+        "dificultad": "Baja",
+        "tags": [
+            "linux",
+            "seguridad",
+            "distribuciones",
+            "hacking"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_176",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Interpretación de Órdenes",
+        "enunciado": "¿Para qué sirve el comando 'sudo' en sistemas tipo Unix/Linux?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Permite ejecutar un comando con privilegios de superusuario (root)",
+            "Sirve para apagar el monitor de forma remota",
+            "Es un comando para jugar al solitario en la terminal",
+            "Se usa para descargar aplicaciones de la Apple Store"
+        ],
+        "respuesta_correcta": "Permite ejecutar un comando con privilegios de superusuario (root)",
+        "explicacion_valiosa": "Viene de 'Substitute User DO'. Permite a un usuario normal realizar tareas administrativas sin tener que cerrar sesión y entrar como root, aumentando la seguridad.",
+        "explicacion_error_comun": "Usar sudo para todo es peligroso; solo debe usarse cuando el sistema deniega el permiso por falta de privilegios.",
+        "dificultad": "Media",
+        "tags": [
+            "linux",
+            "comandos",
+            "permisos",
+            "seguridad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_177",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Software Libre",
+        "enunciado": "¿Qué significa el término 'Copyleft'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un método para garantizar que las versiones modificadas de un programa sigan siendo libres",
+            "Que está prohibido copiar el software bajo cualquier concepto",
+            "Que solo se puede copiar con la mano izquierda",
+            "Un error que ocurre al intentar imprimir un PDF"
+        ],
+        "respuesta_correcta": "Un método para garantizar que las versiones modificadas de un programa sigan siendo libres",
+        "explicacion_valiosa": "A diferencia del Copyright que restringe, el Copyleft usa la ley para obligar a que si mejoras un programa libre, tu mejora también lo sea. La licencia GPL es el mejor ejemplo.",
+        "explicacion_error_comun": "Mucha gente piensa que es lo mismo que 'Dominio Público', pero no: el Dominio Público no obliga a nada, el Copyleft obliga a compartir.",
+        "dificultad": "Alta",
+        "tags": [
+            "licencias",
+            "copyleft",
+            "software-libre",
+            "conceptos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_178",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Sistemas Móviles",
+        "enunciado": "Un usuario quiere un sistema móvil donde pueda instalar aplicaciones desde fuera de la tienda oficial (sideloading) con facilidad. ¿Qué sistema le permite esto?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Android",
+            "iOS (sin jailbreak)",
+            "Windows Phone antiguo",
+            "BlackBerry OS"
+        ],
+        "respuesta_correcta": "Android",
+        "explicacion_valiosa": "Android permite activar 'Orígenes desconocidos' e instalar archivos .APK directamente. iOS es un 'jardín vallado' donde Apple controla estrictamente qué se puede instalar.",
+        "explicacion_error_comun": "El sideloading es útil para desarrolladores, pero peligroso para usuarios inexpertos ya que es la vía principal de entrada de malware en móviles.",
+        "dificultad": "Baja",
+        "tags": [
+            "móviles",
+            "android",
+            "ios",
+            "aplicaciones"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_179",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD3",
+        "unidad_nombre": "Elementos de un sistema operativo",
+        "tema": "Protección",
+        "enunciado": "¿Cuál es la función del 'Cortafuegos' (Firewall) integrado en el sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Filtrar y bloquear el tráfico de red entrante y saliente no deseado",
+            "Evitar que el procesador se caliente físicamente",
+            "Apagar el ordenador si detecta humo en la habitación",
+            "Limpiar los archivos temporales que ocupan mucho espacio"
+        ],
+        "respuesta_correcta": "Filtrar y bloquear el tráfico de red entrante y saliente no deseado",
+        "explicacion_valiosa": "Actúa como un portero. Decide qué programas pueden usar internet y quién desde fuera puede intentar conectar con tu PC. Es la primera barrera contra ataques externos.",
+        "explicacion_error_comun": "Tener un Firewall no sustituye al Antivirus; el firewall bloquea 'conexiones', el antivirus bloquea 'archivos infectados'.",
+        "dificultad": "Baja",
+        "tags": [
+            "seguridad",
+            "firewall",
+            "redes",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_180",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD4",
+        "unidad_nombre": "Sistemas operativos actuales",
+        "tema": "Evolución SO",
+        "enunciado": "¿Qué tecnología ha permitido que los sistemas operativos modernos no necesiten formatear todo el disco para cambiar de versión?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Actualizaciones 'in-place' (sobre el sistema)",
+            "La invención del puerto USB-C",
+            "El uso de pantallas táctiles",
+            "Que los teclados ahora sean inalámbricos"
+        ],
+        "respuesta_correcta": "Actualizaciones 'in-place' (sobre el sistema)",
+        "explicacion_valiosa": "Sistemas como Windows 10/11 o macOS permiten 'actualizar' manteniendo tus archivos y programas, reemplazando solo el núcleo y librerías del sistema antiguo. Antiguamente cada versión requería borrarlo todo.",
+        "explicacion_error_comun": "Aunque sea cómodo, a veces una instalación 'limpia' es mejor si el sistema antiguo tiene muchos errores acumulados.",
+        "dificultad": "Media",
+        "tags": [
+            "actualización",
+            "mantenimiento",
+            "so",
+            "windows"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    }
+]

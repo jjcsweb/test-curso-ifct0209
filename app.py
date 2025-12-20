@@ -45,8 +45,10 @@ pages = {
     "Actividades": [
         st.Page("pages/test.py", title="Realizar Test", icon="📝"),
         st.Page("pages/ejercicios.py", title="Ejercicios Interactivos", icon="📖"),
+        st.Page("pages/flashcards.py", title="Flashcards Técnicas", icon="🗂️"),
     ]
 }
+
 
 # 6. Inicializar Navegación
 pg = st.navigation(pages)
@@ -66,9 +68,11 @@ with st.sidebar:
         - **Acceso Centralizado**: Toda tu documentación (Ficha, Unidades, PPTX) en un solo lugar.
         
         #### 🚀 Funcionalidades Clave:
-        - **IA Enriquecida**: 40 preguntas generadas por modelos de IA para profundizar en temas críticos de hardware y software.
-        - **Interactividad**: Soluciones a ejercicios ocultas mediante bloques colapsables para fomentar la reflexión del alumno.
-        - **Portabilidad**: Diseño responsive basado en *Streamlit* que permite el estudio desde cualquier dispositivo.
+        - **IA Enriquecida**: 40 preguntas generadas por modelos de IA para profundizar en temas críticos.
+        - **Interactividad**: Soluciones mediante bloques colapsables.
+        - **Flashcards Visuales**: Tarjetas técnicas interactivas para el refuerzo de hardware y arquitectura.
+        - **Portabilidad**: Diseño responsive basado en *Streamlit*.
+
         
         **Desarrollado con**: Antigravity AI
         **Arquitecto**: Juan Cuevas

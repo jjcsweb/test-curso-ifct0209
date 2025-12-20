@@ -21,11 +21,28 @@
     - Actualizar logo usando `st.logo`.
     - Expandir sección "Acerca de".
 
-### Fase 4: Proyecto Flashcards (Próximamente)
-Sistema de estudio visual basado en "Tarjetas de Memoria".
-- **Concepto**: Prioridad calidad vs cantidad.
-- **Formato**: Imagen + Pregunta Interactiva.
-- **Fuente**: Basado en documentos del curso y ejercicios clave.
+### Fase 4: Proyecto Flashcards (Calidad Visual)
+Sistema de estudio basado en tarjetas de memoria interactivas para reforzar conceptos visuales.
+
+**1. Filosofía de Diseño:**
+- **Prioridad**: Calidad sobre cantidad. Centrado en identificar componentes físicos y esquemas lógicos.
+- **Interactividad**: Efecto "Flip" (Giro) para ver la respuesta.
+- **Gamificación**: Botones de "Lo sé" / "Repasar" para autogestión del estudio.
+
+**2. Componentes de una Flashcard:**
+- **Anverso (Front)**: Imagen de alta calidad + Pregunta corta.
+- **Reverso (Back)**: Término técnico + Explicación "Flash" (máximo 2 párrafos) + Tag de tema.
+
+**3. Categorías Iniciales (MF0219_2):**
+- **Hardware**: Identificación de conectores (SATA, ATX, PCIe), sockets de CPU y tipos de RAM.
+- **Software**: Iconos de sistemas de archivos, esquemas de particionado (MBR vs GPT) y modos de CPU.
+- **Mantenimiento**: Herramientas físicas y capturas de herramientas de diagnóstico.
+
+**4. Arquitectura Técnica:**
+- **Almacenamiento**: `data/flashcards.json`.
+- **Media**: Carpeta `assets/flashcards/` para imágenes optimizadas.
+- **UI**: Uso de `st.components.v1.html` para un efecto de giro fluido o botones de alternancia en Streamlit.
+
 
 ### Fase 5: Persistencia y Administración (Futuro)
 - Supabase (Usuarios/Tracking) y Panel Admin.

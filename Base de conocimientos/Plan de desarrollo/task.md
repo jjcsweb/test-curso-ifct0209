@@ -19,9 +19,18 @@
 - [x] **Lanzamiento**:
     - [x] Etiquetado oficial `v1.0` en Git.
 
-## ⏳ Fase 4: Proyecto Flashcards (Próxima)
-- [ ] Diseño de tarjetas didácticas.
-- [ ] Selección de material de alta calidad.
+## ⏳ Fase 4: Proyecto Flashcards (Calidad Visual)
+- [ ] **Estructura de Datos**:
+    - [ ] Crear `data/flashcards.json`.
+    - [ ] Definir esquema: Anverso (Img+Pregunta) / Reverso (Respuesta+Explicación).
+- [ ] **Contenido de Alta Calidad**:
+    - [ ] Seleccionar 20 conceptos clave de Hardware (MF0219_2).
+    - [ ] Generar imágenes/esquemas técnicos para cada tarjeta.
+- [ ] **Desarrollo Interfaz**:
+    - [ ] Crear `pages/04_🗂️_Flashcards.py`.
+    - [ ] Implementar visor interactivo con efecto de giro o alternancia.
+    - [ ] Añadir sistema de autoevaluación (Lo sé / Repasar).
+
 
 ## ⚙️ Fase 5: Persistencia (Futuro)
 - [ ] Integración con Supabase.

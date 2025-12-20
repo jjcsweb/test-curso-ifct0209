@@ -1,33 +1,23 @@
-# Walkthrough: Versión 1.0 - Estética Avanzada y Navegación Unificada
+# Walkthrough: Versión 1.1 - Logo Multi-tema y Estética Final
 
-## 🎯 Hitos Alcanzados: Versión 1.0
+## 🎯 Hitos Alcanzados: Versión 1.1
 
-Se ha alcanzado la primera versión estable oficial (**v1.0**) del Entorno de Aprendizaje IFCT0209. Esta actualización se centra en la excelencia visual y una experiencia de usuario profesional.
+Se ha publicado la revisión **v1.1** con una mejora crítica en la identidad visual.
 
-### 🎨 Refinamiento de Marca (Branding)
-- **Logo Transparente**: Se ha procesado el logo original para eliminar el fondo negro, permitiendo una integración perfecta con el tema de la aplicación.
-- **Micro-branding**: Añadido el distintivo *"Designed with Streamlit"* en el sidebar con tipografía estilizada conforme al Playground.
+### 🌓 Visibilidad Multi-tema (Light/Dark)
+- **Logo Adaptativo**: Se ha transformado el logo a un tono **Azul Corporativo** (`rgb(61, 157, 243)`). 
+- **Solución**: Antes el logo era blanco y se perdía al activar el tema claro de Streamlit. Ahora es perfectamente legible tanto en el sidebar oscuro como en el fondo blanco del tema claro.
+- **Coherencia**: El color del logo coincide ahora con el micro-branding *"Designed with Streamlit"*, unificando la paleta de colores de la interfaz.
 
-### 🧭 Navegación Estructural (v1.0)
-- **Nativo st.navigation**: Migración completa a la arquitectura de páginas moderna de Streamlit.
-- **Orden Jerárquico**:
-    - **Principal**: Portada (🏠) y Ayuda (ℹ️).
-    - **Actividades**: Tests (📝) y Ejercicios (📖).
-- **Renombrado**: La página raíz ahora se identifica correctamente como **Portada** en todos los menús.
+### 🏷️ Actualización de Versión
+- El repositorio ha sido actualizado con la etiqueta **`v1.1`**.
+- La rama `main` de GitHub contiene ya el logo optimizado.
 
-### 📖 Sección 'Acerca de' Didáctica
-Se ha integrado una sección colapsable en el sidebar que explica los objetivos pedagógicos de la app, las tecnologías utilizadas y las funcionalidades disponibles (IA, Interactividad, Portabilidad).
-
-### 🏷️ Lanzamiento Oficial
-- El repositorio ha sido etiquetado con la versión `v1.0` en GitHub, marcando el fin de la fase de prototipado estructural.
-
-## 🖼️ Demostración Final
+## 🖼️ Demostración de Visibilidad
 
 ````carousel
-![Logo transparente y Navegación v1.0](file:///home/jjdegranada/.gemini/antigravity/brain/0d8278d2-39b7-4a03-ad9b-f22a48064445/portada_page_1766243679534.png)
-<!-- slide -->
-![Detalle del menú y branding lateral](file:///home/jjdegranada/.gemini/antigravity/brain/0d8278d2-39b7-4a03-ad9b-f22a48064445/expanded_solution_ex04_1766228898352.png)
+![Logo azul visible en ambos temas](file:///home/jjdegranada/Escritorio/IA/test_curso/assets/img/logo_sidebar.png)
 ````
 
-## 🚀 Próximamente
+## 🚀 Siguientes Pasos
 - **Fase 4**: Proyecto Flashcards.

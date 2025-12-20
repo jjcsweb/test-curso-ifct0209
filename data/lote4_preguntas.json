@@ -1,0 +1,1163 @@
+[
+    {
+        "id_pregunta": "MF0219_IA_111",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Resolución de Problemas",
+        "enunciado": "Un cliente se queja de que su ordenador se apaga de golpe a los 10 minutos de empezar a jugar a un título exigente. ¿Cuál es la causa física más probable?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Sobrecalentamiento de la CPU o GPU por suciedad en los ventiladores",
+            "Falta de espacio en el disco duro",
+            "El monitor tiene poco brillo",
+            "La versión de Windows es antigua"
+        ],
+        "respuesta_correcta": "Sobrecalentamiento de la CPU o GPU por suciedad en los ventiladores",
+        "explicacion_valiosa": "Los componentes modernos tienen sensores térmicos. Si la temperatura sube demasiado, el sistema corta la energía para evitar que el chip se funda (apagado térmico). Jugar exige el máximo rendimiento y genera mucho calor.",
+        "explicacion_error_comun": "Muchos usuarios piensan que es un virus, pero un apagado repentino 'en seco' suele ser hardware (calor o fuente de alimentación defectuosa).",
+        "dificultad": "Media",
+        "tags": [
+            "mantenimiento",
+            "hardware",
+            "temperatura",
+            "cpu"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_112",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Seguridad",
+        "enunciado": "Recibes un correo sospechoso con un archivo llamado 'factura.pdf.exe'. ¿Qué riesgo real corres si lo abres?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Es un ejecutable que probablemente sea malware, camuflado con una doble extensión",
+            "Es un PDF de alta seguridad que requiere Windows Pro",
+            "Simplemente verás una factura en blanco",
+            "El ordenador irá más rápido tras limpiar el sistema"
+        ],
+        "respuesta_correcta": "Es un ejecutable que probablemente sea malware, camuflado con una doble extensión",
+        "explicacion_valiosa": "Windows, por defecto, oculta las extensiones conocidas. El usuario ve 'factura.pdf' y piensa que es seguro, pero el .exe final es el que el SO usa para ejecutar código dañino. Es una técnica clásica de 'phishing'.",
+        "explicacion_error_comun": "Nunca confíes en el icono del archivo; confía siempre en la extensión real que muestra el sistema tras desactivar 'Ocultar extensiones'.",
+        "dificultad": "Baja",
+        "tags": [
+            "seguridad",
+            "malware",
+            "extensiones",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_113",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Montaje",
+        "enunciado": "Vas a instalar una CPU nueva. ¿Qué es imprescindible colocar entre el procesador y el disipador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Pasta térmica para mejorar la transferencia de calor",
+            "Un trozo de cartón para que no se raye",
+            "Pegamento de contacto rápido",
+            "Papel de aluminio para reflejar el calor"
+        ],
+        "respuesta_correcta": "Pasta térmica para mejorar la transferencia de calor",
+        "explicacion_valiosa": "Aunque las superficies parezcan lisas, tienen micro-rugosidades con aire (que es un aislante térmico). La pasta térmica rellena esos huecos y permite que el calor pase eficientemente al disipador.",
+        "explicacion_error_comun": "Poner demasiada pasta es tan malo como poner poca; se debe aplicar una capa muy fina o una gota del tamaño de un guisante en el centro.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "mantenimiento",
+            "montaje",
+            "cpu"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_114",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "Un usuario quiere que su ordenador encienda en menos de 15 segundos. ¿Qué componente le recomendarías prioritariamente?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un disco SSD (Solid State Drive)",
+            "Un disco duro HDD de 4 Terabytes",
+            "Más vatios en la fuente de alimentación",
+            "Un teclado mecánico retroiluminado"
+        ],
+        "respuesta_correcta": "Un disco SSD (Solid State Drive)",
+        "explicacion_valiosa": "A diferencia de los HDD, los SSD no tienen piezas mecánicas que giran. La velocidad de acceso a los archivos del sistema es entre 10 y 100 veces superior, lo que reduce drásticamente el tiempo de carga del SO.",
+        "explicacion_error_comun": "Gastar dinero en mucha RAM no sirve de nada si el disco es lento; el 'cuello de botella' del arranque suele estar siempre en el almacenamiento.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "ssd",
+            "rendimiento",
+            "almacenamiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_115",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Redes",
+        "enunciado": "¿Qué indica el comando 'ping 127.0.0.1'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Verifica si el protocolo TCP/IP está correctamente instalado en el propio equipo (localhost)",
+            "Busca la dirección IP de Google",
+            "Mide la velocidad real de descarga de internet",
+            "Apaga el router de forma remota"
+        ],
+        "respuesta_correcta": "Verifica si el protocolo TCP/IP está correctamente instalado en el propio equipo (localhost)",
+        "explicacion_valiosa": "127.0.0.1 es la dirección de 'loopback'. Si este ping falla, el problema de red es interno del sistema operativo o de la tarjeta de red propia, no del cable ni del router.",
+        "explicacion_error_comun": "Hacer ping a 127.0.0.1 no gasta datos de internet ni sale fuera de tu ordenador.",
+        "dificultad": "Media",
+        "tags": [
+            "redes",
+            "so",
+            "comando",
+            "diagnóstico"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_116",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Puertos",
+        "enunciado": "Estás conectando un monitor de 144Hz y resolución 4K. ¿Qué tipo de cable es el más adecuado?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "DisplayPort 1.4 o superior",
+            "VGA (cable azul de pines)",
+            "USB 2.0 estándar",
+            "HDMI 1.0 antiguo"
+        ],
+        "respuesta_correcta": "DisplayPort 1.4 o superior",
+        "explicacion_valiosa": "DisplayPort ofrece un ancho de banda muy alto necesario para frecuencias de refresco elevadas y altas resoluciones sin compresión. HDMI 2.1 también podría, pero en entornos de PC se prefiere DisplayPort por su estabilidad a altos Hz.",
+        "explicacion_error_comun": "El cable VGA es analógico y no soporta ni de lejos estas resoluciones modernas ni frecuencias altas.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "puertos",
+            "monitores",
+            "displayport"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_117",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Virtualización",
+        "enunciado": "¿Para qué sirve un software como 'VirtualBox'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Para ejecutar un sistema operativo completo dentro de otro como si fuera una aplicación",
+            "Para limpiar el polvo del interior del ordenador virtualmente",
+            "Para convertir el ordenador en una consola de juegos antigua",
+            "Para acelerar el ventilador de la tarjeta gráfica"
+        ],
+        "respuesta_correcta": "Para ejecutar un sistema operativo completo dentro de otro como si fuera una aplicación",
+        "explicacion_valiosa": "La virtualización permite probar Linux desde Windows sin riesgo de borrar nada, o usar programas antiguos de Windows XP de forma segura en Windows 11.",
+        "explicacion_error_comun": "Un sistema virtualizado consume muchos recursos del PC real (RAM y CPU), ya que el hardware tiene que 'mantener' dos sistemas a la vez.",
+        "dificultad": "Media",
+        "tags": [
+            "tecnología",
+            "virtualización",
+            "so",
+            "software"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_118",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Energía",
+        "enunciado": "¿Qué es la certificación '80 Plus' en una fuente de alimentación?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una medida de eficiencia energética que garantiza que se aprovecha al menos el 80% de la luz consumida",
+            "Que la fuente de alimentación dura 80 meses sin romperse",
+            "Que el cable mide 80 centímetros exactamente",
+            "Que la fuente puede alimentar hasta 80 periféricos a la vez"
+        ],
+        "respuesta_correcta": "Una medida de eficiencia energética que garantiza que se aprovecha al menos el 80% de la luz consumida",
+        "explicacion_valiosa": "Una fuente sin certificación desperdicia mucha energía en forma de calor. Las 80 Plus (Bronze, Silver, Gold, Platinum, Titanium) aseguran un ahorro en la factura eléctrica y menos calor dentro de la torre.",
+        "explicacion_error_comun": "Tener 80 Plus no significa que la fuente tenga más potencia (Watios), sino que es de mejor calidad y desperdicia menos.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "energía",
+            "eficiencia",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_119",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Mantenimiento",
+        "enunciado": "Te encuentras con una 'Pantalla Azul de la Muerte' (BSOD). ¿Qué dato es el más importante para empezar a diagnosticar el problema?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El código de error en mayúsculas (ej: CRITICAL_PROCESS_DIED)",
+            "La hora exacta a la que ha ocurrido",
+            "El número de veces que ha parpadeado el monitor",
+            "La marca del teclado que estás usando"
+        ],
+        "respuesta_correcta": "El código de error en mayúsculas (ej: CRITICAL_PROCESS_DIED)",
+        "explicacion_valiosa": "Ese código (o el nombre de archivo .sys que a veces aparece) indica qué driver o componente ha fallado exactamente, permitiendo buscar la solución específica en la base de conocimientos de Microsoft.",
+        "explicacion_error_comun": "Reiniciar el PC suele quitar la pantalla azul, pero si no investigas el código, el problema volverá tarde o temprano.",
+        "dificultad": "Baja",
+        "tags": [
+            "mantenimiento",
+            "windows",
+            "diagnóstico",
+            "errores"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_120",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "BIOS/UEFI",
+        "enunciado": "¿Qué es el 'Secure Boot' (Arranque Seguro)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una tecnología de la UEFI que solo permite arrancar sistemas operativos firmados digitalmente y legítimos",
+            "Una contraseña que hay que escribir cada vez que enciendes el PC",
+            "Un programa que detecta si alguien ha abierto la tapa de la torre",
+            "Un modo en el que Windows va más lento para no estropear el procesador"
+        ],
+        "respuesta_correcta": "Una tecnología de la UEFI que solo permite arrancar sistemas operativos firmados digitalmente y legítimos",
+        "explicacion_valiosa": "Evita que un virus de tipo 'rootkit' tome el control del ordenador antes incluso de que el sistema operativo se cargue. Es obligatorio tenerlo activado para instalar Windows 11.",
+        "explicacion_error_comun": "A veces hay que desactivarlo temporalmente para instalar ciertos sistemas Linux o herramientas de diagnóstico de hardware en disquetes/USBs.",
+        "dificultad": "Alta",
+        "tags": [
+            "seguridad",
+            "uefi",
+            "boot",
+            "hardware"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_121",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "RAM",
+        "enunciado": "¿Qué es el 'Dual Channel' en las placas base modernas?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una tecnología que permite a la CPU acceder a dos módulos de RAM simultáneamente, duplicando el ancho de banda",
+            "Que el ordenador puede reproducir música y vídeo a la vez",
+            "Que la placa base tiene dos procesadores instalados",
+            "Poder usar dos monitores con un solo cable"
+        ],
+        "respuesta_correcta": "Una tecnología que permite a la CPU acceder a dos módulos de RAM simultáneamente, duplicando el ancho de banda",
+        "explicacion_valiosa": "Para activarlo hay que colocar los módulos de RAM en ranuras específicas (normalmente la 2 y la 4). Mejora significativamente el rendimiento, especialmente en tareas pesadas o juegos.",
+        "explicacion_error_comun": "Tener 16 GB en un solo módulo es peor que tener 2 módulos de 8 GB aprovechando el Dual Channel.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "ram",
+            "rendimiento",
+            "dual-channel"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_122",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Administración",
+        "enunciado": "Vas a regalar tu ordenador. ¿Qué paso es el más adecuado para proteger tu privacidad?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Realizar un restablecimiento de fábrica con borrado profundo de datos",
+            "Borrar las fotos de la carpeta 'Imágenes' y vaciar la papelera",
+            "Cambiar el nombre del usuario por otro diferente",
+            "Desconectar el cable de internet antes de entregarlo"
+        ],
+        "respuesta_correcta": "Realizar un restablecimiento de fábrica con borrado profundo de datos",
+        "explicacion_valiosa": "Windows incluye una opción para 'Limpiar la unidad' que escribe datos aleatorios sobre los antiguos, haciendo casi imposible que el nuevo dueño pueda recuperar tus archivos privados con software de recuperación.",
+        "explicacion_error_comun": "Borrar archivos y vaciar la papelera NO elimina los datos del disco; solo dice que ese espacio está 'disponible', pero los archivos siguen ahí.",
+        "dificultad": "Baja",
+        "tags": [
+            "privacidad",
+            "so",
+            "seguridad",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_123",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué es un periférico de tipo 'Plug and Play'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Aquel que el sistema operativo reconoce y configura automáticamente al conectarlo",
+            "Un mando de juegos que solo funciona con pilas",
+            "Un dispositivo que requiere instalar 10 programas antes de usarlo",
+            "Un componente que se conecta obligatoriamente con el PC apagado"
+        ],
+        "respuesta_correcta": "Aquel que el sistema operativo reconoce y configura automáticamente al conectarlo",
+        "explicacion_valiosa": "Gracias a estándares como USB y bases de datos de drivers en la nube, la mayoría de ratones, teclados y cámaras web funcionan al instante sin necesidad de CDs de instalación.",
+        "explicacion_error_comun": "Aunque sea Plug and Play, a veces conviene instalar el software oficial para aprovechar funciones avanzadas (como luces RGB o botones extra).",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "periféricos",
+            "drivers",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_124",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Particionamiento",
+        "enunciado": "¿Por qué es una buena práctica tener el disco duro dividido en dos particiones (C: para sistema y D: para datos)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Porque si Windows falla y hay que formatear C:, tus archivos en D: estarán a salvo",
+            "Porque así el ordenador tiene el doble de gigabytes totales",
+            "Para que los virus no puedan saltar de una carpeta a otra",
+            "Para poder instalar dos teclados diferentes"
+        ],
+        "respuesta_correcta": "Porque si Windows falla y hay que formatear C:, tus archivos en D: estarán a salvo",
+        "explicacion_valiosa": "El formateo afecta solo a una partición. Tener tus fotos y trabajos en una partición separada te ahorra tener que hacer una copia de seguridad externa de urgencia cuando el sistema no arranca.",
+        "explicacion_error_comun": "Las particiones son divisiones LÓGICAS del mismo disco físico. Si el disco se rompe físicamente, se pierden ambas particiones.",
+        "dificultad": "Media",
+        "tags": [
+            "so",
+            "particiones",
+            "organización",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_125",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Ergonomía",
+        "enunciado": "Desde el punto de vista de la salud, ¿a qué altura debe estar situada la parte superior del monitor?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Al nivel de los ojos o ligeramente por debajo",
+            "A la altura del ombligo para ver mejor el teclado",
+            "Lo más alta posible para estirar el cuello",
+            "Pegada a la mesa y muy inclinada hacia atrás"
+        ],
+        "respuesta_correcta": "Al nivel de los ojos o ligeramente por debajo",
+        "explicacion_valiosa": "Mantener la mirada horizontal o levemente descendente evita tensiones en las vértebras cervicales y reduce la fatiga visual al trabajar muchas horas.",
+        "explicacion_error_comun": "Mucha gente usa el monitor demasiado bajo (mirando al pecho), lo que acaba provocando dolores de espalda y cuello crónicos.",
+        "dificultad": "Baja",
+        "tags": [
+            "ergonomía",
+            "salud",
+            "hardware",
+            "puesto-trabajo"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_126",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿Qué es 'Windows Update'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un servicio automático que descarga parches de seguridad, mejoras y drivers nuevos desde internet",
+            "Una tienda donde se compran ordenadores Microsoft nuevos",
+            "Un programa para cambiar el fondo de pantalla cada hora",
+            "Una forma de aumentar la memoria RAM de forma gratuita"
+        ],
+        "respuesta_correcta": "Un servicio automático que descarga parches de seguridad, mejoras y drivers nuevos desde internet",
+        "explicacion_valiosa": "Es vital mantenerlo al día. La mayoría de ataques informáticos aprovechan errores que ya han sido corregidos en actualizaciones que el usuario ha olvidado instalar.",
+        "explicacion_error_comun": "Mucha gente lo desactiva porque 'molesta' con los reinicios, pero eso deja al ordenador muy vulnerable a virus modernos.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "mantenimiento",
+            "seguridad",
+            "windows"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_127",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "Un servidor de archivos requiere alta disponibilidad. ¿Qué tecnología RAID permite que, si un disco se rompe, el sistema siga funcionando sin perder datos?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "RAID 1 (Espejo)",
+            "RAID 0 (Fraccionamiento)",
+            "No se puede, si un disco muere se pierde todo siempre",
+            "Usar un pendrive como copia de seguridad permanente"
+        ],
+        "respuesta_correcta": "RAID 1 (Espejo)",
+        "explicacion_valiosa": "RAID 1 escribe lo mismo en dos discos a la vez. Si uno falla, el otro tiene una copia exacta e instantánea, permitiendo sustituir el disco roto sin apagar siquiera el servidor a veces.",
+        "explicacion_error_comun": "RAID 0 suma la velocidad de dos discos, pero si uno se rompe, se pierde la información de AMBOS. Es muy peligroso para datos importantes.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "raid",
+            "servidores",
+            "seguridad-datos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_128",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Archivos",
+        "enunciado": "Veo un archivo llamado 'proyecto.zip'. ¿Qué significa esa extensión?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Es un contenedor que guarda uno o varios archivos comprimidos para ocupar menos espacio",
+            "Es una imagen de alta resolución",
+            "Es un virus que siempre borra el disco duro",
+            "Es un acceso directo a una página web de Microsoft"
+        ],
+        "respuesta_correcta": "Es un contenedor que guarda uno o varios archivos comprimidos para ocupar menos espacio",
+        "explicacion_valiosa": "Los archivos ZIP facilitan enviar muchos documentos por email de una sola vez y reducen el ancho de banda necesario al comprimir la información repetitiva.",
+        "explicacion_error_comun": "A veces la gente intenta abrir archivos ZIP enviándolos a la impresora directamente; primero hay que 'Extraer' o 'Descomprimir' el contenido para usarlo.",
+        "dificultad": "Baja",
+        "tags": [
+            "so",
+            "archivos",
+            "compresión",
+            "utilidades"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_129",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Placas base",
+        "enunciado": "¿Qué es el 'Chipset' de una placa base?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un conjunto de chips que gestionan el tráfico de datos entre la CPU, la memoria y los periféricos",
+            "Una pequeña batería que mantiene la hora del sistema",
+            "El nombre de la marca del procesador",
+            "Una tarjeta que se pincha para tener más puertos USB"
+        ],
+        "respuesta_correcta": "Un conjunto de chips que gestionan el tráfico de datos entre la CPU, la memoria y los periféricos",
+        "explicacion_valiosa": "El chipset determina qué procesadores son compatibles, cuántos puertos USB podemos tener o si el ordenador puede hacer overclocking. Es el 'capataz' de la placa base.",
+        "explicacion_error_comun": "A menudo se confunde con el procesador (CPU), pero son elementos distintos; el chipset está soldado a la placa.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "placa-base",
+            "arquitectura",
+            "chipset"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_130",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Protección Eléctrica",
+        "enunciado": "¿Qué diferencia a un SAI (Sistema de Alimentación Ininterrumpida) de una simple regleta con protección?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El SAI tiene baterías internas para dar luz al PC unos minutos tras un apagón",
+            "La regleta hace que internet vaya más rápido",
+            "El SAI convierte el ordenador en un servidor automáticamente",
+            "No hay ninguna diferencia, la regleta es igual de segura"
+        ],
+        "respuesta_correcta": "El SAI tiene baterías internas para dar luz al PC unos minutos tras un apagón",
+        "explicacion_valiosa": "Un SAI (o UPS en inglés) permite guardar el trabajo y apagar el ordenador correctamente ante un corte de luz, evitando que el sistema de archivos se corrompa o el hardware sufra picos de tensión.",
+        "explicacion_error_comun": "Muchos piensan que el SAI sirve para seguir trabajando horas; la mayoría solo aguantan de 5 a 15 minutos, lo justo para salvar datos.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "energía",
+            "sai",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_131",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Administración",
+        "enunciado": "En un entorno empresarial, ¿cuál es la principal ventaja de tener los ordenadores unidos a un 'Dominio'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Permite una gestión centralizada de usuarios, políticas de seguridad y actualizaciones",
+            "Hace que la conexión Wi-Fi sea gratuita para todos",
+            "Permite que el monitor brille más en las oficinas",
+            "Evita que se rompan los teclados por uso excesivo"
+        ],
+        "respuesta_correcta": "Permite una gestión centralizada de usuarios, políticas de seguridad y actualizaciones",
+        "explicacion_valiosa": "Con un dominio (Active Directory), un administrador puede cambiar la contraseña de un empleado en 100 ordenadores a la vez o instalar un programa nuevo en toda la empresa desde su propia mesa.",
+        "explicacion_error_comun": "Un dominio no es solo una página web (.com), en redes locales es una estructura de control y seguridad profesional.",
+        "dificultad": "Alta",
+        "tags": [
+            "redes",
+            "so",
+            "administración",
+            "dominio"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_132",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Unidades Medida",
+        "enunciado": "Si tienes una conexión de fibra de '300 Megabits por segundo' (Mbps). ¿A cuántos 'MegaBytes' por segundo descargarás teóricamente?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Cerca de 37.5 Megabytes por segundo (se divide por 8)",
+            "Exactamente 300 Megabytes por segundo",
+            "3000 Megabytes por segundo",
+            "Depende del color del cable de red"
+        ],
+        "respuesta_correcta": "Cerca de 37.5 Megabytes por segundo (se divide por 8)",
+        "explicacion_valiosa": "Hay 8 bits en 1 byte. Las empresas de internet venden en bits (unidad pequeña) para que el número parezca mayor, pero los archivos se miden en Bytes (unidad grande).",
+        "explicacion_error_comun": "Mucha gente se enfada al descargar a 30 MB/s teniendo fibra de 300, pero es que la unidad de medida es diferente. Hay que estar atentos a la 'b' minúscula (bits) o 'B' mayúscula (Bytes).",
+        "dificultad": "Alta",
+        "tags": [
+            "unidades",
+            "redes",
+            "conceptos",
+            "velocidad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_133",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Linux",
+        "enunciado": "¿Qué es una 'Distribución' de Linux (o Distro)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un sistema operativo completo que incluye el Kernel Linux más aplicaciones, herramientas y una interfaz gráfica",
+            "Un programa para repartir archivos por la oficina",
+            "Una forma de colocar los cables dentro del ordenador",
+            "La lista de tiendas donde venden ordenadores con Linux"
+        ],
+        "respuesta_correcta": "Un sistema operativo completo que incluye el Kernel Linux más aplicaciones, herramientas y una interfaz gráfica",
+        "explicacion_valiosa": "Existen cientos de distros (Ubuntu, Fedora, Mint) enfocadas a distintos usos: hogar, seguridad, servidores o ordenadores muy antiguos.",
+        "explicacion_error_comun": "Linux por sí solo es solo el Kernel (el motor); para usarlo necesitas la carrocería y el interior que forman la 'Distribución'.",
+        "dificultad": "Media",
+        "tags": [
+            "linux",
+            "so",
+            "software",
+            "conceptos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_134",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Mantenimiento",
+        "enunciado": "El ventilador de la torre hace un ruido muy fuerte y molesto de repente. ¿Qué acción de mantenimiento es la más lógica?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Limpiar el polvo acumulado con aire comprimido o un pincel suave",
+            "Borrar el antivirus para que la CPU trabaje menos",
+            "Poner el monitor boca abajo un rato",
+            "Instalar más memoria RAM para silenciarlo"
+        ],
+        "respuesta_correcta": "Limpiar el polvo acumulado con aire comprimido o un pincel suave",
+        "explicacion_valiosa": "El polvo se pega a las aspas y desequilibra el ventilador, o tapona las rejillas obligando al ventilador a girar mucho más rápido para enfriar igual. La limpieza física es la solución en el 90% de los casos.",
+        "explicacion_error_comun": "Nunca uses una aspiradora potente directamente sobre los componentes electrónicos, ya que la electricidad estática puede dañarlos.",
+        "dificultad": "Baja",
+        "tags": [
+            "mantenimiento",
+            "hardware",
+            "limpieza",
+            "ventilación"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_135",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Procesos",
+        "enunciado": "En el Administrador de Tareas ves un proceso sospechoso que consume el 99% de la CPU constantemente. ¿Qué deberías hacer?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Hacer clic derecho y elegir 'Abrir ubicación del archivo' para ver si pertenece a un programa conocido o a la carpeta System32",
+            "Apagar el monitor y esperar a que se canse",
+            "Meter el PC en el congelador para que no se queme",
+            "Comprar un procesador nuevo inmediatamente"
+        ],
+        "respuesta_correcta": "Hacer clic derecho y elegir 'Abrir ubicación del archivo' para ver si pertenece a un programa conocido o a la carpeta System32",
+        "explicacion_valiosa": "Esta es la mejor forma de saber si es un programa legítimo bloqueado o un virus (como un minero de criptomonedas). Si el archivo está en una carpeta temporal extraña, es muy mala señal.",
+        "explicacion_error_comun": "Muchos virus usan nombres parecidos a los reales (ej: 'svchosts' con una 's' extra) para engañar al usuario en la lista de procesos.",
+        "dificultad": "Alta",
+        "tags": [
+            "so",
+            "diagnóstico",
+            "rendimiento",
+            "seguridad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_136",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué dispositivo se utiliza principalmente para introducir datos manuscritos o dibujos artísticos de forma natural al PC?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Tableta Digitalizadora",
+            "Impresora Láser",
+            "Joystick de vuelo",
+            "Altavoces 2.1"
+        ],
+        "respuesta_correcta": "Tableta Digitalizadora",
+        "explicacion_valiosa": "Detectan la presión y la inclinación del lápiz óptico, permitiendo una precisión que el ratón no puede alcanzar para diseño gráfico o firmas digitales.",
+        "explicacion_error_comun": "No hay que confundirlas con las tabletas tipo iPad; estas son periféricos de entrada sin pantalla propia (normalmente).",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "periféricos",
+            "entrada",
+            "diseño"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_137",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Administración",
+        "enunciado": "Un usuario tipo 'Estándar' intenta instalar un programa. ¿Qué sucederá en Windows 10/11?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Aparecerá una ventana de UAC (Control de Cuentas de Usuario) pidiendo la contraseña de un Administrador",
+            "El ordenador se formateará por seguridad",
+            "El programa se instalará de forma invisible",
+            "El teclado dejará de escribir hasta que reinicie"
+        ],
+        "respuesta_correcta": "Aparecerá una ventana de UAC (Control de Cuentas de Usuario) pidiendo la contraseña de un Administrador",
+        "explicacion_valiosa": "El UAC evita que aplicaciones (o virus) hagan cambios críticos en el sistema sin permiso. Es la barrera de seguridad más importante en el uso diario.",
+        "explicacion_error_comun": "Aceptar ventanas de UAC sin leer qué programa está pidiendo permiso es la causa número uno de infecciones accidentales.",
+        "dificultad": "Media",
+        "tags": [
+            "so",
+            "seguridad",
+            "permisos",
+            "uac"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_138",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Qué es la memoria 'Optane' de Intel?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una memoria intermedia muy rápida que acelera el acceso a los datos de un disco duro mecánico lento",
+            "Un tipo de RAM que solo sirve para ver vídeos en 4K",
+            "Una tarjeta gráfica integrada en el teclado",
+            "Una forma de conectar el PC a un satélite"
+        ],
+        "respuesta_correcta": "Una memoria intermedia muy rápida que acelera el acceso a los datos de un disco duro mecánico lento",
+        "explicacion_valiosa": "Actúa como una caché inteligente: 'aprende' qué programas usas más y los precarga ahí para que el PC parezca tener un SSD aunque use un HDD de gran capacidad.",
+        "explicacion_error_comun": "No sustituye a la RAM común, es un complemento para el almacenamiento.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "intel",
+            "aceleración",
+            "caché"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_139",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Multitarea",
+        "enunciado": "En la gestión de la CPU, ¿qué es el 'Tiempo compartido' (Time-sharing)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Repartir microsegundos de CPU entre todos los programas para que parezca que funcionan a la vez",
+            "Alquilar el ordenador a otras personas por horas",
+            "Que varios procesadores usen el mismo cable de corriente",
+            "Poner un reloj de pared encima de la torre"
+        ],
+        "respuesta_correcta": "Repartir microsegundos de CPU entre todos los programas para que parezca que funcionan a la vez",
+        "explicacion_valiosa": "Un procesador no suele hacer 10 cosas a la vez de verdad, sino que hace la tarea A un milisegundo, la B otro, la C otro... Tan rápido que el humano no percibe los cortes.",
+        "explicacion_error_comun": "Sin tiempo compartido, tendrías que esperar a que acabara de imprimirse un documento para poder mover el ratón.",
+        "dificultad": "Media",
+        "tags": [
+            "so",
+            "multitarea",
+            "cpu",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_140",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué indica el valor 'DPI' en las especificaciones de un ratón?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La sensibilidad del sensor: cuántos píxeles se mueve el cursor por cada pulgada de movimiento real del ratón",
+            "El número de botones programables que tiene",
+            "La duración de la batería interna en horas",
+            "El peso total en gramos del dispositivo"
+        ],
+        "respuesta_correcta": "La sensibilidad del sensor: cuántos píxeles se mueve el cursor por cada pulgada de movimiento real del ratón",
+        "explicacion_valiosa": "DPI significa Dots Per Inch. Un valor alto es útil para pantallas 4K o juegos rápidos, mientras que uno bajo da más control para retoque fotográfico preciso.",
+        "explicacion_error_comun": "Más DPI no significa necesariamente 'mejor' ratón; significa sensor más sensible. Lo importante es que sea regulable.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "periféricos",
+            "ratón",
+            "sensibilidad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_141",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Montaje",
+        "enunciado": "Vas a cambiar la fuente de alimentación. ¿Cuál es el conector principal que da energía a toda la placa base?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Conector ATX de 24 pines",
+            "Puerto USB-C",
+            "Cable SATA de datos",
+            "Jack de 3.5mm de audio"
+        ],
+        "respuesta_correcta": "Conector ATX de 24 pines",
+        "explicacion_valiosa": "Es el cable más grueso y grande de la fuente. Sin él, la placa base no tiene energía para activar los chips, la RAM ni los slots de expansión.",
+        "explicacion_error_comun": "A veces la gente intenta encender el PC solo con el cable de 4/8 pines de la CPU; hacen falta AMBOS para que el sistema arranque.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "montaje",
+            "energía",
+            "conectores"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_142",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Símbolo del sistema",
+        "enunciado": "En la consola (CMD) de Windows, ¿qué hace el comando 'dir'? ",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Muestra una lista de todos los archivos y carpetas del directorio actual",
+            "Borra el disco duro por completo",
+            "Imprime el documento seleccionado",
+            "Apaga el ordenador inmediatamente"
+        ],
+        "respuesta_correcta": "Muestra una lista de todos los archivos y carpetas del directorio actual",
+        "explicacion_valiosa": "Es el comando básico de navegación. Proviene de los tiempos de MS-DOS y sigue siendo fundamental para administradores de sistemas.",
+        "explicacion_error_comun": "No lo confundas con 'ls' de Linux, aunque sirven para lo mismo exactamente.",
+        "dificultad": "Baja",
+        "tags": [
+            "so",
+            "comandos",
+            "cmd",
+            "administración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_143",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Buses",
+        "enunciado": "¿Qué significan las siglas 'PCI-Express' (PCIe)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un bus serie de alta velocidad para conectar tarjetas de expansión como las gráficas",
+            "Un programa para acelerar la conexión a Internet",
+            "Un tipo de memoria RAM externa",
+            "Un protocolo para enviar correos electrónicos"
+        ],
+        "respuesta_correcta": "Un bus serie de alta velocidad para conectar tarjetas de expansión como las gráficas",
+        "explicacion_valiosa": "PCIe es el estándar actual. Se mide por 'líneas' (x1, x4, x8, x16) y versiones (3.0, 4.0, 5.0). Cuantas más líneas y versiones, más datos pueden viajar por segundo.",
+        "explicacion_error_comun": "Muchos creen que las tarjetas antiguas PCI sirven en PCIe; no son compatibles físicamente ni eléctricamente.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "buses",
+            "pcie",
+            "expansión"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_144",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Administración",
+        "enunciado": "¿Qué es un 'Driver' o Controlador de dispositivo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un pequeño software que sirve de traductor entre el sistema operativo y un hardware específico",
+            "El técnico que repara los ordenadores a domicilio",
+            "Un cable especial para conectar impresoras",
+            "La persona que diseña la interfaz de un programa"
+        ],
+        "respuesta_correcta": "Un pequeño software que sirve de traductor entre el sistema operativo y un hardware específico",
+        "explicacion_valiosa": "El SO no puede saber de antemano cómo funcionan los miles de modelos de impresoras o gráficas que existen. El driver le explica al SO qué órdenes entiende ese aparato concreto.",
+        "explicacion_error_comun": "Tener el driver equivocado o antiguo es la causa más común de que un periférico falle o el sistema dé pantallazos azules.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "drivers",
+            "hardware",
+            "so"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_145",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Unidades Medida",
+        "enunciado": "¿Cuántos Gigabytes (GB) tiene aproximadamente un Terabyte (TB)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "1024 GB (o 1000 GB en lenguaje comercial)",
+            "100 GB",
+            "1.000.000 GB",
+            "10 GB"
+        ],
+        "respuesta_correcta": "1024 GB (o 1000 GB en lenguaje comercial)",
+        "explicacion_valiosa": "Aunque técnicamente son 1024 (potencia de 2), los fabricantes de discos usan el sistema decimal (1000) por simplicidad y marketing. Por eso Windows suele mostrar menos espacio del que pone en la caja.",
+        "explicacion_error_comun": "Confundir las unidades de salto decimal con las binarias (TiB vs TB) suele confundir a los usuarios noveles cuando les faltan gigas al estrenar disco.",
+        "dificultad": "Baja",
+        "tags": [
+            "unidades",
+            "hardware",
+            "conceptos",
+            "almacenamiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_146",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Software de Sistema",
+        "enunciado": "¿Cuál es la función principal de los 'Servicios' de Windows (Services)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Tareas que se ejecutan en segundo plano, a menudo desde que arranca el PC, sin necesidad de intervención del usuario",
+            "Vender piezas de repuesto por internet",
+            "Limpiar la pantalla del monitor automáticamente",
+            "Gestionar las llamadas de teléfono del usuario"
+        ],
+        "respuesta_correcta": "Tareas que se ejecutan en segundo plano, a menudo desde que arranca el PC, sin necesidad de intervención del usuario",
+        "explicacion_valiosa": "Cuidan de la red, la cola de impresión o la seguridad. No tienen ventana propia pero son esenciales para que todo funcione de forma invisible.",
+        "explicacion_error_comun": "Muchos usuarios cierran servicios 'extraños' para que el PC vaya más rápido y acaban bloqueando internet o el sonido.",
+        "dificultad": "Alta",
+        "tags": [
+            "so",
+            "servicios",
+            "windows",
+            "background"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_147",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué es un escáner tipo 'OCR'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un software que reconoce el texto de una imagen escaneada y lo convierte en un archivo editable (Word, etc.)",
+            "Un aparato que mide el oxígeno en sangre",
+            "Un escáner que solo funciona con fotos en blanco y negro",
+            "Un tipo de ratón que escanea la superficie de la mesa"
+        ],
+        "respuesta_correcta": "Un software que reconoce el texto de una imagen escaneada y lo convierte en un archivo editable (Word, etc.)",
+        "explicacion_valiosa": "OCR significa Optical Character Recognition. Ahorra muchísimo tiempo al permitir convertir un libro físico en un archivo de texto digital sin tener que teclearlo de nuevo.",
+        "explicacion_error_comun": "Un escaneo normal es solo una fotografía; sin software OCR, no puedes buscar palabras dentro de ese documento.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "hardware",
+            "periféricos",
+            "ocr"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_148",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Administración",
+        "enunciado": "Quieres instalar un segundo sistema operativo en tu ordenador manteniendo el actual. ¿Cómo se llama técnicamente a esta configuración?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Dual Boot (Arranque Dual)",
+            "Multi Tasking de Hardware",
+            "Copia de seguridad gemela",
+            "Sistema Operativo Siames"
+        ],
+        "respuesta_correcta": "Dual Boot (Arranque Dual)",
+        "explicacion_valiosa": "Al encender el PC, aparecerá un menú (gestor de arranque o Bootloader) preguntándote si quieres entrar en Windows o en Linux, por ejemplo.",
+        "explicacion_error_comun": "Requiere tener el disco particionado correctamente para que los sistemas no se sobrescriban entre ellos.",
+        "dificultad": "Media",
+        "tags": [
+            "so",
+            "instalación",
+            "dual-boot",
+            "particionamiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_149",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Placas base",
+        "enunciado": "¿Dónde se guarda físicamente la configuración de la BIOS que el usuario modifica?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "En un chip de memoria CMOS, alimentado por una pequeña pila de botón",
+            "En el centro de la CPU",
+            "En un archivo secreto dentro de 'Mis Documentos'",
+            "En los servidores de Microsoft por internet"
+        ],
+        "respuesta_correcta": "En un chip de memoria CMOS, alimentado por una pequeña pila de botón",
+        "explicacion_valiosa": "Por eso, si el ordenador pierde la hora o se resetea la configuración cada vez que lo desenchufas, suele significar que la pila CR2032 de la placa base se ha gastado.",
+        "explicacion_error_comun": "Mucha gente cree que la BIOS está en el disco duro, pero está en la placa base precisamente para que el PC sepa qué hacer antes de leer el disco.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "bios",
+            "cmos",
+            "placa-base",
+            "mantenimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_IA_150",
+        "origen": "ia",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Administración",
+        "enunciado": "¿Qué es el 'Modo Seguro' (Safe Mode) de Windows?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un modo de arranque que solo carga los archivos y drivers estrictamente básicos para diagnosticar problemas",
+            "Un modo donde el PC no puede encenderse si no está en una caja fuerte",
+            "Un programa que bloquea el teclado para que los niños no lo usen",
+            "Una versión de Windows que no tiene conexión a internet nunca"
+        ],
+        "respuesta_correcta": "Un modo de arranque que solo carga los archivos y drivers estrictamente básicos para diagnosticar problemas",
+        "explicacion_valiosa": "Es ideal para desinstalar virus o drivers que están causando un fallo total (pantallazo azul) en el arranque normal, ya que en Modo Seguro esos elementos problemáticos no llegan a cargarse.",
+        "explicacion_error_comun": "En Modo Seguro todo se ve feo y grande porque no se carga el driver de la tarjeta gráfica profesional, sino uno básico de Microsoft.",
+        "dificultad": "Baja",
+        "tags": [
+            "mantenimiento",
+            "windows",
+            "diagnóstico",
+            "seguridad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    }
+]

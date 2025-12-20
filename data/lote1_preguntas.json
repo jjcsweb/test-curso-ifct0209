@@ -1,0 +1,875 @@
+[
+    {
+        "id_pregunta": "MF0219_UD1_021",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "CPU",
+        "enunciado": "¿Qué es el Overclocking en un procesador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Aumentar la velocidad de reloj por encima de las especificaciones de fábrica",
+            "Reducir el consumo de energía para evitar el sobrecalentamiento",
+            "Añadir más núcleos físicos a la placa base",
+            "Limpiar el procesador de archivos temporales"
+        ],
+        "respuesta_correcta": "Aumentar la velocidad de reloj por encima de las especificaciones de fábrica",
+        "explicacion_valiosa": "El overclocking consiste en forzar al procesador a trabajar a una frecuencia superior a la nominal. Esto mejora el rendimiento pero aumenta el calor generado y puede reducir la vida útil del componente si no se refrigera adecuadamente.",
+        "explicacion_error_comun": "No confundas overclocking con Turbo Boost (que es automático). El overclocking suele ser manual y requiere componentes desbloqueados (como la serie K de Intel o procesadores AMD Ryzen).",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "cpu",
+            "overclocking",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_022",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "CPU",
+        "enunciado": "¿Cuál es la función de la Memoria Caché L1 en un procesador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Almacenar los datos más utilizados muy cerca del núcleo para acceso ultrarrápido",
+            "Gestionar la conexión a internet del sistema",
+            "Servir de puente entre la CPU y el monitor",
+            "Guardar el sistema operativo de forma permanente"
+        ],
+        "respuesta_correcta": "Almacenar los datos más utilizados muy cerca del núcleo para acceso ultrarrápido",
+        "explicacion_valiosa": "La caché L1 (Nivel 1) es la memoria más rápida y pequeña integrada dentro del propio núcleo de la CPU. Su objetivo es reducir el tiempo que el procesador espera para recibir datos de la RAM, que es mucho más lenta.",
+        "explicacion_error_comun": "No es almacenamiento permanente (como SSD) ni gestiona redes. Es una memoria volátil de bajísima latencia para uso exclusivo del procesador.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "cpu",
+            "cache",
+            "l1"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_023",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "RAM",
+        "enunciado": "¿Qué indica el término 'DDR' en las memorias RAM modernas?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Double Data Rate (Doble Tasa de Transferencia)",
+            "Direct Data Reading (Lectura Directa de Datos)",
+            "Dynamic Digital RAM (RAM Digital Dinámica)",
+            "Dual Discrete RAM (RAM Dual Discreta)"
+        ],
+        "respuesta_correcta": "Double Data Rate (Doble Tasa de Transferencia)",
+        "explicacion_valiosa": "DDR (Double Data Rate) significa que se transfieren datos tanto en el flanco de subida como en el de bajada de cada ciclo de reloj, duplicando así la velocidad de transferencia sin aumentar la frecuencia interna.",
+        "explicacion_error_comun": "DDR no significa 'doble capacidad' ni 'lectura directa'. Se refiere exclusivamente a la técnica de transferir información dos veces por ciclo de reloj.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "ram",
+            "ddr",
+            "tecnología"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_024",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "RAM",
+        "enunciado": "¿Qué es la latencia CAS (CL) de un módulo RAM?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El número de ciclos de reloj que tarda la memoria en responder a una petición",
+            "La capacidad total de almacenamiento del módulo",
+            "El voltaje máximo que soporta el componente",
+            "La diferencia de altura entre el módulo y el ventilador"
+        ],
+        "respuesta_correcta": "El número de ciclos de reloj que tarda la memoria en responder a una petición",
+        "explicacion_valiosa": "La latencia CAS (Column Address Strobe) mide el retraso entre que el controlador de memoria pide un dato y el módulo lo entrega. A menor número CL, mayor es el rendimiento (menor demora).",
+        "explicacion_error_comun": "Una latencia CL alta es PEOR para el rendimiento. A veces, memorias de alta frecuencia (como 6000 MHz) tienen latencias más altas, pero se compensa con la mayor velocidad de transferencia.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "ram",
+            "latencia",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_025",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "RAM",
+        "enunciado": "Si instalas un módulo DDR4 en una placa base que solo soporta DDR3, ¿qué sucederá?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "No podrás insertarlo físicamente debido a que la muesca está en una posición distinta",
+            "Funcionará, pero a la velocidad de la DDR3",
+            "El ordenador explotará inmediatamente",
+            "El sistema operativo lo ignorará pero el arranque será normal"
+        ],
+        "respuesta_correcta": "No podrás insertarlo físicamente debido a que la muesca está en una posición distinta",
+        "explicacion_valiosa": "Las memorias RAM tienen una muesca de seguridad (notch) en posiciones diferentes para cada generación (DDR, DDR2, DDR3, DDR4, DDR5). Esto evita daños eléctricos por incompatibilidad de voltajes al intentar insertarlas en placas no preparadas.",
+        "explicacion_error_comun": "No hay retrocompatibilidad física entre generaciones de RAM DDR. El diseño está hecho para que sea físicamente imposible equivocarse.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "ram",
+            "compatibilidad",
+            "ddr4"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_026",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "CPU",
+        "enunciado": "¿Qué es la Unidad de Control (UC) dentro del procesador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El componente que dirige el flujo de datos y coordina las demás unidades",
+            "La parte encargada de hacer sumas y restas",
+            "El ventilador que controla la temperatura",
+            "El sensor que detecta intrusos en el sistema"
+        ],
+        "respuesta_correcta": "El componente que dirige el flujo de datos y coordina las demás unidades",
+        "explicacion_valiosa": "La Unidad de Control es el 'director de orquesta' de la CPU. Interpreta las instrucciones de los programas y envía señales al resto de componentes (como la ALU o la memoria) para que ejecuten las tareas correspondientes.",
+        "explicacion_error_comun": "La UC coordina, pero NO realiza las operaciones matemáticas (eso lo hace la ALU). No la confundas con un sistema de refrigeración o seguridad.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "cpu",
+            "unidad-control",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_027",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "CPU",
+        "enunciado": "¿En qué consiste la técnica Hyper-Threading de Intel?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Permitir que un núcleo físico gestione dos hilos (procesos lógicos) simultáneamente",
+            "Aumentar la memoria RAM del sistema usando el procesador",
+            "Conectar dos procesadores físicos en una sola placa",
+            "Hacer que el procesador gaste la mitad de energía"
+        ],
+        "respuesta_correcta": "Permitir que un núcleo físico gestione dos hilos (procesos lógicos) simultáneamente",
+        "explicacion_valiosa": "Hyper-Threading (o SMT en AMD) permite que el sistema operativo vea el doble de núcleos de los que realmente hay físicamente. Esto mejora la eficiencia en tareas pesadas al aprovechar los momentos de inactividad de las unidades del núcleo.",
+        "explicacion_error_comun": "Un procesador con Hyper-Threading NO tiene el doble de núcleos físicos. Tiene núcleos más eficientes que pueden simular procesos paralelos.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "cpu",
+            "hyper-threading",
+            "multitarea"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_028",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Von Neumann",
+        "enunciado": "En la arquitectura Von Neumann, ¿cuál es el papel de la Memoria Principal?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Almacenar tanto los datos como las instrucciones de los programas",
+            "Solo almacenar los resultados finales de los cálculos",
+            "Guardar el sistema operativo de forma que nunca se borre",
+            "Controlar la velocidad de los buses"
+        ],
+        "respuesta_correcta": "Almacenar tanto los datos como las instrucciones de los programas",
+        "explicacion_valiosa": "El gran avance de Von Neumann fue el 'concepto de programa almacenado': las instrucciones que dicen qué hacer y los datos sobre los que actuar comparten el mismo espacio de memoria principal (RAM).",
+        "explicacion_error_comun": "No confundir con la arquitectura Harvard, donde instrucciones y datos tienen memorias separadas. En Von Neumann, todo va al mismo sitio físico.",
+        "dificultad": "Alta",
+        "tags": [
+            "arquitectura",
+            "von-neumann",
+            "memoria",
+            "fundamentos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_029",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Buses",
+        "enunciado": "¿Qué determina el 'ancho de bus' en un sistema informático?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El número de bits que se pueden transferir de forma simultánea",
+            "La longitud física del cable en centímetros",
+            "El color de los cables en la placa base",
+            "El peso máximo que soporta la placa"
+        ],
+        "respuesta_correcta": "El número de bits que se pueden transferir de forma simultánea",
+        "explicacion_valiosa": "El ancho de bus (e.g., 32 bits, 64 bits) es como el número de carriles en una autopista. Cuanto mayor sea el ancho, más información puede 'viajar' a la vez entre los componentes, mejorando el rendimiento global.",
+        "explicacion_error_comun": "No tiene nada que ver con dimensiones físicas (centímetros). Es una medida lógica de capacidad de transmisión paralela.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "buses",
+            "arquitectura",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_030",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "RAM",
+        "enunciado": "¿A qué se refiere el término 'Dual Channel' en la configuración de la memoria RAM?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Usar dos módulos de memoria para duplicar el ancho de banda efectivo",
+            "Tener dos memorias RAM de diferentes capacidades instaladas",
+            "Que la memoria pueda leer y escribir al mismo tiempo",
+            "Instalar una memoria RAM y una memoria ROM juntas"
+        ],
+        "respuesta_correcta": "Usar dos módulos de memoria para duplicar el ancho de banda efectivo",
+        "explicacion_valiosa": "El Dual Channel permite al procesador acceder a dos módulos de memoria simultáneamente a través de dos canales de 64 bits independientes (total 128 bits). Esto mejora significativamente el rendimiento, especialmente en tareas con mucho flujo de datos.",
+        "explicacion_error_comun": "Para que funcione el Dual Channel, se recomienda usar módulos idénticos (misma capacidad y velocidad) y colocarlos en las ranuras específicas indicadas por el fabricante (suelen ser del mismo color).",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "ram",
+            "dual-channel",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_031",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Fuente de Alimentación",
+        "enunciado": "¿Qué indica la certificación '80 Plus' en una fuente de alimentación?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Que la fuente garantiza una eficiencia energética superior al 80%",
+            "Que la fuente tiene 80 años de garantía",
+            "Que soporta hasta 80 voltios de entrada",
+            "Que puede alimentar hasta 80 dispositivos simultáneamente"
+        ],
+        "respuesta_correcta": "Que la fuente garantiza una eficiencia energética superior al 80%",
+        "explicacion_valiosa": "La certificación 80 Plus asegura que la fuente desperdicia menos del 20% de la energía eléctrica en forma de calor. Existen niveles: Bronze, Silver, Gold, Platinum y Titanium, siendo este último el más eficiente.",
+        "explicacion_error_comun": "Una fuente certificada no significa que tenga más potencia (vatios), sino que es más eficiente en el uso de la electricidad que consume de la pared.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "fuente-alimentacion",
+            "eficiencia",
+            "80-plus"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_032",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cómo se clasifica un monitor táctil según su flujo de datos?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Periférico de Entrada/Salida (Mixto)",
+            "Periférico de solo Entrada",
+            "Periférico de solo Salida",
+            "Dispositivo de procesamiento"
+        ],
+        "respuesta_correcta": "Periférico de Entrada/Salida (Mixto)",
+        "explicacion_valiosa": "Un monitor táctil es de salida porque muestra información visual y de entrada porque permite introducir datos mediante el contacto físico en la pantalla.",
+        "explicacion_error_comun": "Un monitor convencional es solo de SALIDA. Pero al ser táctil, adquiere la función de ENTRADA, convirtiéndose en un dispositivo mixto.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "mixto",
+            "monitor"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_033",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "¿Cuáles son los tres buses principales descritos en la arquitectura del sistema?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Bus de datos, Bus de direcciones y Bus de control",
+            "Bus USB, Bus HDMI y Bus SATA",
+            "Bus de entrada, Bus de salida y Bus de almacenamiento",
+            "Bus eléctrico, Bus de red y Bus de usuario"
+        ],
+        "respuesta_correcta": "Bus de datos, Bus de direcciones y Bus de control",
+        "explicacion_valiosa": "El bus de datos mueve la información, el de direcciones indica dónde va esa información y el de control gestiona las órdenes (lectura/escritura) y señales de estado entre componentes.",
+        "explicacion_error_comun": "No confundas los buses arquitectónicos fundamentales con los conectores externos como USB o HDMI. Los primeros son la base de la comunicación interna de la placa.",
+        "dificultad": "Media",
+        "tags": [
+            "arquitectura",
+            "buses",
+            "datos",
+            "direcciones",
+            "control"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_034",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Gabinete/Torre",
+        "enunciado": "¿Qué significa SFF en el contexto de las cajas o torres de ordenador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Small Form Factor (Factor de Forma Pequeño)",
+            "Super Fast Frequency (Frecuencia Súper Rápida)",
+            "System File Folder (Carpeta de Archivos de Sistema)",
+            "Single Fluid Fan (Ventilador de un solo fluido)"
+        ],
+        "respuesta_correcta": "Small Form Factor (Factor de Forma Pequeño)",
+        "explicacion_valiosa": "SFF se refiere a cajas diseñadas para ocupar el mínimo espacio posible, a menudo utilizadas en oficinas o centros multimedia. Requieren componentes compactos como placas Mini-ITX.",
+        "explicacion_error_comun": "SFF es una categoría de tamaño de la torre, no tiene que ver con la velocidad del procesador ni con archivos del sistema.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "torre",
+            "sff",
+            "form-factor"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_035",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "¿Por qué es peligroso usar una fuente de alimentación de baja calidad en un PC de alto rendimiento?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Puede provocar picos de tensión que dañen permanentemente otros componentes",
+            "Porque hará que el internet sea más lento",
+            "Porque cambiará el idioma del teclado automáticamente",
+            "Porque ocupará demasiado espacio en el disco duro"
+        ],
+        "respuesta_correcta": "Puede provocar picos de tensión que dañen permanentemente otros componentes",
+        "explicacion_valiosa": "Una fuente de mala calidad no tiene protecciones adecuadas contra sobretensiones o cortocircuitos. Si falla, puede enviar un voltaje incorrecto a la CPU o placa base, 'quemando' el equipo.",
+        "explicacion_error_comun": "La fuente no afecta a velocidades lógicas como el internet, pero es el cimiento físico que asegura la estabilidad de todo el hardware.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "fuente-alimentacion",
+            "seguridad",
+            "protección"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_036",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Arquitectura de Computadores",
+        "enunciado": "¿Cuál es la principal desventaja del 'cuello de botella' de Von Neumann?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La CPU debe esperar a que los datos lleguen de la memoria a través de un único bus",
+            "Que no se pueden usar monitores de alta resolución",
+            "Que los teclados inalámbricos no funcionan bien",
+            "Que el sistema operativo tarda más en instalarse"
+        ],
+        "respuesta_correcta": "La CPU debe esperar a que los datos lleguen de la memoria a través de un único bus",
+        "explicacion_valiosa": "Como las instrucciones y los datos comparten el mismo bus, la CPU a menudo está ociosa esperando a que la memoria entregue la información necesaria. Es la limitación física más famosa de esta arquitectura.",
+        "explicacion_error_comun": "El cuello de botella no es por falta de potencia de la CPU, sino por la limitación de velocidad del camino (bus) que conecta la CPU con la RAM.",
+        "dificultad": "Alta",
+        "tags": [
+            "arquitectura",
+            "von-neumann",
+            "cuello-botella",
+            "fundamentos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_037",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "RAM",
+        "enunciado": "¿Qué sucede con el rendimiento si mezclamos dos módulos RAM de diferentes frecuencias (ej: 3200MHz y 2400MHz)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Ambos funcionarán a la frecuencia del módulo más lento (2400MHz)",
+            "Ambos funcionarán a la frecuencia del más rápido (3200MHz)",
+            "La placa base se quemará por la diferencia de voltaje",
+            "Se sumarán las frecuencias funcionando a 5600MHz"
+        ],
+        "respuesta_correcta": "Ambos funcionarán a la frecuencia del módulo más lento (2400MHz)",
+        "explicacion_valiosa": "El sistema siempre se sincroniza a la velocidad del componente más lento para asegurar la estabilidad. Es lo que se conoce como 'downclocking' automático de la placa base.",
+        "explicacion_error_comun": "Nunca se suman las frecuencias. Es importante comprar módulos iguales para no desperdiciar el rendimiento de los módulos más rápidos.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "ram",
+            "rendimiento",
+            "frecuencia"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_038",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "CPU",
+        "enunciado": "¿Qué es el TDP (Thermal Design Power) de un procesador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La cantidad máxima de calor que el sistema de refrigeración debe ser capaz de disipar",
+            "El número total de transistores en el chip",
+            "La velocidad máxima de internet que soporta",
+            "El tiempo que tarda en arrancar el sistema operativo"
+        ],
+        "respuesta_correcta": "La cantidad máxima de calor que el sistema de refrigeración debe ser capaz de disipar",
+        "explicacion_valiosa": "El TDP se mide en vatios (W) e indica cuánta energía consume y cuánto calor genera el procesador bajo carga. Es el dato clave para elegir un ventilador o disipador adecuado.",
+        "explicacion_error_comun": "El TDP no es la potencia eléctrica exacta consumida en cada momento, sino una guía de diseño térmico para evitar el sobrecalentamiento.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "cpu",
+            "tdp",
+            "refrigeración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_039",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Cuál es la principal ventaja de un SSD NVMe frente a un SSD SATA?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Velocidades de lectura y escritura mucho más altas al conectar por PCIe",
+            "Que son mucho más baratos y fáciles de encontrar",
+            "Que permiten almacenar datos sin necesidad de electricidad",
+            "Que son compatibles con disquetes antiguos"
+        ],
+        "respuesta_correcta": "Velocidades de lectura y escritura mucho más altas al conectar por PCIe",
+        "explicacion_valiosa": "Mientras que SATA está limitado a unos 600 MB/s, las unidades NVMe (que usan el bus PCIe) pueden superar los 7000 MB/s. Esto reduce drásticamente los tiempos de carga del SO y aplicaciones.",
+        "explicacion_error_comun": "Físicamente un SSD SATA es una caja de 2.5 pulgadas, mientras que un NVMe suele ser una pequeña tarjeta (M.2). Asegúrate de que tu placa tenga ranura M.2 compatible con NVMe.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "ssd",
+            "nvme",
+            "pcie"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_040",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "En la placa base, ¿qué componente almacena la configuración de la BIOS/UEFI de forma persistente?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Chip de memoria CMOS (alimentado por una pila)",
+            "La memoria RAM principal",
+            "El disco duro del sistema",
+            "Los registros de la CPU"
+        ],
+        "respuesta_correcta": "Chip de memoria CMOS (alimentado por una pila)",
+        "explicacion_valiosa": "Aunque el firmware BIOS/UEFI está en una ROM, los ajustes personalizados (como la hora o el orden de arranque) se guardan en la CMOS. La pila de botón (CR2032) mantiene estos datos cuando el PC está desenchufado.",
+        "explicacion_error_comun": "Si el PC pierde la hora al desconectarlo de la corriente, es señal de que la pila de la placa base se ha agotado y la CMOS ya no retiene la información.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "placa-base",
+            "bios",
+            "cmos",
+            "uefi"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_041",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Placa Base",
+        "enunciado": "¿Qué es el zócalo o socket de la placa base?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El conector donde se instala el procesador",
+            "La ranura para la tarjeta gráfica",
+            "El lugar donde se conecta la fuente de alimentación",
+            "El puerto para conectar el ratón"
+        ],
+        "respuesta_correcta": "El conector donde se instala el procesador",
+        "explicacion_valiosa": "El socket es el sistema electromecánico que permite la conexión eléctrica entre el procesador y la placa base. Debe ser compatible con el modelo específico de CPU (ej: LGA1700 para Intel o AM5 para AMD).",
+        "explicacion_error_comun": "No confundas el socket con las ranuras DIMM (para RAM) o los puertos externos. Cada familia de procesadores requiere un tipo de socket específico.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "placa-base",
+            "socket",
+            "cpu"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_042",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Buses",
+        "enunciado": "¿Qué tipo de dispositivos se conectan habitualmente en las ranuras PCI Express x16?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Tarjetas gráficas de alto rendimiento",
+            "Discos duros SATA",
+            "Módulos de memoria RAM",
+            "Altavoces y auriculares"
+        ],
+        "respuesta_correcta": "Tarjetas gráficas de alto rendimiento",
+        "explicacion_valiosa": "La ranura PCIe x16 es la que ofrece mayor ancho de banda en la placa base, por lo que es el lugar estándar para instalar la tarjeta de video (GPU), que requiere mover grandes volúmenes de datos.",
+        "explicacion_error_comun": "Aunque técnicamente puedes pinchar otras tarjetas PCIe en ese slot, su diseño largo y rápido está pensado específicamente para gráficos.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "placa-base",
+            "pcie",
+            "gpu"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_043",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Conectores",
+        "enunciado": "¿Cuál es la función del conector ATX de 24 pines en la placa base?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Suministrar la energía principal desde la fuente a la placa base",
+            "Conectar el disco duro principal",
+            "Transmitir el sonido a los altavoces frontales",
+            "Conectar la placa base con el monitor"
+        ],
+        "respuesta_correcta": "Suministrar la energía principal desde la fuente a la placa base",
+        "explicacion_valiosa": "Es el cable más grande que sale de la fuente de alimentación. Proporciona diferentes voltajes (+3.3V, +5V, +12V) necesarios para que todos los circuitos de la placa base funcionen.",
+        "explicacion_error_comun": "Es vital que esté bien encajado y bloqueado con su pestaña para evitar reinicios inesperados o fallos de energía.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "placa-base",
+            "energía",
+            "atx"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_044",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué tecnología inalámbrica de corto alcance es estándar para conectar periféricos como ratones o auriculares?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Bluetooth",
+            "Wi-Fi",
+            "Infrarrojos (IR)",
+            "Ethernet"
+        ],
+        "respuesta_correcta": "Bluetooth",
+        "explicacion_valiosa": "Bluetooth es un protocolo de comunicación inalámbrica de bajo consumo diseñado específicamente para crear redes de área personal (PAN). Su alcance suele ser de unos 10 metros.",
+        "explicacion_error_comun": "Wi-Fi se usa principalmente para redes de datos de alta velocidad e internet, no es el estándar para ratones o teclados debido a su mayor consumo energético.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "inalámbrico",
+            "bluetooth"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_045",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Conectores de Video",
+        "enunciado": "¿Qué ventaja principal ofrece el puerto DisplayPort frente al HDMI en monitores profesionales?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Mayor soporte para altas frecuencias de refresco y múltiples monitores (Daisy Chain)",
+            "Es mucho más pequeño y resistente",
+            "Permite cargar el ordenador a través de la pantalla",
+            "Es el único que transmite sonido"
+        ],
+        "respuesta_correcta": "Mayor soporte para altas frecuencias de refresco y múltiples monitores (Daisy Chain)",
+        "explicacion_valiosa": "Aunque HDMI es muy popular en TVs, DisplayPort es el estándar preferido en PC por su capacidad de manejar resoluciones 4K/8K a altas tasas de Hz y por permitir conectar varios monitores en serie con un solo cable.",
+        "explicacion_error_comun": "Ambos transmiten audio y video digital. La diferencia es técnica de ancho de banda y funcionalidades avanzadas de sincronización (como G-Sync o FreeSync).",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "video",
+            "displayport",
+            "hdmi"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_046",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Qué es la fragmentación en un disco duro magnético (HDD)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La dispersión de las partes de un archivo en diferentes sectores físicos del disco",
+            "Cuando el disco duro se rompe físicamente en pedazos",
+            "El proceso de borrar archivos permanentemente",
+            "La copia de seguridad automática de los datos"
+        ],
+        "respuesta_correcta": "La dispersión de las partes de un archivo en diferentes sectores físicos del disco",
+        "explicacion_valiosa": "En los HDD, la fragmentación obliga al cabezal físico a moverse más para leer un solo archivo, lo que ralentiza el sistema. Por eso es necesario 'desfragmentar' periódicamente.",
+        "explicacion_error_comun": "Los SSD NO deben desfragmentarse, ya que no tienen piezas móviles y el proceso solo desgasta sus celdas de memoria sin beneficio de velocidad.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "hdd",
+            "fragmentación"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_047",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cuál es la función de un escáner como periférico?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Digitalizar documentos físicos convirtiéndolos en imágenes o archivos electrónicos",
+            "Imprimir archivos digitales en papel",
+            "Proyectar la imagen del ordenador en una pared",
+            "Medir la temperatura interna de la CPU"
+        ],
+        "respuesta_correcta": "Digitalizar documentos físicos convirtiéndolos en imágenes o archivos electrónicos",
+        "explicacion_valiosa": "El escáner es un periférico de entrada que utiliza sensores ópticos para capturar la luz reflejada en un documento físico y traducirla a código binario que el ordenador puede entender.",
+        "explicacion_error_comun": "No confundir con la impresora (salida). Los equipos 'multifunción' combinan ambos procesos en un solo aparato físico.",
+        "dificitad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "entrada",
+            "escáner"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_048",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "BIOS/UEFI",
+        "enunciado": "¿Qué es el proceso POST que realiza la BIOS al encender el PC?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Power-On Self-Test: una autocomprobación inicial del hardware",
+            "Point-On System Time: la sincronización de la hora con internet",
+            "Primary Operating System Test: la verificación de virus en Windows",
+            "Peripheral Option Serial Transfer: la conexión de dispositivos USB"
+        ],
+        "respuesta_correcta": "Power-On Self-Test: una autocomprobación inicial del hardware",
+        "explicacion_valiosa": "El POST es la primera tarea de la BIOS. Comprueba que el procesador, la RAM y la tarjeta gráfica estén presentes y funcionando. Si falla, emite códigos de pitidos informativos.",
+        "explicacion_error_comun": "Si el ordenador pita pero no muestra imagen, es probable que la BIOS haya detectado un error durante el POST que impide el arranque.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "bios",
+            "post",
+            "arranque"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_049",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "¿Qué componente se encarga de mantener la configuración de la BIOS y la hora del sistema cuando el PC está apagado?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La pila de botón (generalmente CR2032)",
+            "El transformador de la fuente de alimentación",
+            "Los condensadores de la placa base",
+            "El ventilador de la CPU"
+        ],
+        "respuesta_correcta": "La pila de botón (generalmente CR2032)",
+        "explicacion_valiosa": "Esta pequeña pila alimenta el chip CMOS, que es un tipo de memoria volátil de muy bajo consumo donde se guardan los parámetros elegidos por el usuario en el menú de la BIOS.",
+        "explicacion_error_comun": "Sin esta pila, el ordenador volvería a los valores de fábrica y a la fecha inicial (ej: 01/01/2000) cada vez que se corte la luz.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "placa-base",
+            "bios",
+            "pila"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_050",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Puertos",
+        "enunciado": "¿Cuál es la función principal del puerto RJ-45 en un ordenador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Conectar el equipo a una red de área local por cable (Ethernet)",
+            "Conectar impresoras antiguas por puerto paralelo",
+            "Conectar mandos de videojuegos de forma analógica",
+            "Refrigerar la placa base mediante flujo de aire"
+        ],
+        "respuesta_correcta": "Conectar el equipo a una red de área local por cable (Ethernet)",
+        "explicacion_valiosa": "El puerto RJ-45 es el estándar para redes Ethernet. Permite velocidades de hasta 1 Gbps (o más en equipos modernos) de forma estable y segura.",
+        "explicacion_error_comun": "Aunque se parece a un conector de teléfono (RJ-11), el RJ-45 es más grande y tiene 8 hilos en lugar de 4.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "redes",
+            "rj45",
+            "ethernet"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    }
+]

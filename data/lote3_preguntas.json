@@ -1,0 +1,884 @@
+[
+    {
+        "id_pregunta": "MF0219_UD2_081",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "¿Qué es el 'Kernel' o Núcleo de un sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La parte fundamental del software que gestiona el hardware y los recursos del sistema",
+            "La interfaz gráfica donde el usuario hace clic",
+            "El navegador de internet que viene preinstalado",
+            "Una herramienta para desfragmentar el disco duro"
+        ],
+        "respuesta_correcta": "La parte fundamental del software que gestiona el hardware y los recursos del sistema",
+        "explicacion_valiosa": "El Kernel es el corazón del SO. Se encarga de la gestión de memoria, el tiempo de CPU para los procesos, el acceso a los periféricos y la seguridad básica. Actúa como puente entre el hardware y las aplicaciones.",
+        "explicacion_error_comun": "No confundas el Kernel con la Shell o interfaz de usuario. El Kernel trabaja 'en las sombras' para que todo lo demás funcione.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "kernel",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_082",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Multitarea",
+        "enunciado": "¿Qué significa que un sistema operativo sea 'Multitarea'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Que puede ejecutar varios programas o procesos de forma aparentemente simultánea",
+            "Que solo puede usarse por varios usuarios a la vez",
+            "Que el ordenador tiene más de un monitor conectado",
+            "Que el sistema puede descargarse de internet rápidamente"
+        ],
+        "respuesta_correcta": "Que puede ejecutar varios programas o procesos de forma aparentemente simultánea",
+        "explicacion_valiosa": "En la multitarea, el SO reparte el tiempo del procesador entre los distintos programas tan rápido que al usuario le parece que todos funcionan a la vez (ej: escuchar música mientras escribes un Word).",
+        "explicacion_error_comun": "Multiusuario significa varios usuarios; Multitarea se refiere a varios procesos. Son conceptos diferentes aunque relacionados.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "multitarea",
+            "procesos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_083",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Memoria Virtual",
+        "enunciado": "¿Para qué sirve la 'Memoria Virtual' en un sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Para permitir que el sistema use espacio del disco duro como si fuera RAM cuando esta se agota",
+            "Para aumentar la velocidad de la conexión a internet",
+            "Para crear una copia de seguridad en la nube",
+            "Para simular tarjetas gráficas potentes en ordenadores antiguos"
+        ],
+        "respuesta_correcta": "Para permitir que el sistema use espacio del disco duro como si fuera RAM cuando esta se agota",
+        "explicacion_valiosa": "Si un programa necesita más memoria de la que hay físicamente instalada (RAM), el SO 'mueve' los datos menos usados al disco duro (archivo de paginación) para dejar espacio libre en la RAM rápida.",
+        "explicacion_error_comun": "La memoria virtual es mucho más lenta que la RAM real. Si el PC 'rasca' mucho el disco duro, suele ser señal de que le falta RAM física y está abusando de la virtual.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "ram",
+            "memoria-virtual",
+            "paginación"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_084",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Cuál es el sistema de archivos estándar en las instalaciones modernas de Windows?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "NTFS",
+            "FAT32",
+            "ext4",
+            "exFAT"
+        ],
+        "respuesta_correcta": "NTFS",
+        "explicacion_valiosa": "NTFS (New Technology File System) permite nombres de archivo largos, permisos de seguridad avanzados, cifrado y compresión nativa, além de soportar archivos mucho más grandes que el antiguo FAT32.",
+        "explicacion_error_comun": "FAT32 es el que traían los disquetes y USBs antiguos (limitado a archivos de 4 GB), mientras que ext4 es el estándar en sistemas Linux.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "ntfs",
+            "archivos",
+            "windows"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_085",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Qué es la 'Jerarquía de Directorios' en un sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La estructura de árbol mediante la cual se organizan las carpetas y subcarpetas",
+            "El orden de importancia de los usuarios del sistema",
+            "La lista de programas instalados por fecha",
+            "El sistema de colores de los iconos del escritorio"
+        ],
+        "respuesta_correcta": "La estructura de árbol mediante la cual se organizan las carpetas y subcarpetas",
+        "explicacion_valiosa": "Los sistemas operativos organizan la información empezando por una 'raíz' (ej: C: o /) y desplegando ramas (directorios) para que los archivos no estén todos amontonados en un solo lugar.",
+        "explicacion_error_comun": "No lo confundas con los permisos de usuario; la jerarquía es puramente organizativa sobre el almacenamiento.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "directorios",
+            "archivos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_086",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "¿Qué función cumple el 'SPOOLER' de impresión?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Gestionar la cola de documentos pendientes de imprimir para que el usuario pueda seguir trabajando",
+            "Limpiar los cabezales de la impresora automáticamente",
+            "Escanear documentos y enviarlos por correo electrónico",
+            "Ahorrar tinta reduciendo la calidad de las imágenes"
+        ],
+        "respuesta_correcta": "Gestionar la cola de documentos pendientes de imprimir para que el usuario pueda seguir trabajando",
+        "explicacion_valiosa": "El Spooler almacena los trabajos de impresión en el disco duro o memoria y los envía poco a poco a la impresora según esta los va procesando, liberando al programa emisor de esa espera.",
+        "explicacion_error_comun": "Si la impresora no imprime y no hay errores físicos, muchas veces el fallo está en que el Spooler se ha quedado bloqueado en Windows (Cola de impresión).",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "impresión",
+            "spooler"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_087",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Hardware y SO",
+        "enunciado": "¿Qué es una interrupción (Interrupt) en la gestión de hardware por el SO?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una señal enviada por un hardware a la CPU para llamar su atención ante un evento inmediato",
+            "Un error fatal que apaga el ordenador sin avisar",
+            "Un virus que bloquea el teclado y el ratón",
+            "La pausa que hace el sistema operativo cada hora para actualizarse"
+        ],
+        "respuesta_correcta": "Una señal enviada por un hardware a la CPU para llamar su atención ante un evento inmediato",
+        "explicacion_valiosa": "Por ejemplo, cuando pulsas una tecla, el teclado envía una IRQ (Interrupt Request). La CPU deja por un microsegundo lo que esté haciendo para leer qué tecla es y luego continúa con su tarea anterior.",
+        "explicacion_error_comun": "Las interrupciones son esenciales para la eficiencia; sin ellas la CPU tendría que estar preguntando continuamente a cada periférico si tiene algo nuevo (técnica llamada 'Polling', mucho más lenta).",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "so",
+            "arquitectura",
+            "interrupciones",
+            "irq"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_088",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿Qué versión de Windows fue la primera en introducir el Menú de Inicio y la Barra de Tareas tal como los conocemos?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Windows 95",
+            "Windows 3.1",
+            "Windows XP",
+            "Windows 7"
+        ],
+        "respuesta_correcta": "Windows 95",
+        "explicacion_valiosa": "Windows 95 supuso un cambio radical en la usabilidad al introducir el botón 'Inicio', la barra de tareas y el escritorio centrado en iconos facilitando el uso a personas no expertas.",
+        "explicacion_error_comun": "Windows 3.1 aún usaba el 'Administrador de Programas', que era mucho más limitado y complejo de manejar.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "windows",
+            "historia"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_089",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Licenciamiento",
+        "enunciado": "¿Qué es el software de 'Código Abierto' (Open Source)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Software cuyo código fuente es público y puede ser estudiado, modificado y redistribuido",
+            "Software que solo funciona si tienes conexión a internet constante",
+            "Cualquier programa que se descargue de forma gratuita",
+            "Software que solo pueden usar los programadores profesionales"
+        ],
+        "respuesta_correcta": "Software cuyo código fuente es público y puede ser estudiado, modificado y redistribuido",
+        "explicacion_valiosa": "Ejemplos famosos son Linux, LibreOffice o el navegador Firefox. Permite la colaboración masiva y evita que una sola empresa controle qué hace el programa realmente.",
+        "explicacion_error_comun": "Que sea de código abierto no siempre significa que sea gratuito (Freeware), aunque suele serlo. Se refiere a la libertad de ver y tocar el 'motor' del programa.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "licenciamiento",
+            "open-source",
+            "linux"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_090",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Mantenimiento",
+        "enunciado": "¿Qué herramienta de Windows permite ver en tiempo real qué programas están consumiendo más CPU y RAM?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Administrador de Tareas",
+            "Panel de Control",
+            "Explorador de Archivos",
+            "Símbolo del Sistema (CMD)"
+        ],
+        "respuesta_correcta": "Administrador de Tareas",
+        "explicacion_valiosa": "Se abre con Ctrl + Shift + Esc. Permite 'Finalizar tarea' de programas que se han quedado bloqueados o detectar procesos sospechosos que ralentizan el PC.",
+        "explicacion_error_comun": "No lo confundas con el 'Administrador de Dispositivos', que sirve para gestionar drivers de componentes físicos.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "mantenimiento",
+            "windows",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_091",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Qué sucede al realizar un 'Formateo Rápido' de una unidad de almacenamiento?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Se borra el índice de contenidos pero los datos siguen físicamente en el disco hasta ser sobrescritos",
+            "Se borran todos los datos bit a bit y se comprueban sectores defectuosos",
+            "Se cambia físicamente la superficie del disco para que brille más",
+            "Se actualiza el sistema operativo a la versión más reciente"
+        ],
+        "respuesta_correcta": "Se borra el índice de contenidos pero los datos siguen físicamente en el disco hasta ser sobrescritos",
+        "explicacion_valiosa": "Es un proceso muy veloz porque no borra la información real, solo la tabla que dice dónde está cada archivo. Por eso, con herramientas especiales, a menudo se pueden 'recuperar' archivos de un disco recién formateado rápido.",
+        "explicacion_error_comun": "Si quieres vender tu disco de forma segura, debes hacer un formateo COMPLETO o un borrado seguro para asegurar que nadie pueda recuperar tus datos privados.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "so",
+            "formateo",
+            "seguridad",
+            "almacenamiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_092",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿Cuál es el requisito mínimo de RAM recomendado para el funcionamiento fluido de Windows 10/11 (versión 64 bits)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "4 GB (aunque se recomiendan 8 GB o más)",
+            "512 MB",
+            "1 GB",
+            "32 GB"
+        ],
+        "respuesta_correcta": "4 GB (aunque se recomiendan 8 GB o más)",
+        "explicacion_valiosa": "Aunque Microsoft indica 4 GB como mínimo oficial, en la práctica el sistema consume casi todo ese espacio solo para arrancar, dejando poco margen para aplicaciones pesadas o navegación fluida.",
+        "explicacion_error_comun": "Confundir el mínimo teórico (con el que el PC enciende) con el mínimo recomendado para un uso profesional sin tirones.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "windows",
+            "requisitos",
+            "ram"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_093",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "En la gestión de memoria, ¿qué es la 'Paginación'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Dividir la memoria en trozos de tamaño fijo para gestionarla de forma eficiente",
+            "Hacer que las páginas web carguen más rápido",
+            "Un sistema para numerar las carpetas del disco duro",
+            "La forma en que se imprimen los documentos a doble cara"
+        ],
+        "respuesta_correcta": "Dividir la memoria en trozos de tamaño fijo para gestionarla de forma eficiente",
+        "explicacion_valiosa": "El SO divide tanto la memoria física como la lógica en bloques iguales llamados 'páginas'. Esto permite al sistema cargar partes de un programa en lugares separados de la RAM sin que el programa se dé cuenta.",
+        "explicacion_error_comun": "Es un concepto interno de gestión de memoria del SO, NO tiene que ver con la navegación web ni con impresoras.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "so",
+            "memoria",
+            "paginación",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_094",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Interfaz",
+        "enunciado": "Si usas Linux en modo terminal (sin ventanas), ¿cómo se denomina a ese tipo de interfaz de usuario?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "CLI (Command Line Interface)",
+            "GUI (Graphical User Interface)",
+            "WYSIWYG",
+            "SaaS"
+        ],
+        "respuesta_correcta": "CLI (Command Line Interface)",
+        "explicacion_valiosa": "La interfaz de línea de comandos (CLI) se basa exclusivamente en texto. El usuario escribe órdenes y el sistema responde con texto. Es muy potente para administración de servidores.",
+        "explicacion_error_comun": "Windows y el escritorio de Linux son GUIs. La CLI es lo que solemos llamar 'terminal', 'consola' o 'shell'.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "interfaz",
+            "cli",
+            "terminal"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_095",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Qué limitación principal tiene el sistema de archivos FAT32?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "No permite archivos individuales de más de 4 GB",
+            "No funciona en ordenadores con procesadores Intel",
+            "Hace que la RAM vaya más lenta",
+            "Solo permite guardar archivos de texto"
+        ],
+        "respuesta_correcta": "No permite archivos individuales de más de 4 GB",
+        "explicacion_valiosa": "Por esta razón, si intentas copiar una película de 5 GB a un USB formateado en FAT32, el ordenador te dará error aunque tengas espacio libre. Para solucionarlo hay que usar exFAT o NTFS.",
+        "explicacion_error_comun": "FAT32 es muy compatible (funciona en TVs, consolas, radios de coche), pero su límite de tamaño de archivo es su gran punto débil hoy en día.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "fat32",
+            "archivos",
+            "limitaciones"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_096",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿Qué es el 'Registro de Windows'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una base de datos jerárquica donde se guarda la configuración del sistema y de las aplicaciones",
+            "Un libro donde el usuario anota qué programas instala",
+            "La lista de personas que han comprado el ordenador",
+            "El lugar donde se guardan las contraseñas de las redes Wi-Fi solamente"
+        ],
+        "respuesta_correcta": "Una base de datos jerárquica donde se guarda la configuración del sistema y de las aplicaciones",
+        "explicacion_valiosa": "Se accede mediante el comando 'regedit'. Contiene información crítica sobre el hardware, perfiles de usuario y preferencias de software. Modificarlo sin saber puede hacer que el sistema deje de arrancar.",
+        "explicacion_error_comun": "Mucha gente piensa que borrar carpetas es suficiente para desinstalar, pero a menudo quedan 'restos' en el Registro que pueden causar problemas después.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "windows",
+            "registro",
+            "configuración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_097",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "¿Qué es el 'Directorio Raíz' en un sistema de archivos?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El directorio de nivel superior que contiene a todos los demás",
+            "La carpeta donde se guardan las fotos de las plantas",
+            "El lugar secreto donde se oculta el Kernel",
+            "La papelera de reciclaje"
+        ],
+        "respuesta_correcta": "El directorio de nivel superior que contiene a todos los demás",
+        "explicacion_valiosa": "En Windows se representa como C:\\ y en Linux como /. Es el punto de partida de toda la estructura de archivos del dispositivo.",
+        "explicacion_error_comun": "No es la carpeta del usuario (Mis Documentos), es la base de todo el disco duro.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "archivos",
+            "directorios"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_098",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Multitarea",
+        "enunciado": "En la gestión de procesos, ¿qué es un Estado de 'Bloqueado' (Waiting)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Cuando un proceso está esperando a que ocurra un evento externo (ej: que el usuario pulse una tecla)",
+            "Cuando el antivirus ha detectado que el programa es peligroso",
+            "Cuando el ordenador se ha quedado sin batería",
+            "Cuando el usuario ha cerrado la ventana del programa"
+        ],
+        "respuesta_correcta": "Cuando un proceso está esperando a que ocurra un evento externo (ej: que el usuario pulse una tecla)",
+        "explicacion_valiosa": "Un proceso no puede usar la CPU mientras espera datos del disco o una entrada del usuario. El SO lo quita de la CPU y lo pone en estado 'Bloqueado' hasta que el evento ocurre, optimizando así el uso del procesador.",
+        "explicacion_error_comun": "Estar bloqueado no significa que el programa se haya colgado, solo que está en pausa productiva esperando información.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "so",
+            "procesos",
+            "estados"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_099",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿Qué significan las siglas 'MS-DOS'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Microsoft Disk Operating System",
+            "Micro Software Digital Option System",
+            "Main System Data Open Software",
+            "Manual Support Device On System"
+        ],
+        "respuesta_correcta": "Microsoft Disk Operating System",
+        "explicacion_valiosa": "Fue el sistema operativo predominante en los PCs de los años 80 y principios de los 90. No tenía interfaz gráfica y se basaba totalmente en comandos de texto.",
+        "explicacion_error_comun": "Gente joven suele llamar 'MS-DOS' a la ventana negra de Windows (CMD), pero esa ventana es solo un 'emulador' o intérprete; el MS-DOS real era el sistema completo.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "historia",
+            "msdos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_100",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "¿Qué es la 'Memoria de Solo Lectura' (ROM) en el contexto del arranque?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Memoria que no se borra al apagar el PC y contiene las instrucciones básicas de arranque (BIOS)",
+            "Un tipo de disco duro que no se puede formatear",
+            "La memoria donde se guardan los archivos temporales de internet",
+            "Una tarjeta de memoria que solo funciona en cámaras de fotos"
+        ],
+        "respuesta_correcta": "Memoria que no se borra al apagar el PC y contiene las instrucciones básicas de arranque (BIOS)",
+        "explicacion_valiosa": "ROM significa Read Only Memory. Es fundamental porque el procesador necesita saber qué hacer exactamente el primer segundo tras recibir energía, antes de que el disco duro siquiera empiece a girar.",
+        "explicacion_error_comun": "Aunque se llama 'solo lectura', los chips modernos (EEPROM) permiten ser 'flasheados' o actualizados bajo condiciones especiales de voltaje controladas por software.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "software",
+            "rom",
+            "bios",
+            "arranque"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_101",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Mantenimiento",
+        "enunciado": "¿Qué comando de Windows se usa para verificar y reparar errores en el sistema de archivos del disco duro?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "chkdsk",
+            "format",
+            "dir",
+            "taskkill"
+        ],
+        "respuesta_correcta": "chkdsk",
+        "explicacion_valiosa": "El comando 'chkdsk' (Check Disk) analiza la integridad de los metadatos y la superficie del disco. Si encuentra errores lógicos, intenta repararlos automáticamente.",
+        "explicacion_error_comun": "A menudo requiere permisos de administrador y puede pedir reiniciar el PC para bloquear el disco y poder trabajar sobre él de forma segura.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "mantenimiento",
+            "chkdsk",
+            "archivos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_102",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Versiones Windows",
+        "enunciado": "¿Qué característica principal diferencia a Windows NT de las versiones anteriores como Windows 95/98?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un núcleo (kernel) mucho más estable y orientado a entornos profesionales y servidores",
+            "Que incluía juegos en 3D mucho mejores",
+            "Que no necesitaba usar el ratón para nada",
+            "Que era la primera versión con pantalla táctil"
+        ],
+        "respuesta_correcta": "Un núcleo (kernel) mucho más estable y orientado a entornos profesionales y servidores",
+        "explicacion_valiosa": "Windows NT no se basaba en MS-DOS. Su arquitectura permitía una gestión de memoria y seguridad mucho más sólida, evitando que un programa colgado tirara todo el sistema abajo (los famosos pantallazos azules eran menos frecuentes).",
+        "explicacion_error_comun": "Windows XP fue la versión que finalmente fusionó el núcleo estable de NT con la interfaz amigable para el hogar.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "historia",
+            "windows",
+            "arquitectura"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_103",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Cómo se conoce a la ruta completa de un archivo que empieza desde la raíz del sistema?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Ruta Absoluta",
+            "Ruta Relativa",
+            "Dirección IP",
+            "Enlace simbólico"
+        ],
+        "respuesta_correcta": "Ruta Absoluta",
+        "explicacion_valiosa": "Una ruta absoluta te lleva al archivo sin importar dónde te encuentres tú en ese momento (ej: C:\\Usuarios\\Juan\\Documentos\\notas.txt).",
+        "explicacion_error_comun": "La ruta relativa depende de tu carpeta actual (ej: \\Documentos\\notas.txt si ya estás dentro de la carpeta Juan).",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "so",
+            "archivos",
+            "rutas"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_104",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "¿Qué es la 'Propiedad' y los 'Permisos' de un archivo en NTFS?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Reglas que definen quién puede leer, escribir o ejecutar cada archivo basándose en el usuario",
+            "La lista de precios de cuánto cuesta cada programa",
+            "El color que el usuario ha elegido para el icono del archivo",
+            "La marca del disco duro donde se ha guardado el archivo"
+        ],
+        "respuesta_correcta": "Reglas que definen quién puede leer, escribir o ejecutar cada archivo basándose en el usuario",
+        "explicacion_valiosa": "Esta es la base de la seguridad multiusuario. Permite que el Administrador vea todo pero que un usuario 'Invitado' no pueda borrar archivos críticos del sistema o ver los documentos de otros.",
+        "explicacion_error_comun": "En FAT32 no existen estos permisos avanzados; cualquiera que tenga acceso físico al disco puede leer todo.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "seguridad",
+            "permisos",
+            "ntfs"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_105",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿Qué herramienta de Windows permite restaurar el sistema a un punto anterior en el tiempo si algo falla?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Puntos de Restauración (System Restore)",
+            "Formatear disco",
+            "Desfragmentador de disco",
+            "Windows Update"
+        ],
+        "respuesta_correcta": "Puntos de Restauración (System Restore)",
+        "explicacion_valiosa": "Permite 'viajar al pasado' deshaciendo instalaciones de drivers o programas que han estropeado el funcionamiento, sin borrar tus archivos personales (fotos, documentos).",
+        "explicacion_error_comun": "No es una copia de seguridad total. Solo guarda configuraciones y archivos vitales del sistema operativo.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "mantenimiento",
+            "windows",
+            "restauración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_106",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Arquitectura",
+        "enunciado": "En la gestión de memoria SO, ¿qué es la 'Memoria Virtual Swapping'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El proceso de intercambiar procesos completos entre la RAM y el área de intercambio del disco",
+            "Cambiar una memoria RAM averiada por una nueva mientras el PC está encendido",
+            "Cifrar la memoria para que el usuario no pueda verla",
+            "Conectar el PC a otro ordenador para compartir memoria"
+        ],
+        "respuesta_correcta": "El proceso de intercambiar procesos completos entre la RAM y el área de intercambio del disco",
+        "explicacion_valiosa": "Cuando el sistema necesita RAM urgentemente, puede mover un programa entero que no estés usando al disco para liberar espacio. Cuando vuelves a abrir ese programa, el SO lo 'suapea' de vuelta a la RAM.",
+        "explicacion_error_comun": "El swapping es más rudo que la paginación porque suele mover el proceso completo, no solo trozos pequeños.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "so",
+            "memoria",
+            "swapping",
+            "rendimiento"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_107",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Windows",
+        "enunciado": "¿A qué familia de sistemas operativos pertenece tradicionalmente Microsoft Windows?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Sistemas Propietarios / Cerrados",
+            "Sistemas de Código Abierto (Open Source)",
+            "Sistemas Distribuidos Puros",
+            "Sistemas Operativos de Tiempo Real (RTOS) industriales"
+        ],
+        "respuesta_correcta": "Sistemas Propietarios / Cerrados",
+        "explicacion_valiosa": "Windows es propiedad exclusiva de Microsoft. No puedes ver legalmente su código fuente ni modificarlo libremente. Para usarlo hay que aceptar su licencia de uso (EULA).",
+        "explicacion_error_comun": "Mucha gente confunde que Windows sea 'fácil de usar' con que sea 'abierto'. Son conceptos comerciales y legales opuestos.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "licenciamiento",
+            "windows",
+            "propietario"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_108",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Sistema de Archivos",
+        "enunciado": "¿Qué es la 'Journaling' (Bitácora) en sistemas de archivos modernos como NTFS o ext4?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un registro de los cambios pendientes que ayuda a recuperar el sistema tras un corte de luz inesperado",
+            "Un diario donde el usuario escribe lo que ha hecho en el día",
+            "Una lista de los virus que han intentado entrar al disco",
+            "El proceso de grabar archivos en un CD-ROM"
+        ],
+        "respuesta_correcta": "Un registro de los cambios pendientes que ayuda a recuperar el sistema tras un corte de luz inesperado",
+        "explicacion_valiosa": "Antes de escribir un dato, el disco anota 'voy a escribir esto'. Si se va la luz a mitad de proceso, al arrancar el SO lee la bitácora y sabe qué se quedó a medias, evitando que se corrompa todo el sistema de archivos.",
+        "explicacion_error_comun": "El journaling aumenta un poco el uso del disco pero la seguridad que aporta frente a corrupciones es inmensa.",
+        "dificultad": "Alta",
+        "tags": [
+            "software",
+            "so",
+            "archivos",
+            "journaling",
+            "seguridad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_109",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Conceptos",
+        "enunciado": "¿Qué componente del ordenador es gestionado por el 'Planificador' (Scheduler) del sistema operativo?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "El procesador (CPU)",
+            "La tarjeta de red",
+            "El sensor de huellas dactilares",
+            "Los altavoces frontales"
+        ],
+        "respuesta_correcta": "El procesador (CPU)",
+        "explicacion_valiosa": "El planificador decide qué programa tiene derecho a usar un núcleo de la CPU en cada momento y por cuánto tiempo, basándose en la prioridad de cada tarea.",
+        "explicacion_error_comun": "Es la base de la multitarea. Un buen planificador hace que el PC parezca fluido aunque tenga 50 programas abiertos a la vez.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "so",
+            "cpu",
+            "planificación",
+            "procesos"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD2_110",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD2",
+        "unidad_nombre": "Sistemas Operativos",
+        "tema": "Interfaz",
+        "enunciado": "¿Qué es una interfaz 'SaaS'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Software as a Service: aplicaciones que funcionan en la nube a través de un navegador",
+            "Super Advanced Audio System: un puerto de sonido profesional",
+            "Software Always Active Security: un tipo de antivirus permanente",
+            "System and Apple Software: software compatible con Mac"
+        ],
+        "respuesta_correcta": "Software as a Service: aplicaciones que funcionan en la nube a través de un navegador",
+        "explicacion_valiosa": "En el modelo SaaS, no instalas el programa en tu PC; lo usas por internet (ej: Google Docs, Netflix o Canva). Los servidores de la empresa hacen el trabajo pesado y tú recibes solo la interfaz gráfica.",
+        "explicacion_error_comun": "Aunque no se 'instalan' de forma tradicional, a menudo guardan una pequeña caché en tu PC para ir más rápido.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "conceptos",
+            "nube",
+            "saas"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    }
+]

@@ -128,14 +128,17 @@
 
 ## PROTOTIPO v0.1 - COMPLETADO ✅
 **Estado**: Funcional y listo para uso
-**Preguntas**: 30 (20 curso + 10 IA)
-**Módulos**: MF0219_2 (UD1-UD2)
+**Preguntas**: 150 (110 curso + 40 IA)
+**Módulos**: MF0219_2 (UD1-UD2 completas, UD3-UD4 iniciadas)
 **Funcionalidades**:
 - ✅ Selección configurable de tests
 - ✅ Corrección automática
 - ✅ Feedback didáctico detallado
 - ✅ Validación de datos
 - ✅ Documentación completa
+
+> [!IMPORTANT]
+> **Generación en Pausa**: Se detiene la generación de nuevos lotes de IA a petición del usuario hasta disponer de los archivos `.docx` originales del curso.
 
 ## Fase 6: Sistema de Persistencia
 ### 6.1 Autenticación

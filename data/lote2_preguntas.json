@@ -1,0 +1,873 @@
+[
+    {
+        "id_pregunta": "MF0219_UD1_051",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Puertos",
+        "enunciado": "¿Qué color suele identificar a un puerto USB 3.0 para diferenciarlo del USB 2.0?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Azul",
+            "Negro",
+            "Blanco",
+            "Verde"
+        ],
+        "respuesta_correcta": "Azul",
+        "explicacion_valiosa": "El estándar USB 3.0 (SuperSpeed) utiliza el color azul en el plástico interno del conector para indicar velocidades de hasta 5 Gbps, mientras que los puertos USB 2.0 suelen ser negros o blancos.",
+        "explicacion_error_comun": "Ten en cuenta que algunos fabricantes usan otros colores (como rojo o amarillo) para indicar puertos de carga rápida, pero el azul es el estándar universal para USB 3.0.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "puertos",
+            "usb",
+            "estándares"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_052",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "BIOS/UEFI",
+        "enunciado": "¿Qué es el 'Secure Boot' (Arranque Seguro) en un sistema UEFI?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una característica que solo permite cargar sistemas operativos con firma digital válida",
+            "Un proceso que cifra todos los archivos del usuario automáticamente",
+            "Un sistema de refrigeración por aire forzado",
+            "Una contraseña que se pide cada vez que abres el navegador"
+        ],
+        "respuesta_correcta": "Una característica que solo permite cargar sistemas operativos con firma digital válida",
+        "explicacion_valiosa": "Secure Boot es una medida de seguridad que evita que malware o rootkits se carguen durante el arranque antes que el sistema operativo. Verifica la firma del cargador de arranque frente a una base de datos de claves seguras en la placa.",
+        "explicacion_error_comun": "A veces es necesario desactivar Secure Boot para instalar otros SO como ciertas distribuciones de Linux antiguas que no están firmadas digitalmente.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "bios",
+            "uefi",
+            "seguridad",
+            "arranque"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_053",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Qué tecnología RAID permite duplicar los mismos datos en dos discos distintos (Mirroring)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "RAID 1",
+            "RAID 0",
+            "RAID 5",
+            "RAID 10"
+        ],
+        "respuesta_correcta": "RAID 1",
+        "explicacion_valiosa": "RAID 1 (Mirroring) ofrece alta disponibilidad: si un disco falla, el otro tiene una copia exacta de los datos y el sistema puede seguir funcionando sin pérdida de información.",
+        "explicacion_error_comun": "RAID 0 (Stripping) mejora la velocidad pero NO ofrece seguridad: si un disco falla, se pierden todos los datos de ambos.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "raid",
+            "seguridad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_054",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cuál es la función principal de un SAI (Sistema de Alimentación Ininterrumpida)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Proporcionar energía eléctrica temporal durante un corte de luz y filtrar picos de tensión",
+            "Aumentar la potencia de la tarjeta gráfica",
+            "Permitir la conexión de múltiples monitores",
+            "Hacer copias de seguridad automáticas en la nube"
+        ],
+        "respuesta_correcta": "Proporcionar energía eléctrica temporal durante un corte de luz y filtrar picos de tensión",
+        "explicacion_valiosa": "El SAI (o UPS en inglés) protege al equipo de variaciones en la red eléctrica y da tiempo al usuario para cerrar aplicaciones y apagar el PC correctamente si se corta la corriente, evitando daños en el sistema de archivos.",
+        "explicacion_error_comun": "Un SAI no es una batería para usar el PC durante horas, sino una medida de emergencia de pocos minutos para un apagado seguro.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "seguridad",
+            "sai",
+            "ups"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_055",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Gabinete/Torre",
+        "enunciado": "¿Para qué se utilizan los 'separadores' (standoffs) al instalar una placa base en una torre?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Para evitar que la placa toque el metal de la caja y provoque un cortocircuito",
+            "Para que la placa base pese menos",
+            "Para conectar el ventilador directamente al procesador",
+            "Para filtrar el polvo que entra al ordenador"
+        ],
+        "respuesta_correcta": "Para evitar que la placa toque el metal de la caja y provoque un cortocircuito",
+        "explicacion_valiosa": "Los separadores elevan la placa base unos milímetros sobre el chasis metálico. Sin ellos, las soldaduras de la parte trasera de la placa harían contacto con el metal, destruyendo componentes al encender el equipo.",
+        "explicacion_error_comun": "Es uno de los errores más graves en el montaje manual. Muchas cajas modernas ya los traen preinstalados o marcados.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "montaje",
+            "seguridad",
+            "placa-base"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_056",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Buses",
+        "enunciado": "¿Qué periférico se conecta comúnmente mediante un bus 'Hot-Swappable' (intercambio en caliente)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Ratón USB",
+            "Módulo de memoria RAM",
+            "Procesador CPU",
+            "Pila de la placa base"
+        ],
+        "respuesta_correcta": "Ratón USB",
+        "explicacion_valiosa": "El término Hot-Swap significa que puedes conectar o desconectar el dispositivo mientras el ordenador está encendido sin necesidad de reiniciar y sin riesgo de daño eléctrico.",
+        "explicacion_error_comun": "La RAM o la CPU NUNCA se deben manipular con el equipo encendido, ya que no soportan el intercambio en caliente y se quemarían instantáneamente.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "puertos",
+            "usb",
+            "hot-swap"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_057",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "CPU",
+        "enunciado": "¿Cuál es la función de la pasta térmica entre el procesador y el disipador?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Rellenar las imperfecciones microscópicas para mejorar la transferencia de calor",
+            "Pegar permanentemente el ventilador para que no se mueva",
+            "Limpiar los restos de suciedad del procesador",
+            "Aislar eléctricamente la CPU para que no gaste energía"
+        ],
+        "respuesta_correcta": "Rellenar las imperfecciones microscópicas para mejorar la transferencia de calor",
+        "explicacion_valiosa": "El metal del procesador y el del disipador parecen lisos pero tienen irregularidades. El aire atrapado entre ellos es un pésimo conductor. La pasta térmica sustituye el aire y facilita el paso del calor hacia el ventilador.",
+        "explicacion_error_comun": "No hay que poner demasiada pasta. Una pequeña gota del tamaño de un guisante es suficiente; el exceso puede desbordarse y ensuciar la placa.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "cpu",
+            "refrigeración",
+            "montaje"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_058",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué periférico utiliza la tecnología OCR (Reconocimiento Óptico de Caracteres)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Escáner (mediante software especializado)",
+            "Teclado mecánico",
+            "Altavoces inteligentes",
+            "Impresora láser"
+        ],
+        "respuesta_correcta": "Escáner (mediante software especializado)",
+        "explicacion_valiosa": "El OCR permite convertir la imagen de un documento escaneado en texto editable. El software analiza las formas de las letras en la imagen y las traduce a caracteres que un procesador de textos puede manejar.",
+        "explicacion_error_comun": "El OCR es un proceso de software, pero depende íntimamente de la calidad de captura del escáner.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "ocr",
+            "software"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_059",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "¿Por qué un ordenador necesita 'Drivers' o controladores?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Para que el sistema operativo sepa cómo comunicarse con el hardware específico",
+            "Para que el ordenador no gaste tanta luz",
+            "Para cambiar el diseño estético de las ventanas",
+            "Para que el usuario pueda escribir más rápido"
+        ],
+        "respuesta_correcta": "Para que el sistema operativo sepa cómo comunicarse con el hardware específico",
+        "explicacion_valiosa": "Un driver es un pequeño programa que actúa de intérprete entre el SO (ej: Windows) y el hardware (ej: una impresora). Sin el driver, el sistema no sabe qué funciones tiene el dispositivo ni cómo enviarle datos.",
+        "explicacion_error_comun": "Muchos drivers se instalan automáticamente hoy en día, pero para componentes como tarjetas gráficas siempre es mejor descargar los oficiales para máximo rendimiento.",
+        "dificultad": "Baja",
+        "tags": [
+            "software",
+            "drivers",
+            "hardware",
+            "configuración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_060",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cuál es la resolución estándar de un monitor 'Full HD'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "1920 × 1080 píxeles",
+            "1280 × 720 píxeles",
+            "3840 × 2160 píxeles",
+            "800 × 600 píxeles"
+        ],
+        "respuesta_correcta": "1920 × 1080 píxeles",
+        "explicacion_valiosa": "Full HD (o 1080p) indica que la pantalla tiene 1920 píxeles de ancho por 1080 de alto. Es el estándar más extendido actualmente para trabajo y multimedia.",
+        "explicacion_error_comun": "1280 × 720 es HD Ready (720p) y 3840 × 2160 es 4K (UHD).",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "resolución",
+            "monitor"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_061",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "BIOS/UEFI",
+        "enunciado": "Si deseas cambiar el disco desde el cual arranca el ordenador, ¿en qué sección de la BIOS/UEFI debes entrar?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Boot / Boot Order",
+            "Overclocking / Tweaker",
+            "Peripherals / Integrated Graphics",
+            "Security / Passwords"
+        ],
+        "respuesta_correcta": "Boot / Boot Order",
+        "explicacion_valiosa": "El 'Boot Order' (Prioridad de Arranque) permite elegir si el PC busca el sistema operativo primero en un USB, en un CD o en el disco duro SSD. Es esencial para instalar nuevos sistemas operativos.",
+        "explicacion_error_comun": "No cambies ajustes en otras secciones si no estás seguro, especialmente en voltajes o frecuencias, ya que podrías dañar el hardware.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "bios",
+            "boot",
+            "configuración"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_062",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Qué dispositivo óptico tiene normalmente una capacidad de 4.7 GB?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "DVD de una capa",
+            "Compact Disc (CD)",
+            "Blu-ray",
+            "Disquete de 3.5\""
+        ],
+        "respuesta_correcta": "DVD de una capa",
+        "explicacion_valiosa": "El DVD-5 (capa simple) tiene 4.7 GB. En comparación, un CD tiene unos 700 MB y un Blu-ray estándar empieza en 25 GB. Aunque están en desuso, siguen siendo parte del temario oficial.",
+        "explicacion_error_comun": "Un CD es insuficiente para películas de alta calidad; por eso se inventó el DVD y posteriormente el Blu-ray.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "óptico",
+            "dvd"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_063",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Buses",
+        "enunciado": "¿Para qué sirve el bus SATA en una placa base moderna?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Para conectar unidades de almacenamiento como HDD y SSD de 2.5\"",
+            "Para conectar el procesador a la memoria RAM",
+            "Para transmitir el video de alta definición al monitor",
+            "Para alimentar de electricidad a los ventiladores"
+        ],
+        "respuesta_correcta": "Para conectar unidades de almacenamiento como HDD y SSD de 2.5\"",
+        "explicacion_valiosa": "SATA (Serial ATA) es el estándar que reemplazó al antiguo IDE. Actualmente la versión SATA III ofrece hasta 6 Gbps. Es el cable plano (generalmente rojo o negro) que va del disco a la placa.",
+        "explicacion_error_comun": "SATA solo transmite datos; el disco necesita un segundo cable (el de energía) que viene directamente de la fuente de alimentación.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "sata",
+            "buses"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_064",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Mantenimiento",
+        "enunciado": "¿Qué precaución básica debes tomar para evitar daños por 'electricidad estática' al tocar componentes internos?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Tocar una parte metálica del chasis conectada a tierra o usar una pulsera antiestática",
+            "Usar guantes de lana gruesa",
+            "Estar descalzo sobre una alfombra",
+            "Mojarse las manos antes de tocar la placa"
+        ],
+        "respuesta_correcta": "Tocar una parte metálica del chasis conectada a tierra o usar una pulsera antiestática",
+        "explicacion_valiosa": "El cuerpo humano puede acumular miles de voltios de estática. Al tocar un componente electrónico delicado, esa carga puede saltar (chispa) y destruir microcircuitos de la RAM o CPU.",
+        "explicacion_error_comun": "Nunca trabajes sobre alfombras, ya que generan mucha estática. Un chasis metálico desenchufado pero conectado a tierra es un buen sitio para descargarse.",
+        "dificultad": "Media",
+        "tags": [
+            "mantenimiento",
+            "seguridad",
+            "estática",
+            "hardware"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_065",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "En un disco duro HDD, ¿cómo se llama al componente físico que lee y escribe los datos sobre los platos?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Cabezal",
+            "Lámina láser",
+            "Sensor óptico",
+            "Puntero digital"
+        ],
+        "respuesta_correcta": "Cabezal",
+        "explicacion_valiosa": "El cabezal de lectura/escritura 'vuela' a una distancia microscópica sobre los platos magnéticos que giran a miles de RPM. Si el cabezal toca el plato, se produce un fallo físico catastrófico.",
+        "explicacion_error_comun": "El HDD es magnético-mecánico; por eso es sensible a golpes y movimientos bruscos cuando está funcionando.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "hdd",
+            "cabezal"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_066",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cuál es la función tecnológica de un Plotter?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Imprimir dibujos y planos en grandes dimensiones con gran precisión",
+            "Digitalizar negativos de fotografía",
+            "Convertir señales de audio en vibraciones",
+            "Gráficos 3D en tiempo real para juegos"
+        ],
+        "respuesta_correcta": "Imprimir dibujos y planos en grandes dimensiones con gran precisión",
+        "explicacion_valiosa": "El plotter es un tipo de impresora especializado en gráficos vectoriales y planos arquitectónicos o de ingeniería, permitiendo imprimir en formatos muy grandes (A1, A0).",
+        "explicacion_error_comun": "Es habitual en estudios de arquitectura pero raro en hogares por su tamaño y coste.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "plotter",
+            "diseño"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_067",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Fundamentos",
+        "enunciado": "¿Qué es el Firmware en un dispositivo de hardware?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un programa grabado de forma fija en una memoria ROM que controla el funcionamiento básico del hardware",
+            "El material plástico de la carcasa",
+            "Un tipo de virus indestructible",
+            "La garantía que ofrece el fabricante"
+        ],
+        "respuesta_correcta": "Un programa grabado de forma fija en una memoria ROM que controla el funcionamiento básico del hardware",
+        "explicacion_valiosa": "El firmware es un 'software empotrado'. Es lo que hace que una impresora sepa cómo mover sus motores o que un disco duro sepa cómo leer sus platos. Es el nivel intermedio entre hardware y software.",
+        "explicacion_error_comun": "La BIOS es el ejemplo más famoso de firmware en un ordenador, pero casi todos los periféricos modernos (teclados, cámaras, discos) tienen su propio firmware.",
+        "dificultad": "Media",
+        "tags": [
+            "fundamentos",
+            "firmware",
+            "hardware",
+            "rom"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_068",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Arquitectura",
+        "enunciado": "¿Cuál es la función del Registro de Instrucción (RI) en la CPU?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Almacenar temporalmente la instrucción que se está ejecutando en ese momento",
+            "Apuntar a la siguiente dirección de memoria en la lista",
+            "Guardar el resultado de la última suma realizada",
+            "Controlar la temperatura del núcleo"
+        ],
+        "respuesta_correcta": "Almacenar temporalmente la instrucción que se está ejecutando en ese momento",
+        "explicacion_valiosa": "El RI es una pequeña memoria interna (registro) donde la Unidad de Control deposita la instrucción que acaba de traer de la RAM para poder analizarla y ejecutarla.",
+        "explicacion_error_comun": "No lo confundas con el Contador de Programa (PC), que apunta a la SIGUIENTE instrucción. El RI guarda la ACTUAL.",
+        "dificultad": "Alta",
+        "tags": [
+            "arquitectura",
+            "cpu",
+            "registros",
+            "instrucción"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_069",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Von Neumann",
+        "enunciado": "¿Qué componente de la arquitectura Von Neumann se encarga de la comunicación con el exterior (usuarios u otros sistemas)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Sistema de Entrada/Salida (E/S)",
+            "Unidad Aritmética Lógica",
+            "Buses de direcciones",
+            "Registros de propósito general"
+        ],
+        "respuesta_correcta": "Sistema de Entrada/Salida (E/S)",
+        "explicacion_valiosa": "El subsistema de E/S gestiona la transferencia de datos entre la CPU/Memoria y los periféricos externos, permitiendo que el ordenador interactúe con el mundo real.",
+        "explicacion_error_comun": "Sin el sistema de E/S, el ordenador podría procesar datos internamente pero el usuario no podría ver el resultado ni introducir órdenes.",
+        "dificultad": "Media",
+        "tags": [
+            "arquitectura",
+            "von-neumann",
+            "io",
+            "entrada-salida"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_070",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Qué es un TBW (Terabytes Written) en la especificación de un SSD?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "La cantidad total de datos que puedes escribir en el disco antes de que empiece a fallar",
+            "La velocidad máxima de escritura en terabytes por segundo",
+            "El peso físico del disco en unidades de almacenamiento",
+            "El número de veces que se puede formatear el disco"
+        ],
+        "respuesta_correcta": "La cantidad total de datos que puedes escribir en el disco antes de que empiece a fallar",
+        "explicacion_valiosa": "Las celdas de un SSD tienen un límite de ciclos de escritura. El TBW indica la vida útil estimada. Por ejemplo, 600 TBW significa que puedes escribir 600 terabytes totales de datos a lo largo de los años antes de que su fiabilidad disminuya.",
+        "explicacion_error_comun": "Un usuario normal rara vez llega al límite de TBW, pero es un dato crucial para servidores que escriben datos las 24 horas del día.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "ssd",
+            "fiabilidad",
+            "tbw"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_071",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "¿Qué componente electrónico se encarga de convertir la corriente alterna (AC) de casa en corriente continua (DC) para el PC?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Fuente de alimentación",
+            "Placa base",
+            "Transformador del monitor",
+            "Condensadores de la CPU"
+        ],
+        "respuesta_correcta": "Fuente de alimentación",
+        "explicacion_valiosa": "La fuente de alimentación realiza la rectificación de la señal eléctrica y reduce el voltaje de 230V a niveles seguros como 12V, 5V y 3.3V, que son los que usan los componentes electrónicos.",
+        "explicacion_error_comun": "Nunca abras una fuente de alimentación, incluso desenchufada conserva cargas peligrosas en sus condensadores.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "fuente-alimentacion",
+            "electricidad"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_072",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cuál es la función del puerto PS/2 que aún se encuentra en algunas placas base?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Conectar teclados y ratones antiguos",
+            "Conectar tarjetas de sonido externas",
+            "Transmitir señal de Internet",
+            "Cargar el móvil de forma rápida"
+        ],
+        "respuesta_correcta": "Conectar teclados y ratones antiguos",
+        "explicacion_valiosa": "Aunque el USB los ha sustituido, los puertos PS/2 (redondo de color lila para teclado y verde para ratón) siguen existiendo porque no requieren drivers y soportan 'N-Key Rollover' de forma nativa.",
+        "explicacion_error_comun": "No se pueden intercambiar en caliente de forma tan fiable como el USB; a veces el PC no reconoce el ratón si lo conectas con el ordenador ya encendido.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "puertos",
+            "ps2",
+            "teclado"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_073",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Almacenamiento",
+        "enunciado": "¿Qué es la 'caché' de un disco duro HDD?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Una pequeña cantidad de memoria RAM muy rápida integrada en el disco para acelerar accesos",
+            "La parte magnética donde se graban los datos",
+            "La pieza que sujeta los platos al motor",
+            "El nombre del software de copia de seguridad"
+        ],
+        "respuesta_correcta": "Una pequeña cantidad de memoria RAM muy rápida integrada en el disco para acelerar accesos",
+        "explicacion_valiosa": "El disco usa esta caché para predecir qué datos necesitarás y tenerlos listos antes de que el cabezal mecánico los busque en el plato, camuflando parte de la lentitud mecánica del HDD.",
+        "explicacion_error_comun": "Los discos modernos suelen tener desde 64 MB hasta 256 MB de caché. A mayor caché, generalmente mayor fluidez en lectura de archivos pequeños.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "almacenamiento",
+            "hdd",
+            "cache"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_074",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Qué es un monitor con 'panel IPS'?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Un monitor con mejores ángulos de visión y colores más precisos",
+            "Un monitor que solo consume 5 vatios",
+            "Una pantalla que proyecta imágenes en 3D reales",
+            "Un monitor que solo funciona con Linux"
+        ],
+        "respuesta_correcta": "Un monitor con mejores ángulos de visión y colores más precisos",
+        "explicacion_valiosa": "Los paneles IPS (In-Plane Switching) evitan la distorsión del color cuando miras la pantalla desde los lados. Son los ideales para diseño gráfico y edición de video.",
+        "explicacion_error_comun": "Los monitores más baratos suelen usar paneles TN, que son rápidos para juegos pero tienen malos colores y ángulos de visión mediocres.",
+        "dificultad": "Media",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "monitor",
+            "ips"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_075",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Hardware",
+        "enunciado": "¿Qué componente de una torre es el encargado de expulsar el calor de otros componentes?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Ventilador / Disipador",
+            "Placa base",
+            "Disco duro",
+            "Fuente de alimentación (aunque tenga ventilador, no es su función principal expulsar el calor de fuera)"
+        ],
+        "respuesta_correcta": "Ventilador / Disipador",
+        "explicacion_valiosa": "El disipador absorbe el calor por contacto físico y el ventilador mueve aire fresco a través de sus aletas para enfriarlo. Es vital para que la CPU o la GPU no se quemen bajo carga.",
+        "explicacion_error_comun": "Si el ventilador hace mucho ruido, suele indicar que hay mucho polvo o que el procesador está trabajando demasiado a altas temperaturas.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "refrigeración",
+            "ventilador"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_076",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Redes",
+        "enunciado": "¿Qué tecnología permite conectar periféricos de forma inalámbrica mediante luz infrarroja (actualmente en desuso para PCs)?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "IrDA",
+            "Bluetooth",
+            "Wi-Fi",
+            "LoRaWAN"
+        ],
+        "respuesta_correcta": "IrDA",
+        "explicacion_valiosa": "IrDA (Infrared Data Association) fue muy común en portátiles antiguos para transferir datos a móviles. Requería visión directa entre ambos dispositivos y era muy lento comparado con los estándares actuales.",
+        "explicacion_error_comun": "No lo confundas con el mando a distancia de la TV, que usa el mismo principio físico pero protocolos diferentes.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "historia",
+            "inalámbrico",
+            "irda"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_077",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Mantenimiento",
+        "enunciado": "¿Cómo se llama el informe que genera el comando 'dxdiag' en Windows?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Herramienta de diagnóstico de DirectX",
+            "Editor de registro de Windows",
+            "Administrador de dispositivos",
+            "Consola de recuperación"
+        ],
+        "respuesta_correcta": "Herramienta de diagnóstico de DirectX",
+        "explicacion_valiosa": "Este comando permite obtener un informe detallado de todo el hardware de video, audio y procesador del equipo. Es muy útil para técnicos al diagnosticar fallos gráficos.",
+        "explicacion_error_comun": "No es un editor, solo un lector de información y diagnósticos de compatibilidad.",
+        "dificultad": "Media",
+        "tags": [
+            "software",
+            "mantenimiento",
+            "diagnóstico",
+            "dxdiag"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_078",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didáctica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Periféricos",
+        "enunciado": "¿Cuál es la función tecnológica de un micrófono?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "Convertir ondas sonoras en impulsos eléctricos (señal analógica o digital)",
+            "Emitir sonidos desde el procesador",
+            "Almacenar archivos de música MP3",
+            "Traducir texto a voz automáticamente"
+        ],
+        "respuesta_correcta": "Convertir ondas sonoras en impulsos eléctricos (señal analógica o digital)",
+        "explicacion_valiosa": "El micrófono es el periférico de entrada de audio por excelencia. Utiliza una membrana que vibra con el aire y genera una corriente eléctrica proporcional al sonido capturado.",
+        "explicacion_error_comun": "Es un transductor, es decir, cambia una energía (sonido) por otra (electricidad).",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "perifericos",
+            "audio",
+            "micrófono"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_079",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Puertos",
+        "enunciado": "¿Qué tipo de conector paralelo se utilizaba antiguamente para las impresoras?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "LPT1 (DB-25)",
+            "Com1 (Serial)",
+            "VGA (DE-15)",
+            "FireWire (IEEE 1394)"
+        ],
+        "respuesta_correcta": "LPT1 (DB-25)",
+        "explicacion_valiosa": "El puerto paralelo enviaba 8 bits de datos de forma simultánea a través de 8 cables diferentes. Fue el estándar hasta que el USB ofreció más velocidad y menor tamaño de conector.",
+        "explicacion_error_comun": "Hoy en día el puerto paralelo es extremadamente raro en PCs domésticos, aunque su nombre (LPT1) sigue apareciendo a veces en el software de configuración.",
+        "dificultad": "Alta",
+        "tags": [
+            "hardware",
+            "historia",
+            "puertos",
+            "impresora"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    },
+    {
+        "id_pregunta": "MF0219_UD1_080",
+        "origen": "curso",
+        "modulo": "MF0219_2",
+        "modulo_nombre": "Instalación y configuración de SO",
+        "unidad_didactica": "UD1",
+        "unidad_nombre": "Arquitecturas microinformáticas",
+        "tema": "Conectores de Video",
+        "enunciado": "Si deseas conectar un monitor antiguo a una placa base moderna, ¿cómo se llama el puerto analógico de color azul que podrías necesitar?",
+        "tipo_pregunta": "opcion_multiple",
+        "opciones": [
+            "VGA",
+            "DVI-D",
+            "HDMI",
+            "Thunderbolt"
+        ],
+        "respuesta_correcta": "VGA",
+        "explicacion_valiosa": "VGA (Video Graphics Array) es el estándar analógico más famoso. Usa un conector de 15 pines en tres filas. Al ser analógico, pierde calidad frente a estándares digitales como HDMI o DisplayPort.",
+        "explicacion_error_comun": "Muchas placas base modernas ya no incluyen puerto VGA. En ese caso, se requiere un adaptador activo para convertir la señal digital en analógica.",
+        "dificultad": "Baja",
+        "tags": [
+            "hardware",
+            "video",
+            "vga",
+            "analógico"
+        ],
+        "version": "1.0",
+        "fecha_creacion": "2025-12-20"
+    }
+]

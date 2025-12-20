@@ -58,10 +58,20 @@ try:
         
         **Contenido actual:**
         - **Módulo MF0219_2**: Instalación y configuración de SO
+        - *UNIDAD FORMATIVA 1. INSTALACIÓN Y ACTUALIZACIÓN DE SISTEMAS OPERATIVOS*: 
           - UD1: Arquitecturas microinformáticas (Hardware, CPU, RAM, Almacenamiento)
           - UD2: Funciones del SO (Sistemas de archivos, Multitarea, Virtualización)
+          - UD3: Elementos del sistema operativo (Instalación, Configuración, Mantenimiento)
+          - UD4: Sistemas Operativos Informaticos actuales
+          - UD5: Instalación y configuración de SO
+        - *UNIDAD FORMATIVA 2. EXPLOTACIÓN DE LAS FUNCIONALIDADES DEL SISTEMA MICROINFORMATICO*:
+          - UD1: Utilidades del sistema operativo
+          - UD2: Organizacion del disco y sistema de archivos
+          
+*: 
+
         
-        **Estado**: Prototipo v0.1 con 30 preguntas para demostración
+        **Estado**: Prototipo v1.0 con 150 preguntas para demostración
         """)
     
     # Sección de inicio

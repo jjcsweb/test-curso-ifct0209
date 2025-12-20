@@ -70,7 +70,8 @@ with st.sidebar:
         - **Interactividad**: Soluciones a ejercicios ocultas mediante bloques colapsables para fomentar la reflexión del alumno.
         - **Portabilidad**: Diseño responsive basado en *Streamlit* que permite el estudio desde cualquier dispositivo.
         
-        **Desarrollador**: Antigravity AI
+        **Desarrollado con**: Antigravity AI
+        **Arquitecto**: Juan Cuevas
         *Diciembre 2025*
         """)
 

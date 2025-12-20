@@ -1,23 +1,27 @@
-# Walkthrough: Versión 1.1 - Logo Multi-tema y Estética Final
+# Walkthrough: Versión 1.2 - Proyecto Flashcards y Estabilidad Local
 
-## 🎯 Hitos Alcanzados: Versión 1.1
+## 🎯 Hitos Alcanzados: Proyecto Flashcards v1.0
 
-Se ha publicado la revisión **v1.1** con una mejora crítica en la identidad visual.
+Se ha completado la **Fase 4**, integrando un sistema de estudio visual avanzado y robusto.
 
-### 🌓 Visibilidad Multi-tema (Light/Dark)
-- **Logo Adaptativo**: Se ha transformado el logo a un tono **Azul Corporativo** (`rgb(61, 157, 243)`). 
-- **Solución**: Antes el logo era blanco y se perdía al activar el tema claro de Streamlit. Ahora es perfectamente legible tanto en el sidebar oscuro como en el fondo blanco del tema claro.
-- **Coherencia**: El color del logo coincide ahora con el micro-branding *"Designed with Streamlit"*, unificando la paleta de colores de la interfaz.
+### 🗂️ Flashcards Técnicas Interactivas
+- **Contenido Pedagógico**: 5 tarjetas iniciales de alta complejidad sobre **Von Neumann**, **Buses del Sistema**, **Socket LGA**, **RAID 1** y **NVMe**.
+- **Interfaz v1.0**: 
+    - Barra de progreso de aprendizaje.
+    - Sistema de revelado de respuesta con explicaciones profundas.
+    - Autogestión mediante el botón "¡Lo sé!".
 
-### 🏷️ Actualización de Versión
-- El repositorio ha sido actualizado con la etiqueta **`v1.1`**.
-- La rama `main` de GitHub contiene ya el logo optimizado.
+### 🛠️ Estabilidad y Carga Local
+- **Estrategia de Media**: Ante los bloqueos de servidores externos, se ha migrado a un sistema de **carga local** desde `assets/flashcards/`.
+- **Resiliencia**: El sistema maneja elegantemente la ausencia de imágenes, informando al usuario sin romper la interfaz.
 
-## 🖼️ Demostración de Visibilidad
+### 🏷️ Actualización v1.2
+- El repositorio ha sido actualizado con los nuevos assets y la lógica de navegación ampliada.
 
-````carousel
-![Logo azul visible en ambos temas](file:///home/jjdegranada/Escritorio/IA/test_curso/assets/img/logo_sidebar.png)
-````
+## 🖼️ Demostración de Flashcards
+![Flashcard de Von Neumann con esquema técnico](/home/jjdegranada/Escritorio/IA/test_curso/assets/flashcards/fc001_von_neumann.png)
+
 
 ## 🚀 Siguientes Pasos
-- **Fase 4**: Proyecto Flashcards.
+- **Fase 5**: Persistencia con Supabase.
+

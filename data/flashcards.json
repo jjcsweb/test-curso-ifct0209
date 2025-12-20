@@ -5,7 +5,7 @@
         "pregunta": "¿Cuál es el componente de la arquitectura de Von Neumann encargado de realizar operaciones matemáticas y lógicas?",
         "respuesta": "ALU (Arithmetic Logic Unit)",
         "explicacion": "La Unidad Aritmético-Lógica es una de las partes fundamentales de la CPU, encargada de ejecutar cálculos y comparaciones booleanas.",
-        "imagen_url": "https://img.graphicsurf.com/2020/08/von-neumann-architecture-concept.jpg"
+        "imagen_url": "assets/flashcards/fc001_von_neumann.png"
     },
     {
         "id": "FC002",
@@ -13,7 +13,7 @@
         "pregunta": "¿Qué bus es el encargado de transportar la dirección de memoria a la que se desea acceder?",
         "respuesta": "Bus de Direcciones (Address Bus)",
         "explicacion": "Es unidireccional (CPU -> Memoria/IO). Su ancho define la cantidad máxima de memoria direccionable del sistema.",
-        "imagen_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Computer_system_bus.svg/1200px-Computer_system_bus.svg.png"
+        "imagen_url": "assets/flashcards/fc002_buses.png"
     },
     {
         "id": "FC003",
@@ -21,7 +21,7 @@
         "pregunta": "¿Qué tipo de socket utiliza pines en la superficie de la placa base en lugar de en el procesador?",
         "respuesta": "LGA (Land Grid Array)",
         "explicacion": "Es el estándar utilizado por Intel en sus sockets modernos. Los pines son parte del socket, lo que protege al procesador de daños físicos en sus contactos.",
-        "imagen_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/LGA_1156_socket.jpg/1200px-LGA_1156_socket.jpg"
+        "imagen_url": "assets/flashcards/fc003_lga.jpg"
     },
     {
         "id": "FC004",
@@ -29,7 +29,7 @@
         "pregunta": "¿Qué nivel de RAID ofrece redundancia mediante 'mirroring' (espejo) sin pérdida de rendimiento en lectura?",
         "respuesta": "RAID 1",
         "explicacion": "Crea una copia idéntica de los datos en dos o más discos. Si uno falla, el sistema sigue funcionando sin pérdida de datos.",
-        "imagen_url": "https://blog.synology.com/es-es/wp-content/uploads/2021/03/RAID-1.png"
+        "imagen_url": "assets/flashcards/fc004_raid1.png"
     },
     {
         "id": "FC005",
@@ -37,6 +37,6 @@
         "pregunta": "¿Qué protocolo de comunicación está optimizado para SSDs conectados a través del bus PCI Express?",
         "respuesta": "NVMe (Non-Volatile Memory Express)",
         "explicacion": "A diferencia de SATA, NVMe aprovecha la baja latencia y el alto paralelismo de las memorias flash modernas.",
-        "imagen_url": "https://m.media-amazon.com/images/I/71uK-9z1q+L._AC_UF894,1000_QL80_.jpg"
+        "imagen_url": "assets/flashcards/fc005_nvme.png"
     }
 ]

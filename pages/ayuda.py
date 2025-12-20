@@ -1,13 +1,9 @@
 import streamlit as st
 import os
 
-st.set_page_config(
-    page_title="Ayuda - IFCT0209",
-    page_icon="ℹ️",
-    layout="wide"
-)
 
 st.title("ℹ️ Centro de Ayuda y Recursos")
+
 st.markdown("---")
 
 # Creación de pestañas

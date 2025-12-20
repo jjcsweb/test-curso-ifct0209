@@ -6,21 +6,20 @@
 - [x] Conversión de 15 ejercicios a Markdown.
 - [x] Sección de Ejercicios con soluciones desplegables.
 
-## ✅ Fase 3: Rediseño, Organización y Ayuda (COMPLETADO)
-- [x] **Identidad y CSS**:
-    - [x] Renombrar página de inicio a "Portada".
-    - [x] Implementar logo en cabecera de sidebar con CSS.
-- [x] **Refactorización**:
-    - [x] Mover ejercicios a `data/ejercicios/modulo_1/`.
-    - [x] Actualizar rutas en `02_📖_Ejercicios.py`.
-- [x] **Página de Ayuda**:
-    - [x] Crear `pages/03_ℹ️_Ayuda.py`.
-    - [x] Implementar Tab 1 (Ficha) y Tab 2 (Módulos con carga dinámica).
-    - [x] Implementar Tab 3 (Repositorio) y Tab 4 (Media).
+## 🏗️ Fase 3: Rediseño, Organización y Ayuda (EN PROCESO)
+- [x] Identidad y CSS (Logo Sidebar).
+- [x] Nueva Página de Ayuda (`03_ℹ️_Ayuda.py`).
+- [x] Refactorización de ejercicios.
+- [ ] **Migración V1.0 (st.navigation)**:
+    - [ ] Implementar `app.py` como Router.
+    - [ ] Renombrar "app" a "Portada" en sidebar.
+    - [ ] Fix Logo usando `st.logo`.
+    - [ ] Actualizar "Acerca de" con info didáctica.
+- [ ] Tag git `v1.0`.
 
 ## ⏳ Fase 4: Proyecto Flashcards
-- [ ] Diseño de tarjetas didácticas (Imagen + Pregunta).
-- [ ] Selección de material de alta calidad.
+- [ ] Diseño de tarjetas didácticas.
+- [ ] Selección de material.
 
 ## ⚙️ Fase 5: Persistencia (Futuro)
 - [ ] Integración con Supabase.

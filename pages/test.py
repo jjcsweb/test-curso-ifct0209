@@ -12,12 +12,8 @@ from utils.data_loader import (
     obtener_estadisticas
 )
 
-# Configuración de la página
-st.set_page_config(
-    page_title="Realizar Test",
-    page_icon="📝",
-    layout="wide"
-)
+
+
 
 # Título
 st.title("📝 Realizar Test")

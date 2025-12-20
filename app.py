@@ -1,149 +1,79 @@
 import streamlit as st
-import sys
-from pathlib import Path
 
-# Añadir el directorio raíz al path
-sys.path.append(str(Path(__file__).parent))
-
-from utils.data_loader import (
-    cargar_bd_preguntas,
-    seleccionar_preguntas,
-    obtener_estadisticas
-)
-
-# Configuración de la página
+# 1. Configuración Global de la Página (Router)
 st.set_page_config(
-    page_title="Portada - IFCT0209",
+    page_title="App IFCT0209 - Curso OSI",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-# Estilos CSS para el logo en el sidebar
-st.markdown(
-    """
+# 2. Inyección de Estilos CSS (Basado en Playground/mis_funciones.py)
+st.markdown("""
     <style>
-        [data-testid="stSidebarNav"] {
-            background-image: url(app/assets/img/logo_sidebar.png); /* Fallback si path relativo falla */
-            background-repeat: no-repeat;
-            padding-top: 20px;
-            background-position: 20px 20px;
+        /* Eliminar espacio en blanco superior */
+        .block-container {
+            padding-top: 1.5rem;
+            padding-bottom: 0.5rem;
         }
-        /* Ajuste para intentar posicionar el logo en top del sidebar */
-        section[data-testid="stSidebar"] > div > div:nth-child(1) {
-            
+        /* Estilo para el logo en el sidebar (opcional si st.logo no basta) */
+        [data-testid="stSidebarHeader"] {
+            padding-top: 10px;
         }
     </style>
-    """,
-    unsafe_allow_html=True,
-)
+    """, unsafe_allow_html=True)
 
-# Sidebar Logo (Streamlit native method if available or custom img)
-# st.logo("assets/img/logo_sidebar.png") # Streamlit 1.35+ feature, safer to use st.image in sidebar for compatibility
-
+# 3. Título Estilizado 'Designed with Streamlit' (sidebar arriba)
 with st.sidebar:
-    st.image("assets/img/logo_sidebar.png", use_container_width=True)
+    st.markdown("""
+        <div style="margin-top: -30px; margin-bottom: 20px;">
+            <span style="color: rgb(61, 157, 243); font-family: 'Arial Black', sans-serif; font-size: 10px; font-style: italic;">
+                Designed with Streamlit
+            </span>
+        </div>
+        """, unsafe_allow_html=True)
 
-# Título principal
-st.title("🎓 Portada - Curso de Operador de Sistemas Informáticos")
-st.markdown("### IFCT0209 - Certificado de Profesionalidad")
+# 4. Configuración del Logo
+st.logo("assets/img/logo_sidebar.png", icon_image="assets/img/logo_sidebar.png")
 
+# 5. Definición de la Estructura de Navegación
+pages = {
+    "Principal": [
+        st.Page("pages/portada.py", title="Portada", icon="🏠"),
+        st.Page("pages/ayuda.py", title="Ayuda y Recursos", icon="ℹ️"),
+    ],
+    "Actividades": [
+        st.Page("pages/test.py", title="Realizar Test", icon="📝"),
+        st.Page("pages/ejercicios.py", title="Ejercicios Interactivos", icon="📖"),
+    ]
+}
 
-st.markdown("---")
+# 6. Inicializar Navegación
+pg = st.navigation(pages)
 
-# Cargar base de datos
-@st.cache_data
-def cargar_datos():
-    return cargar_bd_preguntas()
-
-try:
-    bd = cargar_datos()
-    preguntas_todas = bd['preguntas']
-    stats = obtener_estadisticas(preguntas_todas)
-    
-    # Mostrar información general
-    col1, col2, col3 = st.columns(3)
-    
-    with col1:
-        st.metric("Total de Preguntas", stats['total'])
-    
-    with col2:
-        st.metric("Preguntas del Curso", stats['por_origen'].get('curso', 0))
-    
-    with col3:
-        st.metric("Preguntas IA (Enriquecidas)", stats['por_origen'].get('ia', 0))
-    
+# 7. Sección 'Acerca de' Didáctica y Extensa en el Sidebar
+with st.sidebar:
     st.markdown("---")
-    
-    # Información sobre el curso
-    with st.expander("ℹ️ Acerca de esta aplicación", expanded=False):
+    with st.expander("ℹ️ Acerca de esta Aplicación", expanded=False):
         st.markdown("""
-        Esta aplicación te permite practicar para el examen del **Curso de Operador de Sistemas Informáticos (IFCT0209)**.
+        ### Prototipo v1.0 - Entorno de Aprendizaje
         
-        **Características:**
-        - ✅ Preguntas reales del curso oficial
-        - 🤖 Preguntas adicionales generadas por IA para reforzar conceptos
-        - 📚 Explicaciones didácticas detalladas
-        - 🎯 Múltiples niveles de dificultad
-        - 🔄 Configuración personalizable
+        Esta plataforma ha sido desarrollada como una herramienta integral para el alumno del curso **IFCT0209 (Operador de Sistemas Informáticos)**.
         
-        **Contenido actual:**
-        - **Módulo MF0219_2**: Instalación y configuración de SO
-          - UD1: Arquitecturas microinformáticas (Hardware, CPU, RAM, Almacenamiento)
-          - UD2: Funciones del SO (Sistemas de archivos, Multitarea, Virtualización)
+        #### 🎯 Objetivos Didácticos:
+        - **Refuerzo de Conocimientos**: Mediante tests dinámicos que cubren todo el temario oficial.
+        - **Resolución de Casos Reales**: Actividades prácticas con soluciones guiadas para aprender haciendo.
+        - **Acceso Centralizado**: Toda tu documentación (Ficha, Unidades, PPTX) en un solo lugar.
         
-        **Estado**: Prototipo v0.1 con 30 preguntas para demostración
+        #### 🚀 Funcionalidades Clave:
+        - **IA Enriquecida**: 40 preguntas generadas por modelos de IA para profundizar en temas críticos de hardware y software.
+        - **Interactividad**: Soluciones a ejercicios ocultas mediante bloques colapsables para fomentar la reflexión del alumno.
+        - **Portabilidad**: Diseño responsive basado en *Streamlit* que permite el estudio desde cualquier dispositivo.
+        
+        **Desarrollador**: Antigravity AI
+        *Diciembre 2025*
         """)
-    
-    # Sección de inicio
-    st.header("🚀 Empezar a Practicar")
-    
-    st.info("""
-    **👤 Modo Invitado**: Puedes realizar tests inmediatamente sin registro. 
-    
-    ⚠️ **Nota**: Tus resultados no se guardarán. Para tracking de progreso, contacta al administrador del curso.
-    """)
-    
-    col_a, col_b = st.columns(2)
-    
-    with col_a:
-        if st.button("📝 Ir a Realizar Test", type="primary", use_container_width=True):
-            st.switch_page("pages/01_📝_Realizar_Test.py")
-    
-    with col_b:
-        if st.button("📊 Ver Estadísticas", use_container_width=True):
-            st.info("Próximamente: Panel de estadísticas y progreso personal")
-    
-    st.markdown("---")
-    
-    # Estadísticas de la base de datos
-    st.header("📊 Distribución de Preguntas")
-    
-    col_stats1, col_stats2 = st.columns(2)
-    
-    with col_stats1:
-        st.subheader("Por Dificultad")
-        for dif, count in sorted(stats['por_dificultad'].items()):
-            porcentaje = (count / stats['total']) * 100
-            st.progress(porcentaje / 100, text=f"{dif}: {count} ({porcentaje:.1f}%)")
-    
-    with col_stats2:
-        st.subheader("Por Origen")
-        for orig, count in sorted(stats['por_origen'].items()):
-            porcentaje = (count / stats['total']) * 100
-            emoji = "📚" if orig == "curso" else "🤖"
-            st.progress(porcentaje / 100, text=f"{emoji} {orig.title()}: {count} ({porcentaje:.1f}%)")
-    
-    # Footer
-    st.markdown("---")
-    st.caption("💡 Desarrollado con Streamlit | Versión Prototipo 0.1.0")
 
-except FileNotFoundError:
-    st.error("""
-    ❌ **Error**: No se encontró la base de datos de preguntas.
-    
-    Asegúrate de que existe el archivo `data/preguntas.json` en el directorio del proyecto.
-    """)
-except Exception as e:
-    st.error(f"❌ **Error inesperado**: {str(e)}")
-    st.exception(e)
+# 8. Ejecutar la página seleccionada
+pg.run()
+

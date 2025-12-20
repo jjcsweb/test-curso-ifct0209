@@ -2,11 +2,6 @@ import streamlit as st
 import os
 
 # Configuración de la página
-st.set_page_config(
-    page_title="Ejercicios IFCT0209",
-    page_icon="📖",
-    layout="wide"
-)
 
 # Diccionario de estructura de ejercicios
 MODULOS = {

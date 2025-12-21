@@ -1,0 +1,6 @@
+# Arquitectura de Computadores - Galería UD1
+https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Von_Neumann_Architecture.svg/1024px-Von_Neumann_Architecture.svg.png
+https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Computer_system_bus.svg/1024px-Computer_system_bus.svg.png
+https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/LGA_1156_socket.jpg/1024px-LGA_1156_socket.jpg
+https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/RAID_1.svg/1024px-RAID_1.svg.png
+https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Samsung_970_Evo_Plus_NVMe_SSD.jpg/1024px-Samsung_970_Evo_Plus_NVMe_SSD.jpg

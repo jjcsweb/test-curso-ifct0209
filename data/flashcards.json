@@ -2,41 +2,181 @@
     {
         "id": "FC001",
         "tema": "Arquitectura",
-        "pregunta": "¿Cuál es el componente de la arquitectura de Von Neumann encargado de realizar operaciones matemáticas y lógicas?",
-        "respuesta": "ALU (Arithmetic Logic Unit)",
-        "explicacion": "La Unidad Aritmético-Lógica es una de las partes fundamentales de la CPU, encargada de ejecutar cálculos y comparaciones booleanas.",
-        "imagen_url": "assets/flashcards/fc001_von_neumann.png"
+        "pregunta": "¿Qué modelo describe la estructura interna de una computadora basándose en el almacenamiento compartido de datos e instrucciones?",
+        "respuesta": "Arquitectura de Von Neumann",
+        "explicacion": "Es el pilar de la informática moderna. Consta de CPU (ALU + Unidad de Control), Memoria Principal y Sistemas de Entrada/Salida.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/3b/b0/40/3bb04046f8f105a419b49e92912b88c4.jpg",
+        "imagen_respuesta": "https://softwareg.com.au/cdn/shop/articles/124484854.jpg?v=1707724051"
     },
     {
         "id": "FC002",
-        "tema": "Arquitectura",
-        "pregunta": "¿Qué bus es el encargado de transportar la dirección de memoria a la que se desea acceder?",
-        "respuesta": "Bus de Direcciones (Address Bus)",
-        "explicacion": "Es unidireccional (CPU -> Memoria/IO). Su ancho define la cantidad máxima de memoria direccionable del sistema.",
-        "imagen_url": "assets/flashcards/fc002_buses.png"
+        "tema": "Buses",
+        "pregunta": "¿Qué tipo de buses forman el 'Bus del Sistema' esencial para la comunicación interna?",
+        "respuesta": "Buses de Datos, Direcciones y Control",
+        "explicacion": "El bus de datos transporta información, el de direcciones indica dónde va, y el de control gestiona las señales de sincronización.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/97/2d/4b/972d4b17979d501ef032c4d85eb0a80f.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/c1/65/4e/c1654eaae235d706f1acfdfc1c454948.jpg"
     },
     {
         "id": "FC003",
         "tema": "Hardware",
-        "pregunta": "¿Qué tipo de socket utiliza pines en la superficie de la placa base en lugar de en el procesador?",
-        "respuesta": "LGA (Land Grid Array)",
-        "explicacion": "Es el estándar utilizado por Intel en sus sockets modernos. Los pines son parte del socket, lo que protege al procesador de daños físicos en sus contactos.",
-        "imagen_url": "assets/flashcards/fc003_lga.jpg"
+        "pregunta": "Identifica este componente donde se inserta la CPU y que tiene los pines en la propia placa.",
+        "respuesta": "Socket LGA (Land Grid Array)",
+        "explicacion": "A diferencia del PGA, el LGA tiene los pines en el socket de la placa base, reduciendo el riesgo de doblar pines en el procesador.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/f3/2c/06/f32c06cb5b5b50d877a053259d5fc9dd.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/1200x/21/6c/ed/216cedd6205693623c58954954380c67.jpg"
     },
     {
         "id": "FC004",
-        "tema": "Hardware",
-        "pregunta": "¿Qué nivel de RAID ofrece redundancia mediante 'mirroring' (espejo) sin pérdida de rendimiento en lectura?",
-        "respuesta": "RAID 1",
-        "explicacion": "Crea una copia idéntica de los datos en dos o más discos. Si uno falla, el sistema sigue funcionando sin pérdida de datos.",
-        "imagen_url": "assets/flashcards/fc004_raid1.png"
+        "tema": "Memorias",
+        "pregunta": "¿Cuál es la jerarquía de memoria según su velocidad y cercanía a la CPU?",
+        "respuesta": "Registros > Caché > RAM > Disco",
+        "explicacion": "Cuanto más cerca de la CPU, más rápida y cara es la memoria, pero de menor capacidad total.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/39/f8/a9/39f8a976a404dc553942fe2fa71f526a.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/ee/9c/71/ee9c714b1dfc26043ad5523c84147592.jpg"
     },
     {
         "id": "FC005",
         "tema": "Almacenamiento",
-        "pregunta": "¿Qué protocolo de comunicación está optimizado para SSDs conectados a través del bus PCI Express?",
-        "respuesta": "NVMe (Non-Volatile Memory Express)",
-        "explicacion": "A diferencia de SATA, NVMe aprovecha la baja latencia y el alto paralelismo de las memorias flash modernas.",
-        "imagen_url": "assets/flashcards/fc005_nvme.png"
+        "pregunta": "¿Qué diferencia física fundamental existe entre un HDD y un SSD?",
+        "respuesta": "Partes móviles vs Chips Flash",
+        "explicacion": "El HDD usa platos magnéticos giratorios, mientras que el SSD se basa en celdas de memoria NAND flash, siendo mucho más rápido.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/41/37/04/4137044337df1d46beef1de33fbb82af.jpg",
+        "imagen_respuesta": "https://blog.synology.com/es-es/wp-content/uploads/2021/03/RAID-1.png"
+    },
+    {
+        "id": "FC006",
+        "tema": "Hardware",
+        "pregunta": "Identifica los bloques principales de la Unidad Central de Procesamiento.",
+        "respuesta": "ALU, Unidad de Control y Registros",
+        "explicacion": "La ALU opera, la UC dirige el tráfico de instrucciones y los registros son la memoria ultrarrápida de trabajo.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/c1/65/4e/c1654eaae235d706f1acfdfc1c454948.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/97/2d/4b/972d4b17979d501ef032c4d85eb0a80f.jpg"
+    },
+    {
+        "id": "FC007",
+        "tema": "Placa Base",
+        "pregunta": "¿Cómo se llama el componente que interconecta todos los periféricos y subsistemas del PC?",
+        "respuesta": "Placa Base (Motherboard)",
+        "explicacion": "Proporciona las conexiones eléctricas, buses y slots necesarios para el funcionamiento de todo el hardware.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/21/6c/ed/216cedd6205693623c58954954380c67.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/f3/2c/06/f32c06cb5b5b50d877a053259d5fc9dd.jpg"
+    },
+    {
+        "id": "FC008",
+        "tema": "Puertos",
+        "pregunta": "¿Qué bus de expansión se utiliza actualmente para conectar tarjetas gráficas y SSDs NVMe?",
+        "respuesta": "PCI Express (PCIe)",
+        "explicacion": "Es un bus serie de alta velocidad basado en carriles (lanes x1, x4, x8, x16) que ha sustituido plenamente a PCI y AGP.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/ee/9c/71/ee9c714b1dfc26043ad5523c84147592.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/1200x/39/f8/a9/39f8a976a404dc553942fe2fa71f526a.jpg"
+    },
+    {
+        "id": "FC009",
+        "tema": "Gráficos",
+        "pregunta": "¿Cuál es la función principal de los 'Drivers' o controladores en una GPU?",
+        "respuesta": "Comunicar el S.O con el Hardware",
+        "explicacion": "Sin drivers, el sistema operativo no sabría cómo dar órdenes específicas a la tarjeta gráfica para renderizar imágenes.",
+        "imagen_pregunta": "https://softwareg.com.au/cdn/shop/articles/maxresdefault_28a493bd-85da-4913-b4a7-644dcab5b21c.jpg?v=1707884819",
+        "imagen_respuesta": "https://softwareg.com.au/cdn/shop/articles/124484854.jpg?v=1707724051"
+    },
+    {
+        "id": "FC010",
+        "tema": "Chipset",
+        "pregunta": "¿Qué componente gestiona la comunicación entre la CPU y los periféricos lentos (USB, SATA, etc.)?",
+        "respuesta": "Southbridge (Puente Sur)",
+        "explicacion": "En arquitecturas antiguas el Southbridge gestionaba el I/O lento, mientras el Northbridge gestionaba memoria y RAM.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/3b/b0/40/3bb04046f8f105a419b49e92912b88c4.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/1200x/41/37/04/4137044337df1d46beef1de33fbb82af.jpg"
+    },
+    {
+        "id": "FC011",
+        "tema": "Memoria Caché",
+        "pregunta": "¿Por qué es necesaria la memoria caché L1, L2 y L3 dentro de un procesador?",
+        "respuesta": "Para mitigar el cuello de botella de la RAM",
+        "explicacion": "La caché es mucho más rápida que la RAM, permitiendo a la CPU acceder a datos recurrentes sin esperar al bus de memoria.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/c1/65/4e/c1654eaae235d706f1acfdfc1c454948.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/97/2d/4b/972d4b17979d501ef032c4d85eb0a80f.jpg"
+    },
+    {
+        "id": "FC012",
+        "tema": "Firmware",
+        "pregunta": "¿Qué sistema ha sustituido a la antigua BIOS ofreciendo una interfaz gráfica y mayor seguridad?",
+        "respuesta": "UEFI (Unified Extensible Firmware Interface)",
+        "explicacion": "Soporta discos de más de 2TB (GPT), arranque seguro (Secure Boot) y controladores de 64 bits.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/21/6c/ed/216cedd6205693623c58954954380c67.jpg",
+        "imagen_respuesta": "https://softwareg.com.au/cdn/shop/articles/124484854.jpg?v=1707724051"
+    },
+    {
+        "id": "FC013",
+        "tema": "Almacenamiento",
+        "pregunta": "¿Cuál es el sistema de archivos estándar en Windows que permite permisos y compresión?",
+        "respuesta": "NTFS (New Technology File System)",
+        "explicacion": "Permite gestionar cuotas, encriptación y archivos de gran tamaño, a diferencia del antiguo FAT32.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/41/37/04/4137044337df1d46beef1de33fbb82af.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/ee/9c/71/ee9c714b1dfc26043ad5523c84147592.jpg"
+    },
+    {
+        "id": "FC014",
+        "tema": "Procesamiento",
+        "pregunta": "¿Qué es el 'Overclocking' en una CPU?",
+        "respuesta": "Aumentar la frecuencia de reloj de fábrica",
+        "explicacion": "Permite ganar rendimiento extra a costa de mayor consumo eléctrico y generación de calor excesivo.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/f3/2c/06/f32c06cb5b5b50d877a053259d5fc9dd.jpg",
+        "imagen_respuesta": "https://softwareg.com.au/cdn/shop/articles/maxresdefault_28a493bd-85da-4913-b4a7-644dcab5b21c.jpg?v=1707884819"
+    },
+    {
+        "id": "FC015",
+        "tema": "Virtualización",
+        "pregunta": "¿Cómo se llama el software que permite ejecutar varios sistemas operativos en una misma máquina física?",
+        "respuesta": "Hipervisor (Hypervisor)",
+        "explicacion": "Existen de Tipo 1 (Nativo/Bare-metal) y Tipo 2 (Alojado sobre otro S.O como VirtualBox).",
+        "imagen_pregunta": "https://i.pinimg.com/736x/ee/9c/71/ee9c714b1dfc26043ad5523c84147592.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/3b/b0/40/3bb04046f8f105a419b49e92912b88c4.jpg"
+    },
+    {
+        "id": "FC016",
+        "tema": "Alimentación",
+        "pregunta": "¿Qué certificado garantiza una eficiencia energética superior al 80% en fuentes de alimentación?",
+        "respuesta": "80 PLUS (Bronze, Gold, Platinum...)",
+        "explicacion": "Indica que menos del 20% de la energía se pierde en forma de calor, ahorrando costes y protegiendo el hardware.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/21/6c/ed/216cedd6205693623c58954954380c67.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/1200x/41/37/04/4137044337df1d46beef1de33fbb82af.jpg"
+    },
+    {
+        "id": "FC017",
+        "tema": "Refrigeración",
+        "pregunta": "¿Qué material es vital aplicar entre la CPU y el disipador para una correcta transferencia de calor?",
+        "respuesta": "Pasta Térmica",
+        "explicacion": "Rellena las imperfecciones microscópicas de las superficies de metal para maximizar el contacto térmico.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/f3/2c/06/f32c06cb5b5b50d877a053259d5fc9dd.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/1200x/39/f8/a9/39f8a976a404dc553942fe2fa71f526a.jpg"
+    },
+    {
+        "id": "FC018",
+        "tema": "Unidades",
+        "pregunta": "¿Cuántos Bytes contiene exactamente un KiloByte (KB) en el sistema binario?",
+        "respuesta": "1024 Bytes",
+        "explicacion": "En informática se utiliza la base 2 (2 elevado a 10), por lo que 1 KB = 1024 B, no 1000.",
+        "imagen_pregunta": "https://i.pinimg.com/1200x/39/f8/a9/39f8a976a404dc553942fe2fa71f526a.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/736x/c1/65/4e/c1654eaae235d706f1acfdfc1c454948.jpg"
+    },
+    {
+        "id": "FC019",
+        "tema": "Redes",
+        "pregunta": "¿Qué dirección física identifica de forma única a una tarjeta de red en el mundo?",
+        "respuesta": "Dirección MAC (Media Access Control)",
+        "explicacion": "Es un identificador de 48 bits (hexadecimal) grabado de fábrica en el hardware de red.",
+        "imagen_pregunta": "https://i.pinimg.com/736x/ee/9c/71/ee9c714b1dfc26043ad5523c84147592.jpg",
+        "imagen_respuesta": "https://i.pinimg.com/1200x/21/6c/ed/216cedd6205693623c58954954380c67.jpg"
+    },
+    {
+        "id": "FC020",
+        "tema": "Seguridad",
+        "pregunta": "¿Cómo se llama la barrera lógica que filtra el tráfico entrante y saliente de una red?",
+        "respuesta": "Cortafuegos (Firewall)",
+        "explicacion": "Monitoriza y controla el tráfico basándose en reglas de seguridad predefinidas para prevenir accesos no autorizados.",
+        "imagen_pregunta": "https://softwareg.com.au/cdn/shop/articles/124484854.jpg?v=1707724051",
+        "imagen_respuesta": "https://i.pinimg.com/736x/ee/9c/71/ee9c714b1dfc26043ad5523c84147592.jpg"
     }
 ]

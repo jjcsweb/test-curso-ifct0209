@@ -45,7 +45,7 @@ try:
     st.markdown("---")
     
     # Información sobre el curso
-    with st.expander("ℹ️ Acerca de esta aplicación", expanded=False):
+    with st.expander("ℹ️ Objetivos y Arquitectura", expanded=False):
         st.markdown("""
         Esta aplicación te permite practicar para el examen del **Curso de Operador de Sistemas Informáticos (IFCT0209)**.
         

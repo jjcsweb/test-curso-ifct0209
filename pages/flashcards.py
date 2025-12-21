@@ -1,10 +1,11 @@
 import streamlit as st
 import json
 import os
+from utils.img_utils import fetch_image, display_optimized_image
 
-# Configuración de la página (El config global lo lleva app.py)
+# Configuración de la página
 st.title("🗂️ Flashcards de Estudio - IFCT0209")
-st.markdown("Potencia tu memoria visual y técnica con tarjetas interactivas de alta calidad.")
+st.markdown("Potencia tu memoria técnica con tarjetas interactivas de **doble cara (Anverso/Reverso)**.")
 
 # --- Funciones de Carga ---
 def cargar_flashcards():
@@ -36,6 +37,9 @@ def anterior_tarjeta():
     st.session_state.indice_actual = (st.session_state.indice_actual - 1) % len(st.session_state.flashcards)
     st.session_state.revelado = False
 
+def voltear_tarjeta():
+    st.session_state.revelado = not st.session_state.revelado
+
 def marcar_como_vista():
     st.session_state.vistas.add(st.session_state.indice_actual)
     siguiente_tarjeta()
@@ -46,28 +50,46 @@ if st.session_state.flashcards:
     
     # Barra de Progreso
     progreso = (len(st.session_state.vistas) / len(st.session_state.flashcards))
-    st.progress(progreso, text=f"Progreso: {len(st.session_state.vistas)} de {len(st.session_state.flashcards)} tarjetas aprendidas")
+    st.progress(progreso, text=f"Aprendizaje: {len(st.session_state.vistas)} de {len(st.session_state.flashcards)} conceptos dominados")
 
-    # Contenedor de la Tarjeta
+    # Contenedor de la Tarjeta (Anverso/Reverso)
     with st.container(border=True):
-        col_img, col_txt = st.columns([1, 1.5])
+        col_img, col_txt = st.columns([1.3, 1.5])
         
+        # Determinar qué imagen mostrar según el estado de "revelado"
+        img_url = card.get("imagen_respuesta") if st.session_state.revelado else card.get("imagen_pregunta")
+        # Fallback si no hay imagen de respuesta específica
+        if not img_url and st.session_state.revelado:
+            img_url = card.get("imagen_pregunta")
+
         with col_img:
-            if card.get("imagen_url"):
-                st.image(card["imagen_url"], use_container_width=True)
+            if img_url:
+                with st.spinner("Descargando media..."):
+                    img, error = fetch_image(img_url)
+                    if img:
+                        label = "🔍 REVERSO (Respuesta)" if st.session_state.revelado else "❔ ANVERSO (Pregunta)"
+                        st.caption(label)
+                        display_optimized_image(img, max_height=350)
+                    else:
+                        st.warning(f"Error de carga: {error}")
             else:
-                st.info("Sin imagen disponible")
+                st.info("Sin soporte visual para esta cara.")
         
         with col_txt:
-            st.caption(f"Tema: {card['tema']}")
-            st.subheader("Pregunta:")
-            st.markdown(f"#### {card['pregunta']}")
-            
-            if st.button("🔍 Revelar Respuesta", use_container_width=True, type="primary") or st.session_state.revelado:
-                st.session_state.revelado = True
-                st.markdown("---")
-                st.success(f"**Respuesta:** {card['respuesta']}")
+            st.caption(f"Categoría: {card['tema']}")
+            if not st.session_state.revelado:
+                st.subheader("Pregunta:")
+                st.markdown(f"#### {card['pregunta']}")
+                if st.button("🔄 Voltear Tarjeta", use_container_width=True, type="primary"):
+                    voltear_tarjeta()
+                    st.rerun()
+            else:
+                st.subheader("¡Respuesta!")
+                st.success(f"**{card['respuesta']}**")
                 st.info(f"**Explicación:** {card['explicacion']}")
+                if st.button("🔄 Volver al Frente", use_container_width=True):
+                    voltear_tarjeta()
+                    st.rerun()
 
     # Controles de Navegación
     st.markdown("<br>", unsafe_allow_html=True)
@@ -77,22 +99,18 @@ if st.session_state.flashcards:
         st.button("⬅️ Anterior", on_click=anterior_tarjeta, use_container_width=True)
     
     with col2:
-        st.button("🔄 Reiniciar", on_click=lambda: setattr(st.session_state, 'revelado', False), use_container_width=True)
+        st.button("🔄 Reiniciar Vista", on_click=lambda: setattr(st.session_state, 'revelado', False), use_container_width=True)
     
     with col3:
         if st.button("✅ ¡Lo sé!", on_click=marcar_como_vista, use_container_width=True):
-            st.toast("¡Genial! Tarjeta marcada como aprendida.")
+            st.toast("¡Concepto guardado en memoria!")
             
     with col4:
         st.button("Siguiente ➡️", on_click=siguiente_tarjeta, use_container_width=True)
 
-    # Info lateral/inferior
+    # Info footer
     st.markdown("---")
-    st.markdown("### 💡 Instrucciones")
-    st.write("1. Mira la imagen y lee la pregunta.\n2. Intenta responder mentalmente antes de pulsar **Revelar**.\n3. Si conoces la respuesta, pulsa **¡Lo sé!** para avanzar y marcar el progreso.")
+    st.caption("🚀 **Tecnología Flashcards v1.1.2**: Doble imagen dinámica con cabeceras anti-bloqueo y gestión de estado avanzada.")
 
 else:
-    st.warning("⚠️ No se encontraron flashcards cargadas. Asegúrate de que `data/flashcards.json` existe y tiene el formato correcto.")
-    if st.button("Intentar recargar datos"):
-        st.session_state.flashcards = cargar_flashcards()
-        st.rerun()
+    st.warning("⚠️ No se encontraron flashcards cargadas.")

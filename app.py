@@ -46,8 +46,12 @@ pages = {
         st.Page("pages/test.py", title="Realizar Test", icon="📝"),
         st.Page("pages/ejercicios.py", title="Ejercicios Interactivos", icon="📖"),
         st.Page("pages/flashcards.py", title="Flashcards Técnicas", icon="🗂️"),
+    ],
+    "Herramientas": [
+        st.Page("pages/carrusel.py", title="Visor Carrusel", icon="🖼️"),
     ]
 }
+
 
 
 # 6. Inicializar Navegación
@@ -56,7 +60,7 @@ pg = st.navigation(pages)
 # 7. Sección 'Acerca de' Didáctica y Extensa en el Sidebar
 with st.sidebar:
     st.markdown("---")
-    with st.expander("ℹ️ Acerca de esta Aplicación", expanded=False):
+    with st.expander("ℹ️ Objetivos y Arquitectura", expanded=False):
         st.markdown("""
         ### Prototipo v1.0 - Entorno de Aprendizaje
         

@@ -48,43 +48,52 @@ if ejercicios_disponibles:
     if os.path.exists(file_path):
         with open(file_path, "r", encoding="utf-8") as f:
             full_content = f.read()
+            
+        # --- 2. Lógica de Segmentación Robusta ---
         
-        # --- 2. Lógica de Segmentación Dinámica ---
-        # Separamos el contenido en: Descripción, Enunciados y Soluciones
-        # Buscamos la cabecera de soluciones
-        sol_pattern = r"(## 💡 Soluciones Sugeridas.*)"
-        parts = re.split(sol_pattern, full_content, flags=re.DOTALL)
-        
-        main_content = parts[0] # Incluye descripción y enunciados
-        soluciones_block = parts[1] + parts[2] if len(parts) > 2 else ""
-        
-        # Ahora separamos la Descripción de los Enunciados en main_content
-        # Los enunciados suelen empezar en la primera línea horizontal '---' o cabecera '## Enunciados'
-        desc_enunc_split = re.split(r"(---|\s*##\s+.*Enunciados.*)", main_content, maxsplit=1)
-        
-        description = desc_enunc_split[0].strip()
-        enunciados = (desc_enunc_split[1] + desc_enunc_split[2]).strip() if len(desc_enunc_split) > 2 else ""
+        # A. Eliminar el título duplicado (primera línea si es # )
+        lines = full_content.split('\n')
+        if lines and lines[0].startswith('# '):
+            full_content = '\n'.join(lines[1:]).strip()
 
-        # --- 3. Renderizado en el nuevo orden solicitado ---
-        # A. Descripción de la actividad
+        # B. Extraer bloque de soluciones
+        # Buscamos desde el cabecero de soluciones hasta el final
+        sol_match = re.search(r"(##.*Soluciones Sugeridas.*)", full_content, flags=re.DOTALL | re.IGNORECASE)
+        soluciones_block = sol_match.group(1) if sol_match else ""
+        
+        # Contenido sin soluciones para separar Descripción de Enunciados
+        content_no_sol = full_content.replace(soluciones_block, "").strip()
+        
+        # C. Separar Descripción de Enunciados (primer cabecero ##)
+        split_match = re.search(r"(^##\s+.*)", content_no_sol, flags=re.MULTILINE)
+        
+        if split_match:
+            description = content_no_sol[:split_match.start()].strip()
+            enunciados = content_no_sol[split_match.start():].strip()
+        else:
+            description = content_no_sol
+            enunciados = ""
+
+        # --- 3. Renderizado Ordenado ---
+        
+        # 1. Descripción
         if description:
             st.markdown(description, unsafe_allow_html=True)
             st.markdown("<br>", unsafe_allow_html=True)
         
-        # B. Soluciones Sugeridas (Desplegable) - Ahora ARRIBA
+        # 2. Soluciones (Expander)
         if soluciones_block:
-            # Extraemos lo que hay dentro del <details>
-            # Numeramos la tabla de soluciones si existe
-            sol_match = re.search(r"\| Ejercicio \| Solución \|", soluciones_block)
-            if sol_match:
-                # Si hay una tabla, simplemente la mostramos dentro del expander
-                # Pero primero limpiamos el bloque para que Streamlit lo maneje nativamente
-                with st.expander("💡 Pulsar para ver Soluciones Sugeridas (Tablas Numeradas)", expanded=False):
-                    st.markdown(soluciones_block.replace("<details>", "").replace("</details>", "").replace("<summary>", "### ").replace("</summary>", ""), unsafe_allow_html=True)
+            # Limpieza de etiquetas HTML para el expander
+            clean_sol = soluciones_block
+            clean_sol = re.sub(r"<details>.*</summary>", "", clean_sol, flags=re.DOTALL | re.IGNORECASE)
+            clean_sol = clean_sol.replace("</details>", "").replace("## 💡 Soluciones Sugeridas", "").strip()
+            
+            with st.expander("✅ Ver Soluciones Sugeridas (Tablas Numeradas)", expanded=False):
+                st.markdown(clean_sol, unsafe_allow_html=True)
         
         st.divider()
 
-        # C. Enunciados de la actividad
+        # 3. Enunciados (Preguntas)
         if enunciados:
             st.markdown(enunciados, unsafe_allow_html=True)
             
@@ -95,4 +104,4 @@ else:
     st.info("Este módulo aún no tiene ejercicios disponibles.")
 
 st.sidebar.divider()
-st.sidebar.caption("🚀 v2.3 - Refactorización de UX Interactiva")
+st.sidebar.caption("🚀 v2.3.2 - UX Solutions Flow Fix")

@@ -131,7 +131,7 @@ if st.session_state.carrusel_urls:
         with st.spinner("Descargando desde servidor remoto..."):
             img, metadata = fetch_image(url)
             if img:
-                display_optimized_image(img, caption=f"Visualizando: {url}")
+                display_optimized_image(img, metadata=metadata, caption=f"Visualizando: {url}")
                 with st.expander("📊 Metadatos Técnicos (Modo RAW)"):
                     m_cols = st.columns(4)
                     m_cols[0].metric("Formato", str(metadata.get('format')))

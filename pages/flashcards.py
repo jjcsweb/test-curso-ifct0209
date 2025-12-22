@@ -69,7 +69,8 @@ if st.session_state.flashcards:
                     if img:
                         label = "🔍 REVERSO (Respuesta)" if st.session_state.revelado else "❔ ANVERSO (Pregunta)"
                         st.caption(label)
-                        display_optimized_image(img)
+                        display_optimized_image(img, metadata=error if isinstance(error, dict) else None)
+
                     else:
                         st.warning(f"Error de carga: {error}")
             else:

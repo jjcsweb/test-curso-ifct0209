@@ -47,13 +47,11 @@ def fetch_image(url, timeout=10):
     except Exception as e:
         return None, str(e)
 
-def display_optimized_image(img, caption=None, max_height=400):
+def display_optimized_image(img, caption=None):
     """
-    Muestra la imagen en Streamlit optimizando su tamaño visual.
+    Muestra la imagen en Streamlit manteniendo su calidad original.
+    El escalado se delega al navegador para evitar pérdida de nitidez.
     """
     if img:
-        # Redimensionar para el visor si excede el alto máximo
-        if img.height > max_height:
-            img.thumbnail((9999, max_height))
-            
         st.image(img, caption=caption, use_container_width=True)
+
